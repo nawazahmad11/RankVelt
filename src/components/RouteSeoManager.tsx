@@ -126,10 +126,16 @@ const staticPageMeta: Record<string, RouteMeta> = {
     description:
       "RankVelt provides SEO audit services covering technical SEO, content and AI search visibility, so you know what blocks rankings, citations and leads.",
   },
-
-
-
-
+"/aeo-services": {
+  title: "AEO Services: Answer Engine Optimisation | RankVelt",
+  description:
+    "RankVelt AEO services structure your content so AI Overviews, ChatGPT and Perplexity can understand, quote and cite your business. From $525 per month.",
+},
+"/geo-services": {
+  title: "GEO Services: Generative Engine Optimisation | RankVelt",
+  description:
+    "RankVelt GEO services build the entity clarity, quotable content and mention signals AI engines use when generating answers. From $525 per month.",
+},
 
 
 
