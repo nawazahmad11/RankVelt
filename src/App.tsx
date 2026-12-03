@@ -55,6 +55,38 @@ const LocalSEOLawyers = lazy(
   () => import("./pages/services/LocalSEOLawyers"),
 );
 
+const SeoForRoofingCompanies = lazy(
+  () => import("./pages/services/SeoForRoofingCompanies"),
+);
+
+const SeoForApplianceRepairCompanies = lazy(
+  () => import("./pages/services/SeoForApplianceRepairCompanies"),
+);
+
+const SeoForCleaningCompanies = lazy(
+  () => import("./pages/services/SeoForCleaningCompanies"),
+);
+
+const SeoForFlooringCompanies = lazy(
+  () => import("./pages/services/SeoForFlooringCompanies"),
+);
+
+const SeoForFenceCompanies = lazy(
+  () => import("./pages/services/SeoForFenceCompanies"),
+);
+
+const SeoForLocksmiths = lazy(
+  () => import("./pages/services/SeoForLocksmiths"),
+);
+
+const LocalSeoForMultiLocationBusinesses = lazy(
+  () => import("./pages/services/LocalSeoForMultiLocationBusinesses"),
+);
+
+const WhiteLabelSeoServices = lazy(
+  () => import("./pages/services/WhiteLabelSeoServices"),
+);
+
 
 const SeoServicesAbuDhabiService = lazy(
   () => import("./pages/services/SeoServicesAbuDhabiService"),
@@ -533,6 +565,46 @@ const App = () => (
           <Route
             path="/local-seo/lawyers"
             element={<LocalSEOLawyers />}
+          />
+
+          <Route
+            path="/local-seo/seo-for-roofing-companies"
+            element={<SeoForRoofingCompanies />}
+          />
+
+          <Route
+            path="/local-seo/seo-for-appliance-repair-companies"
+            element={<SeoForApplianceRepairCompanies />}
+          />
+
+          <Route
+            path="/local-seo/seo-for-cleaning-companies"
+            element={<SeoForCleaningCompanies />}
+          />
+
+          <Route
+            path="/local-seo/seo-for-flooring-companies"
+            element={<SeoForFlooringCompanies />}
+          />
+
+          <Route
+            path="/local-seo/seo-for-fence-companies"
+            element={<SeoForFenceCompanies />}
+          />
+
+          <Route
+            path="/local-seo/seo-for-locksmiths"
+            element={<SeoForLocksmiths />}
+          />
+
+          <Route
+            path="/local-seo/local-seo-for-multi-location-businesses"
+            element={<LocalSeoForMultiLocationBusinesses />}
+          />
+
+          <Route
+            path="/white-label-seo-services"
+            element={<WhiteLabelSeoServices />}
           />
             {/* Tools */}
             <Route

@@ -126,6 +126,31 @@ const hireSeoExpertConfig: SeoServicePageConfig = {
       "Your work is led personally by founder Nawaz Ahmad. No juniors and no handoffs.",
   },
 
+  tables: [
+    {
+      title: "What the $525 Retainer Covers",
+      columns: ["Included in the retainer", "What it means in practice"],
+      rows: [
+        [
+          "Technical fixes",
+          "The audit findings fixed in priority order, month by month",
+        ],
+        [
+          "On page work",
+          "Titles, structure, internal linking and page improvements",
+        ],
+        [
+          "Content",
+          "Briefs and drafts for the pages your buyers actually search for",
+        ],
+        [
+          "Reporting",
+          "One monthly report leading with calls and leads, plus the next work list",
+        ],
+      ],
+    },
+  ],
+
   processTitle: "How Hiring Works",
 
   process: [
@@ -224,6 +249,32 @@ const hireSeoExpertConfig: SeoServicePageConfig = {
           "Some businesses do not need anyone to do the work. They have a developer, a writer, or a small marketing team, and what they are missing is direction: which pages matter, what to fix first, and whether the advice they are already getting is sound. That is SEO consulting, and it is a different engagement from hiring an expert to execute.",
           "A consulting engagement with RankVelt is project based. It usually starts with a full audit of your site and your AI search visibility, turns into a written roadmap your own team can follow, and continues with scheduled reviews where we check the work, read the data with you, and reset priorities. If you later decide you would rather hand the execution over as well, it rolls into our monthly SEO service at 525 dollars per month, with the same specialist who wrote the roadmap.",
           "Consulting is the wrong buy if nobody on your side has the hours to do the work; a roadmap nobody implements is an expensive document. In that case, hire the expert instead and let the execution be our problem. We will tell you honestly which side of that line you are on before you pay for either.",
+        ],
+      },
+      {
+        heading: "What the $525 retainer covers",
+        paragraphs: [
+          "Owners shop for SEO help the hard way: a few quotes, a wide price spread and no shared definition of what the money buys. The retainer on this page is a fixed work list at a fixed price, so the comparison is about the work, not the sales process.",
+          "In public discussions, owners report retainers commonly quoted between $1,000 and $3,000 per month, with cheaper packages around $250 to $1,000 that usually cover little beyond basic checks and a report. Those figures are owner reported market talk, shared as context only. They are not our prices and not a promise of results. What they show is the shape of the market: below a certain price, the hours for real technical work, content and links simply are not there. One more pattern owners repeat in those threads: the engagement usually starts with an audit, sometimes sold separately as an SEO audit service, and the retainer is what fixes what the audit found.",
+        ],
+        links: [
+          {
+            label: "See our SEO Audit Services",
+            path: "/seo-audit-services",
+          },
+        ],
+      },
+      {
+        heading: "Before you hire anyone, confirm these five things",
+        paragraphs: [
+          "Before you sign with anyone, us included, get clear answers to five things:",
+        ],
+        bullets: [
+          "1. The work list. What exactly happens each month, in writing, the way the table above lists it.",
+          "2. The reporting. A sample report, leading with calls and leads, not only rankings.",
+          "3. The term. Ours is 3 months, then month by month. Long lock ins protect the seller, not you.",
+          "4. The communication. Who you talk to, and how fast they answer. You should be able to reach the person doing the work.",
+          "5. Ownership. Your website, your data and your content stay yours if you leave. If a provider will not answer these plainly, that is your answer.",
         ],
       },
     ],

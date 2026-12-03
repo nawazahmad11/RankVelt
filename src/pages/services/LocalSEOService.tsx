@@ -132,6 +132,37 @@ const localSeoConfig: SeoServicePageConfig = {
       "Your work is led personally by founder Nawaz Ahmad. No juniors and no handoffs.",
   },
 
+  tables: [
+    {
+      title: "What It Costs, in Full",
+      columns: ["Included in the $525 per month", "What it covers"],
+      rows: [
+        [
+          "Google Business Profile work",
+          "Categories, services, photos, posts, review replies",
+        ],
+        [
+          "Service and service area pages",
+          "Pages built and improved for the searches that bring calls",
+        ],
+        ["Citation cleanup", "Listings checked, fixed and kept consistent"],
+        ["Local link building", "Links from relevant local sources"],
+        [
+          "Content",
+          "Pages and posts answering real local buyer questions",
+        ],
+        [
+          "Call tracking and reporting",
+          "Tracked calls and one clear monthly report",
+        ],
+        [
+          "AI visibility check",
+          "A fixed panel of buyer questions run monthly on AI search engines",
+        ],
+      ],
+    },
+  ],
+
   processTitle: "A Practical Local SEO Process",
 
   process: [
@@ -248,6 +279,34 @@ const localSeoConfig: SeoServicePageConfig = {
             path: "/local-seo/electricians",
           },
           {
+            label: "SEO for Roofing Companies",
+            path: "/local-seo/seo-for-roofing-companies",
+          },
+          {
+            label: "SEO for Appliance Repair Companies",
+            path: "/local-seo/seo-for-appliance-repair-companies",
+          },
+          {
+            label: "SEO for Cleaning Companies",
+            path: "/local-seo/seo-for-cleaning-companies",
+          },
+          {
+            label: "SEO for Flooring Companies",
+            path: "/local-seo/seo-for-flooring-companies",
+          },
+          {
+            label: "SEO for Fence Companies",
+            path: "/local-seo/seo-for-fence-companies",
+          },
+          {
+            label: "SEO for Locksmiths",
+            path: "/local-seo/seo-for-locksmiths",
+          },
+          {
+            label: "Local SEO for Multi Location Businesses",
+            path: "/local-seo/local-seo-for-multi-location-businesses",
+          },
+          {
             label: "Read the Plumbing SEO Guide",
             path: "/blog/plumbing-seo-guide",
           },
@@ -281,6 +340,26 @@ const localSeoConfig: SeoServicePageConfig = {
             label: "Read our guide to local SEO pricing",
             path: "/blog/local-seo-pricing",
           },
+        ],
+      },
+      {
+        heading: "What it costs, in full",
+        paragraphs: [
+          "Local SEO is usually sold with a discovery call and a custom quote, which is why owners end up comparing numbers they cannot verify. In public discussions, local business owners say they are quoted anywhere from a few hundred dollars a month to $3,000 or more, with $1,000 to $2,000 a common range for an agency. Those figures are market talk from owners, shared here as context, not as our prices and not as a promise of any result.",
+          "Our price is printed on this page: $525 per month, on a 3 month term, with everything in the table above included. If you want the deeper breakdown of what moves the price up or down, our local SEO pricing guide covers it, and the pricing printed on this page matches it.",
+          "One more thing owners ask about in those same discussions: whether cheaper is better value. A $300 package that buys directory submissions and a ranking chart is not cheaper than real work. It is just less work. Judge any quote, including ours, by the work list and the reporting, not by the number alone.",
+        ],
+        links: [
+          {
+            label: "Read the local SEO pricing guide",
+            path: "/blog/local-seo-pricing",
+          },
+        ],
+      },
+      {
+        heading: "The guarantee, in writing",
+        paragraphs: [
+          "No honest agency can guarantee a ranking position, because Google controls the results and changes them constantly. What we guarantee is the work itself: the deliverables listed on this page, delivered each month, reported in a way you can check, with tracked calls as the measure. If we ever miss a deliverable, we say so in the report and make it up the following month. That is the guarantee, and it is the only kind worth having in SEO.",
         ],
       },
     ],
@@ -361,6 +440,56 @@ const localSeoConfig: SeoServicePageConfig = {
       question: "Should I hire a local SEO agency or handle local SEO myself?",
       answer:
         "The basics are genuinely doable yourself: claim and complete your Google Business Profile, keep your hours and services accurate, and ask happy customers for reviews. An agency earns its fee on the parts that take tools and repetition: citation consistency across directories, location and service page structure, review strategy, and tracking why a competitor holds a map spot you want. Many clients start with our free audit so the decision is based on their actual gaps, not a sales pitch.",
+    },
+    {
+      question: "What exactly will you do in the first 90 days?",
+      answer:
+        "Ask for the month by month plan before you sign. Ours is printed on the niche pages and summarised in the process section of this page: accuracy and foundations first, then pages and reviews, then content and links.",
+    },
+    {
+      question: "Who owns my website, my profile and my data if I leave?",
+      answer:
+        "You do, in writing. Any agency that registers your assets under its own accounts is holding you hostage, and it is common enough that owners warn each other about it in public threads.",
+    },
+    {
+      question: "How will I know if it is working?",
+      answer:
+        "Ask what the report leads with. If the answer is rankings, keep looking. The report should lead with tracked calls and leads, because those are what you are paying for.",
+    },
+    {
+      question: "What is NOT included in the price?",
+      answer:
+        "Get the exclusions in writing. Ours: paid ads, web design projects and anything outside the work list on this page. Everything in the table above is included.",
+    },
+    {
+      question: "What happens if I want to cancel?",
+      answer:
+        "Ask about the term and the exit before you ask about the price. Ours is 3 months, then month by month, and everything stays yours.",
+    },
+    {
+      question: "Who actually does the work?",
+      answer:
+        "Ask whether the work is done in house or passed to subcontractors you will never meet. At RankVelt the founder leads the work personally.",
+    },
+    {
+      question: "Can I see a sample of a real month's work?",
+      answer:
+        "Ask for a sample report or a sample work list. An agency that cannot show you what a month looks like is asking you to buy a promise.",
+    },
+    {
+      question: "Do you work with my competitors?",
+      answer:
+        "Ask directly. Taking money from two businesses chasing the same searches in the same town is a conflict, and you deserve a straight answer.",
+    },
+    {
+      question: "What do you need from me each month?",
+      answer:
+        "Ask about your own workload. Ours is small: approve pages, share job photos when you have them, and keep asking customers for reviews.",
+    },
+    {
+      question: "How do you handle AI search results?",
+      answer:
+        "Ask whether they check how your business appears in ChatGPT and Google AI answers, and how. Our method is a fixed panel of buyer questions, run monthly, reported as a trend.",
     },
 
   ],

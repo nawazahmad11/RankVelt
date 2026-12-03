@@ -24,6 +24,14 @@ type RelatedService = {
   path: string;
 };
 
+type ServiceTable = {
+  title: string;
+  intro?: string;
+  columns: string[];
+  rows: string[][];
+  note?: string;
+};
+
 export type SeoServicePageConfig = {
   slug: string;
   metaTitle: string;
@@ -86,6 +94,8 @@ export type SeoServicePageConfig = {
     note: string;
     founderNote: string;
   };
+
+  tables?: ServiceTable[];
 
   faqs: ServiceFaq[];
   relatedServices: RelatedService[];
@@ -536,6 +546,69 @@ const SeoServiceTemplate = ({
               <p className="mx-auto mt-3 max-w-xl text-sm font-semibold leading-relaxed text-white/75">
                 {config.pricing.founderNote}
               </p>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {config.tables && config.tables.length > 0 && (
+        <section className="border-t border-white/[0.06] py-16 sm:py-20">
+          <div className="mx-auto max-w-5xl px-6">
+            <div className="space-y-14">
+              {config.tables.map((table) => (
+                <div key={table.title}>
+                  <h2 className="text-2xl font-black tracking-tight sm:text-3xl">
+                    {table.title}
+                  </h2>
+
+                  {table.intro && (
+                    <p className="mt-4 text-base leading-relaxed text-white/65">
+                      {table.intro}
+                    </p>
+                  )}
+
+                  <div className="mt-6 overflow-x-auto rounded-2xl border border-white/10">
+                    <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+                      <thead>
+                        <tr className="bg-primary/[0.07]">
+                          {table.columns.map((column) => (
+                            <th
+                              key={column}
+                              className="border-b border-white/10 px-4 py-3 text-[11px] font-black uppercase tracking-[0.14em] text-primary"
+                            >
+                              {column}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+
+                      <tbody>
+                        {table.rows.map((row, rowIndex) => (
+                          <tr
+                            key={rowIndex}
+                            className="align-top odd:bg-white/[0.015]"
+                          >
+                            {row.map((cell, cellIndex) => (
+                              <td
+                                key={cellIndex}
+                                className="border-b border-white/[0.06] px-4 py-3 leading-relaxed text-white/70"
+                              >
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+
+                  {table.note && (
+                    <p className="mt-4 text-sm leading-relaxed text-white/55">
+                      {table.note}
+                    </p>
+                  )}
+                </div>
+              ))}
             </div>
           </div>
         </section>

@@ -190,6 +190,47 @@ const staticPageMeta: Record<string, RouteMeta> = {
     "RankVelt provides law firm SEO services that improve Google Maps visibility, local rankings, citations, reviews and qualified enquiries for legal practices.",
 },
 
+  "/local-seo/seo-for-roofing-companies": {
+    title: "SEO for Roofing Companies: Get More Roof Jobs From Google | RankVelt",
+    description:
+      "SEO for roofing companies that turns storm searches into booked jobs. Profile, service pages and tracked calls for $525 a month. See the plan.",
+  },
+  "/local-seo/seo-for-appliance-repair-companies": {
+    title: "SEO for Appliance Repair Companies | RankVelt",
+    description:
+      "SEO for appliance repair companies that wins same day repair calls. Accurate profile, service pages, tracked calls. $525 a month.",
+  },
+  "/local-seo/seo-for-cleaning-companies": {
+    title: "SEO for Cleaning Companies | RankVelt",
+    description:
+      "SEO for cleaning companies that fills recurring slots. Profiles, area pages and tracked calls for $525 a month. See the plan and timeline.",
+  },
+  "/local-seo/seo-for-flooring-companies": {
+    title: "SEO for Flooring Companies | RankVelt",
+    description:
+      "SEO for flooring companies that books more measure visits: project proof, suburb pages and tracked calls. From $525 a month, 3 month term.",
+  },
+  "/local-seo/seo-for-fence-companies": {
+    title: "SEO for Fence Companies | RankVelt",
+    description:
+      "SEO for fence companies built for spring estimate season: profile, service and town pages, tracked estimate calls. From $525 a month.",
+  },
+  "/local-seo/seo-for-locksmiths": {
+    title: "SEO for Locksmiths | RankVelt",
+    description:
+      "SEO for locksmiths built for emergency searches. Accurate GBP, service area pages and tracked calls for $525 a month. See the plan.",
+  },
+  "/local-seo/local-seo-for-multi-location-businesses": {
+    title: "Local SEO for Multi-Location Businesses | RankVelt",
+    description:
+      "Local SEO for multi location businesses: one profile per location, location pages and per location call tracking. From $525 a month.",
+  },
+  "/white-label-seo-services": {
+    title: "White Label SEO Services for Agencies | RankVelt",
+    description:
+      "White label SEO delivered under your brand: a clear process, reports your clients can read, a one client pilot, and delivery from $525 per month.",
+  },
+
 
 "/seo-services-abu-dhabi": {
   title: "SEO Services in Abu Dhabi for Growing Businesses | RankVelt",

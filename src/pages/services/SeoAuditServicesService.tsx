@@ -130,6 +130,50 @@ const seoAuditServicesConfig: SeoServicePageConfig = {
       "Your work is led personally by founder Nawaz Ahmad. No juniors and no handoffs.",
   },
 
+  tables: [
+    {
+      title: "Free Tool vs Full Audit",
+      columns: ["Check", "Free tool scan", "Full audit"],
+      rows: [
+        [
+          "Technical errors",
+          "Top level errors flagged",
+          "Every issue found, explained and ranked by impact",
+        ],
+        [
+          "Crawl and indexation",
+          "Basic status",
+          "Full crawl review, indexation problems traced to causes",
+        ],
+        [
+          "Content quality",
+          "Not covered",
+          "Page by page review against real buyer questions",
+        ],
+        [
+          "Competitors",
+          "Not covered",
+          "Why competitors outrank you, page by page",
+        ],
+        [
+          "AI search visibility",
+          "Not covered",
+          "Fixed panel of buyer questions tested on AI search engines",
+        ],
+        [
+          "Fix list",
+          "Generic tips",
+          "A prioritised roadmap your team or ours can execute",
+        ],
+        [
+          "Walkthrough",
+          "None",
+          "A plain language call explaining every finding",
+        ],
+      ],
+    },
+  ],
+
   processTitle:
     "A Thorough Audit Process",
 
@@ -242,6 +286,30 @@ const seoAuditServicesConfig: SeoServicePageConfig = {
         heading: "Which Type of Audit Does Your Site Need?",
         paragraphs: [
           "Most audits we run fall into three shapes. An eCommerce SEO audit looks at product and collection structure, duplicate and thin product pages, faceted navigation, and whether your money pages can be found and cited. A local SEO audit focuses on your Google Business Profile, citations, reviews and location pages, and why competitors appear in the map results when you do not. A technical SEO audit goes under the site: crawling, indexing, site architecture, structured data and Core Web Vitals. Many sites need a blend, and the scoping call is where we agree the mix before any work starts.",
+        ],
+      },
+      {
+        heading: "Free tool vs full audit",
+        paragraphs: [
+          "A free audit tool is a reasonable first look. It crawls your site, flags the obvious errors and gives you a score. Run one on your site using our free SEO tools page and you will get a useful starting list in minutes. What it cannot do is judge. It cannot tell you which of the forty flagged issues is costing you customers and which ones do not matter. It cannot read your pages the way a buyer does, compare them with the competitor who outranks you, or test whether AI search engines mention your business at all.",
+          "A full audit is the judgement layer on top of the scan. Every finding is checked by a person, ranked by impact and explained in plain language, with a fix order your own team can follow or ours can execute. Our SEO audit cost guide explains how audit pricing works and why the range is wide. The short version: a tool scan is free and instant, and a real audit is a fixed project fee quoted after a short scoping call, because the hours depend on the size of the site.",
+        ],
+        links: [
+          {
+            label: "Try the free SEO tools",
+            path: "/tools",
+          },
+          {
+            label: "Read the SEO audit cost guide",
+            path: "/blog/seo-audit-cost",
+          },
+        ],
+      },
+      {
+        heading: "What the full audit adds",
+        paragraphs: [
+          "Owners comparing audit quotes in public discussions make the same point from experience: the cheap automated report and the manual audit share a name and nothing else. The full audit adds the competitor comparison, the content review against real buyer questions, the AI visibility panel, and the walkthrough call where every finding is translated into what to do next. That is the difference between a list of errors and a plan.",
+          "If your site is small and your traffic is steady, the free scan plus your own fixes may be enough for now, and we will tell you that on the scoping call rather than sell you depth you do not need. If you are losing ground to competitors, planning a redesign, or cannot explain why enquiries dropped, the full audit is the right starting point.",
         ],
       },
     ],

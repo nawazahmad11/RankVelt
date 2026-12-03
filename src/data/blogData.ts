@@ -36515,6 +36515,2228 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <details><summary>Can lost rankings after a redesign be recovered?</summary><p>In most cases yes. Fix the redirects, restore removed content, remove accidental indexing blocks and request reindexing of key pages. Recovery usually builds over four to eight weeks, and it is faster the sooner the fixes land.</p></details>
 <p>If a redesign is on your calendar, the cheapest insurance is a pre launch check. Our <a href=\"/seo-audit-services\">free SEO audit</a> can be run against your staging site or straight after launch, covering the redirect map, indexing state and the pages that carry your traffic. Already launched and watching the numbers fall? Book a <a href=\"/strategy-call\">strategy call</a> quickly, because recovery is fastest in the first weeks, and we will tell you plainly what can be saved and how.</p>`,
   }
+  ,
+
+  {
+    id: "local-seo-cost",
+
+    title: "How Much Does Local SEO Cost in 2026? Real Prices Owners Actually Pay",
+
+    seoTitle: "How Much Does Local SEO Cost in 2026?",
+
+    metaDescription:
+      "Local SEO in 2026 costs most small businesses $800 to $3,000 a month, plus setup. See the real ranges, what drives the price, and what cheap SEO skips.",
+
+    ogTitle: "How Much Does Local SEO Cost in 2026? Real Prices Owners Actually Pay",
+
+    socialDescription:
+      "Local SEO in 2026 costs most small businesses $800 to $3,000 a month, plus setup. See the real ranges, what drives the price, and what cheap SEO skips.",
+
+    date: "Dec 20, 2026",
+    datePublished: "2026-12-20",
+    dateModified: "2026-12-20",
+
+    author: "RankVelt Editorial Team",
+    authorType: "Organization",
+
+    category: "LOCAL SEO",
+    readTime: "9 min read",
+
+    image: "/blog/local-seo-cost.webp",
+
+    imageAlt:
+      "Graphic showing the three local SEO price bands in 2026, from low competition towns to high competition cities, with most owners paying $1,000 to $3,000 a month",
+
+    excerpt:
+      "Local SEO in 2026 usually costs a small business between $800 and $3,000 per month, with a one time setup fee of $500 to $2,500 on top. Below are the real ranges business owners report paying, what actually drives the price, and how to tell a fair quote from a cheap one that skips the work.",
+
+    relatedPostIds: [
+      "local-seo-pricing",
+      "how-long-does-seo-take-to-see-results",
+      "local-seo-consultant",
+    ],
+
+    primaryService: {
+      title: "Local SEO",
+      description:
+        "Win local searches and AI answers with optimized profiles, citations, reviews, and location content that turns nearby searchers into customers.",
+      path: "/local-seo",
+    },
+
+    showStandardCta: true,
+
+    keyTakeaways: [
+      "Most owners report paying $1,000 to $3,000 per month for local SEO, plus a setup fee of $500 to $2,500; quiet markets sit lower and competitive cities higher.",
+      "The monthly price mostly buys hours of skilled work, so compare written work lists, not just totals.",
+      "Cheap quotes usually skip call tracking, location and service pages, real local links, review work and the monthly explanation.",
+      "Red flags include guaranteed number 1 rankings, no written deliverables, long lock ins and agencies holding your assets.",
+      "RankVelt's local SEO is $525 per month on a 3 month term with no setup fee, with the full work list printed on the page.",
+    ],
+
+    faqItems: [
+      {
+        question: "Is $500 a month for SEO a scam or fair?",
+        answer:
+          "It can be either. At $500 a month the hours available are limited, so it is only fair if the scope is honestly small and written down: profile management, citations, reviews and light fixes. It is a scam when $500 is sold with big promises, no written deliverables and reports you cannot check against phone calls.",
+      },
+      {
+        question: "Why is local SEO so expensive?",
+        answer:
+          "Because it is skilled monthly labour, not a product. Research, writing, technical fixes, link outreach and reporting all take hours every month, and competitive markets need more of each. The price reflects the hours and the competition, which is why the same service costs $800 in one town and $4,000 in another.",
+      },
+      {
+        question: "Do I need an SEO company, or can I do it myself?",
+        answer:
+          "You can do the basics yourself: claim and complete your Google Business Profile, fix your name, address and phone details everywhere, and ask happy customers for reviews. Most owners hire help when the next steps arrive: location pages, technical fixes, links and consistent monthly content. Time is the real deciding factor.",
+      },
+      {
+        question: "How long does SEO take before the phone starts ringing?",
+        answer:
+          "Owners generally hear early movement in 2 to 3 months, substantial results in 3 to 6 months, and 6 to 12 months in competitive markets. Anyone promising calls in the first few weeks is selling, not informing. What you should see from month one is the work itself, listed and reported.",
+      },
+      {
+        question: "Should I hire an agency or a freelancer for local SEO?",
+        answer:
+          "Both can work. Freelancers are often cheaper and fine for a narrow scope. Agencies cost more but cover more skills under one roof and keep going when one person is away. Either way, judge on the same things: written deliverables, tracked calls, a sample month, and ownership of your assets.",
+      },
+    ],
+
+    toc: [
+      {
+        id: "what-do-business-owners-actually-pay-for-local-seo",
+        title: "What do business owners actually pay for local SEO?",
+        level: 2,
+      },
+      {
+        id: "what-drives-the-price-of-local-seo-up-or-down",
+        title: "What drives the price of local SEO up or down?",
+        level: 2,
+      },
+      {
+        id: "what-does-cheap-seo-usually-skip",
+        title: "What does cheap SEO usually skip?",
+        level: 2,
+      },
+      {
+        id: "what-are-the-red-flags-in-a-local-seo-quote",
+        title: "What are the red flags in a local SEO quote?",
+        level: 2,
+      },
+      {
+        id: "where-does-rankvelts-525-per-month-honestly-sit",
+        title: "Where does RankVelt's $525 per month honestly sit?",
+        level: 2,
+      },
+      {
+        id: "a-quick-checklist-before-you-accept-any-quote",
+        title: "A quick checklist before you accept any quote",
+        level: 2,
+      },
+      {
+        id: "faqs",
+        title: "Frequently Asked Questions",
+        level: 2,
+      },
+    ],
+
+    content: `<p>Local SEO in 2026 usually costs a small business between $800 and $3,000 per month, with a one time setup fee of $500 to $2,500 on top. Quiet markets sit at the low end, competitive cities and trades sit at the high end, and some agencies charge $3,000 to $6,000 or more. Below are the real ranges business owners report paying, what actually drives the price, and how to tell a fair quote from a cheap one that skips the work.</p>
+
+<h2 id=\"what-do-business-owners-actually-pay-for-local-seo\">What do business owners actually pay for local SEO?</h2>
+
+<p>The ranges below come from what business owners and agencies say in public discussions about their own bills and quotes. They are market talk, not one company\'s price list, and they are the most honest picture available because no agency publishes a full rate card.</p>
+
+<table>
+      <thead>
+        <tr>
+          <th>Market type</th>
+          <th>Typical monthly cost</th>
+          <th>Typical setup fee</th>
+          <th>What that usually buys</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Low competition (small town, few rivals)</td>
+          <td>$800 to $1,500</td>
+          <td>$500 to $1,000</td>
+          <td>Google Business Profile work, citations, basic on page fixes, a few reviews a month</td>
+        </tr>
+        <tr>
+          <td>Medium competition (suburb or mid size city)</td>
+          <td>$1,500 to $3,000</td>
+          <td>$1,000 to $2,000</td>
+          <td>Everything above plus location and service pages, local links, monthly content</td>
+        </tr>
+        <tr>
+          <td>High competition (big city, tough trades like law or dentistry)</td>
+          <td>$3,000 to $6,000 or more</td>
+          <td>$1,500 to $2,500</td>
+          <td>Everything above plus heavier content, digital PR, and constant link building</td>
+        </tr>
+      </tbody>
+    </table>
+
+<p>Across almost every discussion, the most common band owners land on is $1,000 to $3,000 per month. Some owners pay as little as $500, and a few pay $5,000 or more, but those are the edges. One experienced voice in a pricing discussion advised not spending more than $1,500 to $2,000 a month unless the market clearly demands it, which is good advice for most local businesses.</p>
+
+<p>Two things in the table matter more than the totals. First, the setup fee is real and normal. Auditing the site, fixing the Google Business Profile, cleaning citations and setting up tracking takes concentrated work in month one, and many agencies charge for it separately. Second, the monthly price is mostly buying hours of skilled work. When two quotes differ by a lot, the difference is almost always how much work is actually done each month, not how clever the agency is.</p>
+
+<h2 id=\"what-drives-the-price-of-local-seo-up-or-down\">What drives the price of local SEO up or down?</h2>
+
+<p>Five things decide where your quote lands inside those ranges.</p>
+
+<p><strong>1. How competitive your market is.</strong> A plumber in a small town with four rivals needs far less work than a personal injury lawyer in a big city with forty. Competition is the single biggest price driver, because beating more and stronger rivals takes more content, more links and more time.</p>
+
+<p><strong>2. How many locations you have.</strong> Each location needs its own Google Business Profile, its own location page and its own reviews and citations. Two locations is not quite double the work of one, but it is much more than the same price. If you run several locations, read our guide to <a href=\"/local-seo-for-multi-location-businesses\">local SEO for multi location businesses</a> before comparing quotes.</p>
+
+<p><strong>3. The state of your website and profile today.</strong> A business starting from a clean site and an accurate profile pays for growth work. A business with a broken site, duplicate listings, a wrong address in fifty directories and a suspended profile pays for cleanup first. Cleanup is unglamorous, but skipping it wastes every dollar spent later.</p>
+
+<p><strong>4. How much content and how many links are included.</strong> Writing service pages, location pages and helpful local content costs money, and so does earning links from real local businesses and publications. Quotes that include serious content and link work every month will cost more than quotes that only promise to "optimise your profile."</p>
+
+<p><strong>5. Reporting and tracking.</strong> Proper call tracking, a report built on leads instead of rankings, and someone who explains the numbers each month all take time. Thin reporting is one of the first things cheap packages cut, which is why so many owners cannot tell whether their SEO is working. Our post on <a href=\"/how-to-tell-if-your-seo-company-is-working\">how to tell if your SEO company is working</a> lists exactly what a real report contains.</p>
+
+<h2 id=\"what-does-cheap-seo-usually-skip\">What does cheap SEO usually skip?</h2>
+
+<p>When a quote comes in far below the ranges above, something is being left out. It is rarely efficiency. Based on what owners report after switching from cheap providers, the skipped items are usually these:</p>
+
+<ul>
+<li><strong>Call tracking.</strong> Without it, nobody can prove the phone calls came from SEO, so the report leans on rankings and impressions instead.</li>
+<li><strong>Location and service pages.</strong> These are the pages that actually rank for "service plus town" searches and turn into calls. Skipping them leaves the homepage trying to do everything.</li>
+<li><strong>Real local links.</strong> Cheap packages often substitute directory submissions or low quality link blasts for links from businesses that serve the same customers.</li>
+<li><strong>Review work.</strong> A steady flow of genuine reviews, with prompts that name the service, is one of the strongest local ranking inputs. It takes ongoing effort, so it gets dropped.</li>
+<li><strong>Content that answers real questions.</strong> Cheap content is usually generic blog posts written for word count, not answers to the questions local customers actually ask.</li>
+<li><strong>The monthly explanation.</strong> If nobody walks you through what was done and what it produced, you are paying for activity you cannot judge.</li>
+</ul>
+
+<p>None of this means the most expensive quote is the best one. It means price only makes sense next to a written list of what will be done each month. Ask every agency for that list before you compare prices, and compare the lists, not just the totals.</p>
+
+<h2 id=\"what-are-the-red-flags-in-a-local-seo-quote\">What are the red flags in a local SEO quote?</h2>
+
+<p>Watch for these, because owners name them again and again after bad experiences:</p>
+
+<ol>
+<li><strong>A guaranteed number 1 ranking.</strong> Nobody can promise this, and honest agencies say so plainly. Our post on <a href=\"/what-can-an-seo-agency-guarantee\">what an SEO agency can guarantee</a> explains what can be promised instead.</li>
+<li><strong>No written deliverables.</strong> If the quote does not list the actual work, the work will shrink to whatever is easiest.</li>
+<li><strong>A long contract with no clear way out.</strong> Long lock ins protect the agency, not you. Fair terms state the length and the cancellation terms in writing.</li>
+<li><strong>You do not own your assets.</strong> Your website, Google Business Profile, analytics and call tracking should be in your name. If the agency holds them, leaving means starting over.</li>
+<li><strong>Reports full of rankings while the phone stays quiet.</strong> Rankings are a means. Calls, direction requests and form leads are the point.</li>
+<li><strong>A price far below everyone else with no explanation.</strong> There is always a reason, and it is usually less work.</li>
+</ol>
+
+<h2 id=\"where-does-rankvelts-525-per-month-honestly-sit\">Where does RankVelt\'s $525 per month honestly sit?</h2>
+
+<p>Our <a href=\"/local-seo-services\">local SEO services</a> cost $525 per month, with a 3 month term and no setup fee. That is below the ranges above, so it deserves a straight explanation rather than a sales line.</p>
+
+<p>The price is possible for three honest reasons. We are a small team, not a large agency with layers of account managers. The scope is fixed and focused on local search: Google Business Profile work, citations, location and service pages, local links, content and monthly reporting on calls and leads. And we do not charge a setup fee because the first month work is part of the term, not a separate bill.</p>
+
+<p>What $525 does not buy is also worth saying. It is not the right fit for a business fighting forty rivals in a major city on a deadline, or for a company that needs heavy digital PR every month. For a local business in a normal market that wants the core work done properly and reported honestly, it covers the full job. If you want to check the starting point first, our <a href=\"/seo-audit-services\">free SEO audit</a> shows what your site and profile need before you spend anything, and you can test individual checks with our <a href=\"/tools\">free SEO tools</a>.</p>
+
+<p>If you are comparing quotes right now, bring them to a <a href=\"/strategy-call\">strategy call</a>. We will tell you plainly whether our price fits your market, and if it does not, what level of spend actually would.</p>
+
+<h2 id=\"a-quick-checklist-before-you-accept-any-quote\">A quick checklist before you accept any quote</h2>
+
+<ol>
+<li>Is the monthly work listed in writing, month by month?</li>
+<li>Is there a setup fee, and what exactly does it cover?</li>
+<li>What is the contract length, and what are the cancellation terms?</li>
+<li>Will calls and form leads be tracked, and will the report show them?</li>
+<li>Do you own the website, the Google profile, the analytics and the tracking?</li>
+<li>Can they show a sample month of work, or walk you through a similar business?</li>
+<li>What timeline do they honestly expect: early movement in 2 to 3 months, substantial results in 3 to 6, longer in tough markets?</li>
+</ol>
+
+<p>If a quote answers all seven clearly, the price is probably fair for the work promised, whichever range it falls in.</p>
+
+<h2 id=\"faqs\">Frequently Asked Questions</h2>
+
+<details>
+        <summary>Is $500 a month for SEO a scam or fair?</summary>
+        <p>It can be either. At $500 a month the hours available are limited, so it is only fair if the scope is honestly small and written down: profile management, citations, reviews and light fixes. It is a scam when $500 is sold with big promises, no written deliverables and reports you cannot check against phone calls.</p>
+      </details>
+
+<details>
+        <summary>Why is local SEO so expensive?</summary>
+        <p>Because it is skilled monthly labour, not a product. Research, writing, technical fixes, link outreach and reporting all take hours every month, and competitive markets need more of each. The price reflects the hours and the competition, which is why the same service costs $800 in one town and $4,000 in another.</p>
+      </details>
+
+<details>
+        <summary>Do I need an SEO company, or can I do it myself?</summary>
+        <p>You can do the basics yourself: claim and complete your Google Business Profile, fix your name, address and phone details everywhere, and ask happy customers for reviews. Most owners hire help when the next steps arrive: location pages, technical fixes, links and consistent monthly content. Time is the real deciding factor.</p>
+      </details>
+
+<details>
+        <summary>How long does SEO take before the phone starts ringing?</summary>
+        <p>Owners generally hear early movement in 2 to 3 months, substantial results in 3 to 6 months, and 6 to 12 months in competitive markets. Anyone promising calls in the first few weeks is selling, not informing. What you should see from month one is the work itself, listed and reported.</p>
+      </details>
+
+<details>
+        <summary>Should I hire an agency or a freelancer for local SEO?</summary>
+        <p>Both can work. Freelancers are often cheaper and fine for a narrow scope. Agencies cost more but cover more skills under one roof and keep going when one person is away. Either way, judge on the same things: written deliverables, tracked calls, a sample month, and ownership of your assets.</p>
+      </details>`,
+  },
+
+  {
+    id: "how-to-tell-if-your-seo-company-is-working",
+
+    title: "How to Tell If Your SEO Company Is Working: The Signs That Matter",
+
+    seoTitle: "How to Tell If Your SEO Company Is Working",
+
+    metaDescription:
+      "Your SEO is working if qualified calls, direction requests and form leads are rising and tracked. Learn the real signs, the vanity signs, and what a real report shows.",
+
+    ogTitle: "How to Tell If Your SEO Company Is Working: The Signs That Matter",
+
+    socialDescription:
+      "Your SEO is working if qualified calls, direction requests and form leads are rising and tracked. Learn the real signs, the vanity signs, and what a real report shows.",
+
+    date: "Dec 21, 2026",
+    datePublished: "2026-12-21",
+    dateModified: "2026-12-21",
+
+    author: "RankVelt Editorial Team",
+    authorType: "Organization",
+
+    category: "SEO SERVICES",
+    readTime: "9 min read",
+
+    image: "/blog/how-to-tell-if-your-seo-company-is-working.webp",
+
+    imageAlt:
+      "Comparison graphic of the real signs an SEO company is working, rising calls and leads, against vanity signs like rankings and impressions",
+
+    excerpt:
+      "Your SEO company is working if the things that make you money are measurably rising: qualified phone calls, direction requests, form leads and bookings from search. Rankings going up while the phone stays quiet is not working, whatever the report says.",
+
+    relatedPostIds: [
+      "seo-package-pricing",
+      "how-long-does-seo-take-to-see-results",
+      "seo-mistakes-small-business-owners-make",
+    ],
+
+    primaryService: {
+      title: "Hire an SEO Expert",
+      description:
+        "Senior-led SEO strategy, technical fixes and content, with clear monthly reporting and direct access to the person doing the work, from $525/month.",
+      path: "/hire-seo-expert",
+    },
+
+    showStandardCta: true,
+
+    keyTakeaways: [
+      "Judge SEO on qualified calls, direction requests, form leads and cost per lead, tracked and trending over a quarter.",
+      "Rankings, impressions and traffic with no source breakdown are vanity signs that can hide a flat local business.",
+      "A real monthly report names the work completed and planned, shows honest bad news, and lives in accounts you own.",
+      "A closed loop traces each lead back to the page and search that produced it, so budget follows evidence.",
+      "Run the 15 minute monthly check: five questions on calls, leads, cost per lead, completed work and next month's plan.",
+    ],
+
+    faqItems: [
+      {
+        question: "My rankings went up but the phone is quiet. Is the SEO working?",
+        answer:
+          "Not yet, and maybe not at all. Rankings only matter when they are for searches your buyers use, in your area, and when the page they land on turns visits into calls. Ask for the call and lead numbers behind the ranking report. If nobody is tracking them, that is the first thing to fix.",
+      },
+      {
+        question: "How many leads should SEO bring each month?",
+        answer:
+          "There is no honest universal number, because it depends on your market size, your services and your prices. What you can demand is a tracked baseline and a rising trend: your agency should know your current qualified leads per month and show that number growing over each quarter.",
+      },
+      {
+        question: "What if my agency says rankings take time and shows only rankings?",
+        answer:
+          "Time is a fair point for the first few months; rankings as the only evidence is not. Ask for the work list and the tracking setup in month one, and the lead trend from month three. An agency doing real work will welcome those questions, because the answers make them look good.",
+      },
+      {
+        question: "Can I check my SEO results myself without agency tools?",
+        answer:
+          "Yes, at a basic level. Your Google Business Profile insights show calls, direction requests and searches. Your phone and inbox show the enquiries. Compare the same month across a quarter, and ask your agency to explain any gap between their report and what you can see yourself.",
+      },
+      {
+        question: "When should I fire my SEO company?",
+        answer:
+          "When three things stay true for months: no itemised work you can verify, no tracked lead trend, and no straight answers to the five questions above. One slow month is normal in SEO. Six months of fog is a business model, and it is not yours.",
+      },
+    ],
+
+    toc: [
+      {
+        id: "what-are-the-real-signs-your-seo-is-working",
+        title: "What are the real signs your SEO is working?",
+        level: 2,
+      },
+      {
+        id: "what-are-the-vanity-signs-that-hide-failure",
+        title: "What are the vanity signs that hide failure?",
+        level: 2,
+      },
+      {
+        id: "what-should-a-real-monthly-seo-report-contain",
+        title: "What should a real monthly SEO report contain?",
+        level: 2,
+      },
+      {
+        id: "the-closed-loop-knowing-which-searches-brought-the-lead",
+        title: "The closed loop: knowing which searches brought the lead",
+        level: 2,
+      },
+      {
+        id: "a-15-minute-monthly-check-you-can-do-yourself",
+        title: "A 15 minute monthly check you can do yourself",
+        level: 2,
+      },
+      {
+        id: "when-should-you-expect-to-see-these-signs",
+        title: "When should you expect to see these signs?",
+        level: 2,
+      },
+      {
+        id: "faqs",
+        title: "Frequently Asked Questions",
+        level: 2,
+      },
+    ],
+
+    content: `<p>Your SEO company is working if the things that make you money are measurably rising: qualified phone calls, direction requests, form leads and bookings from search. Rankings going up while the phone stays quiet is not working, whatever the report says. This post gives you the real signs, the vanity signs that hide failure, and the exact list of what a proper monthly report should contain, so you can judge any agency, including us.</p>
+
+<h2 id=\"what-are-the-real-signs-your-seo-is-working\">What are the real signs your SEO is working?</h2>
+
+<p>These are the signals that connect search to revenue. A good agency tracks all of them and shows you the trend, month by month.</p>
+
+<p><strong>Qualified calls are rising.</strong> Not just more calls, but calls from people who want what you sell, in the area you serve. Call tracking software records them, and the good ones can be marked as qualified, so you see real demand rather than robocalls and wrong numbers.</p>
+
+<p><strong>Direction requests are rising.</strong> When someone taps directions on your Google Business Profile, they are usually close to visiting. For shops, clinics, restaurants and showrooms, a steady rise in direction requests is one of the clearest signs local visibility is turning into foot traffic.</p>
+
+<p><strong>Form leads and bookings are rising.</strong> Quote requests, contact forms and online bookings from organic search should trend upward over a quarter. One busy week proves little; a three month trend proves a lot.</p>
+
+<p><strong>Cost per lead is falling or holding steady.</strong> Divide what you pay for SEO by the qualified leads it produced. If the work is compounding, each lead should cost the same or less over time, even as volume grows. This single number settles most arguments about value.</p>
+
+<p><strong>The right searches are finding you.</strong> You should be appearing for the searches that bring buyers: your services, in your towns, plus near me searches on mobile. Visibility for those matters. Visibility for random blog topics in other countries does not pay your bills.</p>
+
+<p><strong>Reviews are growing steadily.</strong> A slow, genuine flow of new reviews, including reviews that name the service, supports both rankings and trust. A flat review count for six months usually means nobody is working on it.</p>
+
+<p><strong>You understand your own report.</strong> This sign is easy to miss because it is about you, not the numbers. If, after three months, you can explain in your own words where your leads come from and what the agency did to earn them, the reporting is doing its job. If every report leaves you nodding along without really knowing, the agency is either hiding behind jargon or has nothing clearer to show you. A working relationship should make you more informed over time, not more dependent. Ask questions, and judge the answers: a good agency treats a curious client as an asset, and its explanations get simpler and more specific the longer you work together, because the evidence gets stronger.</p>
+
+<h2 id=\"what-are-the-vanity-signs-that-hide-failure\">What are the vanity signs that hide failure?</h2>
+
+<p>These numbers are not fake, but they are easy to inflate and they do not prove the phone should ring. Treat a report built mainly on them with suspicion.</p>
+
+<p><strong>Rankings alone.</strong> Being number 3 for a keyword nobody searches, or for a term that brings browsers rather than buyers, changes nothing. Rankings only matter for searches with buying intent in your area, and even then they are a means, not the result.</p>
+
+<p><strong>Impressions alone.</strong> Impressions rise when Google shows your site more, including for searches you rank 40th for and will never win a click from. Impressions are useful context inside a report. As the headline result, they are decoration.</p>
+
+<p><strong>Traffic with no source breakdown.</strong> A traffic graph that does not separate local organic visitors from blog readers in other countries can hide a flat local business behind a growing blog.</p>
+
+<p><strong>Work described in vague words.</strong> "We optimised your profile" and "ongoing SEO activities" are not deliverables. Real work has names: this page was built, these citations were fixed, these links were earned, these reviews were prompted.</p>
+
+<p><strong>Screenshots instead of data.</strong> A screenshot of a ranking tool cannot be checked, filtered or compared next month. Real reporting gives you numbers you can open yourself, in tools you have access to.</p>
+
+<h2 id=\"what-should-a-real-monthly-seo-report-contain\">What should a real monthly SEO report contain?</h2>
+
+<p>Here is the standard to hold any agency to. If your current report is missing most of this table, you do not have a reporting problem, you have an evidence problem.</p>
+
+<table>
+      <thead>
+        <tr>
+          <th>Metric or item</th>
+          <th>What it means</th>
+          <th>What good looks like</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Qualified calls from search</td>
+          <td>Calls from people who want your service, tracked and marked</td>
+          <td>Rising trend over the quarter, with the call source shown</td>
+        </tr>
+        <tr>
+          <td>Direction requests</td>
+          <td>People asking Google how to reach you</td>
+          <td>Steady growth as profile visibility grows</td>
+        </tr>
+        <tr>
+          <td>Form leads and bookings</td>
+          <td>Written enquiries and bookings from organic search</td>
+          <td>Rising trend, with the landing page named</td>
+        </tr>
+        <tr>
+          <td>Cost per lead</td>
+          <td>Your monthly SEO spend divided by qualified leads</td>
+          <td>Stable or falling as results compound</td>
+        </tr>
+        <tr>
+          <td>Target search visibility</td>
+          <td>Rankings and clicks for service plus town and near me searches</td>
+          <td>More of the right searches bringing clicks, not just impressions</td>
+        </tr>
+        <tr>
+          <td>Reviews</td>
+          <td>New genuine reviews and the average rating</td>
+          <td>A steady flow, with service names appearing in review text</td>
+        </tr>
+        <tr>
+          <td>Work completed</td>
+          <td>The exact deliverables finished this month</td>
+          <td>Named pages, fixes, citations and links you can open and check</td>
+        </tr>
+        <tr>
+          <td>Work planned</td>
+          <td>What happens next month and why</td>
+          <td>A short list tied to the goals above, agreed in advance</td>
+        </tr>
+      </tbody>
+    </table>
+
+<p>Two more things belong in every report even though they are not metrics. First, honest bad news: what did not work, and what changes because of it. A report that is only good news is a sales document. Second, access: you should be able to open the underlying analytics and call tracking yourself, in accounts you own. If you leave the agency, the data and the history leave with you.</p>
+
+<h2 id=\"the-closed-loop-knowing-which-searches-brought-the-lead\">The closed loop: knowing which searches brought the lead</h2>
+
+<p>Here is the idea that separates serious reporting from guesswork, in plain words. A closed loop means every lead can be traced back to where it came from.</p>
+
+<p>When someone calls, call tracking records which page they were on and, where possible, what they searched. When someone fills a form, the form quietly carries the page they landed on and the campaign or search that brought them. At the end of the month, instead of "traffic went up," you can say "the new appliance repair page for your second town brought eleven calls and four form leads, and three became jobs."</p>
+
+<p>You do not need perfect data for this to work. Phone calls will never be tracked as precisely as clicks, and that is fine. Even a rough loop changes the decisions: budget moves toward the pages and services that produce enquiries, and away from the ones that only produce impressions. If your agency cannot tell you which pages bring leads, they are reporting activity, not results. This is also why cost questions and measurement questions belong together; our breakdown of <a href=\"/local-seo-cost\">how much local SEO costs</a> shows what proper tracking is worth inside the monthly price.</p>
+
+<h2 id=\"a-15-minute-monthly-check-you-can-do-yourself\">A 15 minute monthly check you can do yourself</h2>
+
+<p>You do not need to be an SEO expert to audit your own report. Once a month, ask these five questions and write down the answers:</p>
+
+<ol>
+<li>How many qualified calls came from search this month, and how does that compare with three months ago?</li>
+<li>How many form leads and bookings came from organic search?</li>
+<li>What is my cost per lead this month?</li>
+<li>What exact work was completed, and can I open each item and see it?</li>
+<li>What is planned next month, and which result is it meant to move?</li>
+</ol>
+
+<p>If your agency answers all five quickly and clearly, keep them. If the answers are vague, delayed or replaced with a ranking screenshot, you have learned what you needed to know. The same five questions work before you hire anyone, too; they are built into how we report on our <a href=\"/local-seo-services\">local SEO services</a>, and they sit alongside the ownership and deliverables questions in our guide to <a href=\"/what-can-an-seo-agency-guarantee\">what an SEO agency can guarantee</a>.</p>
+
+<h2 id=\"when-should-you-expect-to-see-these-signs\">When should you expect to see these signs?</h2>
+
+<p>Honest timing matters, because judging month one by lead volume is unfair to everyone. Owners generally see the setup and cleanup work in month one, early movement in calls and visibility in months two to three, and substantial, steadier results in months three to six. Competitive markets take six to twelve months. What you should see from the very first month is the work itself, itemised, plus tracking in place so the later numbers can be believed.</p>
+
+<p>If after six months the work list is real but the lead trend is flat, the honest conversation is about market, offer and pricing, not just more SEO. A good agency starts that conversation itself. If after six months there is neither a work list nor a lead trend, there is nothing to discuss. You can also run your own starting check any time with a <a href=\"/seo-audit-services\">free SEO audit</a> or the checks in our <a href=\"/tools\">free SEO tools</a>, then compare what you find with what your report claims.</p>
+
+<h2 id=\"faqs\">Frequently Asked Questions</h2>
+
+<details>
+        <summary>My rankings went up but the phone is quiet. Is the SEO working?</summary>
+        <p>Not yet, and maybe not at all. Rankings only matter when they are for searches your buyers use, in your area, and when the page they land on turns visits into calls. Ask for the call and lead numbers behind the ranking report. If nobody is tracking them, that is the first thing to fix.</p>
+      </details>
+
+<details>
+        <summary>How many leads should SEO bring each month?</summary>
+        <p>There is no honest universal number, because it depends on your market size, your services and your prices. What you can demand is a tracked baseline and a rising trend: your agency should know your current qualified leads per month and show that number growing over each quarter.</p>
+      </details>
+
+<details>
+        <summary>What if my agency says rankings take time and shows only rankings?</summary>
+        <p>Time is a fair point for the first few months; rankings as the only evidence is not. Ask for the work list and the tracking setup in month one, and the lead trend from month three. An agency doing real work will welcome those questions, because the answers make them look good.</p>
+      </details>
+
+<details>
+        <summary>Can I check my SEO results myself without agency tools?</summary>
+        <p>Yes, at a basic level. Your Google Business Profile insights show calls, direction requests and searches. Your phone and inbox show the enquiries. Compare the same month across a quarter, and ask your agency to explain any gap between their report and what you can see yourself.</p>
+      </details>
+
+<details>
+        <summary>When should I fire my SEO company?</summary>
+        <p>When three things stay true for months: no itemised work you can verify, no tracked lead trend, and no straight answers to the five questions above. One slow month is normal in SEO. Six months of fog is a business model, and it is not yours.</p>
+      </details>`,
+  },
+
+  {
+    id: "what-can-an-seo-agency-guarantee",
+
+    title: "What Can an SEO Agency Guarantee? An Honest Answer",
+
+    seoTitle: "What Can an SEO Agency Guarantee?",
+
+    metaDescription:
+      "An honest SEO agency can guarantee the work, the reporting and the communication, never a ranking position. See which guarantee claims are honest and which are red flags.",
+
+    ogTitle: "What Can an SEO Agency Guarantee? An Honest Answer",
+
+    socialDescription:
+      "An honest SEO agency can guarantee the work, the reporting and the communication, never a ranking position. See which guarantee claims are honest and which are red flags.",
+
+    date: "Dec 22, 2026",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+
+    author: "RankVelt Editorial Team",
+    authorType: "Organization",
+
+    category: "SEO SERVICES",
+    readTime: "9 min read",
+
+    image: "/blog/what-can-an-seo-agency-guarantee.webp",
+
+    imageAlt:
+      "Two panel graphic listing what an SEO agency can guarantee, the work and the reporting, and what it cannot, rankings and traffic",
+
+    excerpt:
+      "An SEO agency can honestly guarantee three things: the work it will do, the reporting it will give you, and how it will communicate. It cannot honestly guarantee a ranking position, a traffic number or a set number of leads, because Google controls the results, not the agency.",
+
+    relatedPostIds: [
+      "seo-freelancer-vs-agency",
+      "in-house-vs-outsourced-seo",
+      "seo-package-pricing",
+    ],
+
+    primaryService: {
+      title: "Hire an SEO Expert",
+      description:
+        "Senior-led SEO strategy, technical fixes and content, with clear monthly reporting and direct access to the person doing the work, from $525/month.",
+      path: "/hire-seo-expert",
+    },
+
+    showStandardCta: true,
+
+    keyTakeaways: [
+      "No agency can guarantee a ranking position, a traffic number or a set number of leads, because Google controls the results.",
+      "Honest guarantees cover written deliverables, lead based reporting, communication rhythm, ownership of your assets and clear terms.",
+      "Ranking guarantees, secret sauce claims and guaranteed traffic are red flags; guaranteed link counts reward harmful link building.",
+      "Put the guarantees in the written agreement, with a progress checkpoint at 90 to 100 days against agreed indicators.",
+    ],
+
+    faqItems: [
+      {
+        question: "Can an SEO agency guarantee number 1 rankings?",
+        answer:
+          "No. Rankings are decided by Google, and Google itself warns against companies that guarantee them. An agency can guarantee its work, its reporting and its communication. A number 1 promise is a red flag, because it can only be kept by luck, by choosing keywords nobody wants, or by risky shortcuts.",
+      },
+      {
+        question: "What is a fair guarantee to ask for instead?",
+        answer:
+          "Ask for the deliverables in writing, monthly reporting on calls and leads, ownership of your accounts and data, clear cancellation terms, and a progress review at 90 to 100 days against indicators you agree at the start. Every one of those is inside the agency's control, so every one can genuinely be guaranteed.",
+      },
+      {
+        question: "Is a money back guarantee a good sign?",
+        answer:
+          "Usually not in SEO. It sounds safe, but the conditions are often narrow, the period too short for SEO to work, or the guarantee is quietly priced into a higher fee. A short initial term with clear deliverables protects you better than a refund promise wrapped in fine print.",
+      },
+      {
+        question: "How long should I give an agency before judging the guarantee?",
+        answer:
+          "Judge the work and reporting from month one, because those are guaranteed immediately. Judge progress at the 90 to 100 day checkpoint. Judge lead results over 3 to 6 months, and longer in competitive markets. If the guaranteed items are missing early, do not wait for the results argument; the contract is already being broken.",
+      },
+      {
+        question: "What if my current agency guaranteed rankings and delivered nothing?",
+        answer:
+          "Check what you own before you do anything else: the website, the profile, the analytics and the tracking should be in your name. Then get an independent view of the site's current state with a free SEO audit or our free SEO tools, so your next decision is based on evidence, not on another promise.",
+      },
+    ],
+
+    toc: [
+      {
+        id: "why-can-no-agency-guarantee-a-ranking",
+        title: "Why can no agency guarantee a ranking?",
+        level: 2,
+      },
+      {
+        id: "what-can-an-honest-agency-guarantee",
+        title: "What can an honest agency guarantee?",
+        level: 2,
+      },
+      {
+        id: "which-guarantee-claims-are-honest-and-which-are-red-flags",
+        title: "Which guarantee claims are honest, and which are red flags?",
+        level: 2,
+      },
+      {
+        id: "what-does-honest-guarantee-language-look-like",
+        title: "What does honest guarantee language look like?",
+        level: 2,
+      },
+      {
+        id: "how-do-you-put-the-honest-guarantees-into-an-agreement",
+        title: "How do you put the honest guarantees into an agreement?",
+        level: 2,
+      },
+      {
+        id: "what-should-you-do-when-an-agency-offers-a-ranking-guarantee",
+        title: "What should you do when an agency offers a ranking guarantee?",
+        level: 2,
+      },
+      {
+        id: "a-short-checklist-of-what-to-get-guaranteed-in-writing",
+        title: "A short checklist of what to get guaranteed in writing",
+        level: 2,
+      },
+      {
+        id: "faqs",
+        title: "Frequently Asked Questions",
+        level: 2,
+      },
+    ],
+
+    content: `<p>An SEO agency can honestly guarantee three things: the work it will do, the reporting it will give you, and how it will communicate. It cannot honestly guarantee a ranking position, a traffic number or a set number of leads, because Google controls the results, not the agency. If an agency promises you the number 1 spot, they are promising something that is not theirs to give, and experienced buyers treat that promise as a warning sign, not a selling point.</p>
+
+<h2 id=\"why-can-no-agency-guarantee-a-ranking\">Why can no agency guarantee a ranking?</h2>
+
+<p>Because the ranking is decided by Google\'s systems, using hundreds of signals, your competitors\' work, and changes nobody outside Google controls. Your agency controls its own effort: the pages it builds, the fixes it makes, the links it earns, the profile it manages. It does not control the outcome of that effort with certainty, any more than a lawyer controls a verdict or a coach controls the score.</p>
+
+<p>This is not a technicality. Google itself warns businesses to be wary of SEO companies that guarantee rankings. When the platform that runs the results says a guarantee is impossible, an agency offering one is either careless with the truth or planning to take shortcuts that put your site at risk, such as buying links or building spam pages that work briefly and then get the site penalised.</p>
+
+<p>So the honest question is not "what results do you guarantee?" It is "what exactly will you do, how will I see it, and what happens if it is not working?" Those questions have real answers, and a good agency gives them in writing before you sign.</p>
+
+<h2 id=\"what-can-an-honest-agency-guarantee\">What can an honest agency guarantee?</h2>
+
+<p>These are promises fully inside an agency\'s control, which is exactly why they can be guaranteed.</p>
+
+<p><strong>A written list of deliverables.</strong> The specific work, month by month: which pages, which fixes, which citations, how much content, what link work. If it is not written, it is not guaranteed, and it will quietly shrink.</p>
+
+<p><strong>Reporting on leads, not just rankings.</strong> A monthly report that shows qualified calls, direction requests, form leads and cost per lead, in accounts you can open yourself. Our post on <a href=\"/how-to-tell-if-your-seo-company-is-working\">how to tell if your SEO company is working</a> lists the full contents of a real report.</p>
+
+<p><strong>Communication you can set your watch by.</strong> A named person, a regular update rhythm, and straight answers when something is not working, including bad news delivered early rather than hidden until renewal time.</p>
+
+<p><strong>Ownership of your assets.</strong> Your website, Google Business Profile, analytics and call tracking stay in your name. If you leave, everything leaves with you, including the data history.</p>
+
+<p><strong>Clear terms.</strong> The contract length, the price and the cancellation terms in plain writing, agreed before work starts. Our <a href=\"/local-seo-services\">local SEO services</a> run on a 3 month term at $525 per month, stated openly, because terms you have to dig for are terms designed to surprise you.</p>
+
+<p><strong>Honest timelines.</strong> Early movement in 2 to 3 months, substantial results in 3 to 6, competitive markets 6 to 12. An agency can guarantee it will tell you this on day one instead of promising the phone will ring in week two.</p>
+
+<h2 id=\"which-guarantee-claims-are-honest-and-which-are-red-flags\">Which guarantee claims are honest, and which are red flags?</h2>
+
+<p>Use this table when you compare agencies. It is the fastest way to sort confidence from salesmanship.</p>
+
+<table>
+      <thead>
+        <tr>
+          <th>Guarantee claim</th>
+          <th>Honest or red flag</th>
+          <th>Why</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>"We guarantee the work listed here, every month"</td>
+          <td>Honest</td>
+          <td>The work is inside the agency\'s control, and you can verify each item</td>
+        </tr>
+        <tr>
+          <td>"We guarantee a monthly report on calls and leads"</td>
+          <td>Honest</td>
+          <td>Reporting is a process the agency owns end to end</td>
+        </tr>
+        <tr>
+          <td>"You own your website, profile and data"</td>
+          <td>Honest</td>
+          <td>A structural promise the agency can simply keep</td>
+        </tr>
+        <tr>
+          <td>"Tangible progress within 90 to 100 days, measured on agreed indicators"</td>
+          <td>Mostly honest</td>
+          <td>Fair if the indicators are defined in writing and are not a ranking position</td>
+        </tr>
+        <tr>
+          <td>"We guarantee number 1 on Google"</td>
+          <td>Red flag</td>
+          <td>Google decides rankings; nobody can sell what they do not control</td>
+        </tr>
+        <tr>
+          <td>"Guaranteed first page in 30 days"</td>
+          <td>Red flag</td>
+          <td>The timeline and the outcome are both outside the agency\'s control</td>
+        </tr>
+        <tr>
+          <td>"We have a secret sauce Google does not know about"</td>
+          <td>Red flag</td>
+          <td>Real methods are explainable; secrecy protects the seller, not you</td>
+        </tr>
+        <tr>
+          <td>"We are a Google partner, so we get priority"</td>
+          <td>Red flag</td>
+          <td>Google does not give any agency ranking priority; the claim borrows trust it has not earned</td>
+        </tr>
+        <tr>
+          <td>"Guaranteed traffic or your money back"</td>
+          <td>Red flag</td>
+          <td>Traffic can be bought cheaply from the wrong places; the guarantee hides worthless visits</td>
+        </tr>
+        <tr>
+          <td>"Guaranteed number of backlinks per month"</td>
+          <td>Red flag</td>
+          <td>Counting links rewards low quality link building that can harm the site</td>
+        </tr>
+      </tbody>
+    </table>
+
+<p>One model you will see in discussions among practitioners is worth copying into any agreement: tangible results within 90 to 100 days, defined as agreed indicators moving, such as more tracked calls, more direction requests and better visibility for your money searches. That is a guarantee about progress and effort meeting, not about a position, and it gives both sides a fair checkpoint.</p>
+
+<h2 id=\"what-does-honest-guarantee-language-look-like\">What does honest guarantee language look like?</h2>
+
+<p>Honest language names the controllable thing, the measure and the checkpoint. Compare these two styles:</p>
+
+<p>Sales language: "We guarantee top rankings and a flood of traffic, fast."</p>
+
+<p>Honest language: "We guarantee the deliverables in this plan, a monthly report on your calls and leads that you can open yourself, and a review at day 90 against the indicators we agree today. We do not guarantee a ranking position, because Google decides that, and any agency that promises it is not being straight with you."</p>
+
+<p>The second version is longer and less exciting. That is the point. It survives being checked. When an agency writes this way in the proposal, it usually works this way too, because the same care shows up in the reporting and the monthly explanations.</p>
+
+<h2 id=\"how-do-you-put-the-honest-guarantees-into-an-agreement\">How do you put the honest guarantees into an agreement?</h2>
+
+<p>A guarantee that lives in a sales call protects nobody, so move each one into the written agreement before work starts. Keep it simple. The agreement should name the deliverables for the first three months, the report you will receive each month and what it contains, the accounts and data that stay in your name, the price and term, the cancellation terms, and the date of the first progress review. None of this needs a lawyer\'s vocabulary; plain sentences both sides understand are stronger than impressive ones nobody can test.</p>
+
+<p>Two details are worth insisting on. First, the checkpoint needs agreed indicators, chosen while everyone is calm: for a local business, tracked calls, direction requests, form leads and visibility for the searches that bring buyers are the natural set. Second, the agreement should say what happens at that checkpoint if the indicators have not moved: a change of plan, a frank conversation about fit, or a clean exit under the cancellation terms. An agency that believes in its work will write that down without flinching, because it expects the checkpoint to go well. An agency that resists writing any of it is telling you, early and cheaply, how it will behave when results are questioned later.</p>
+
+<h2 id=\"what-should-you-do-when-an-agency-offers-a-ranking-guarantee\">What should you do when an agency offers a ranking guarantee?</h2>
+
+<p>Do not argue. Just ask three follow ups and watch the answers:</p>
+
+<ol>
+<li>"Guaranteed in writing, with what remedy if it does not happen?" Vague remedies mean the guarantee is decoration.</li>
+<li>"Which exact searches, in which locations, measured where?" Guarantee sellers usually retreat to easy keywords nobody searches.</li>
+<li>"What methods will you use to hit it that fast?" If the answer cannot be explained plainly, the method is probably a risk to your site.</li>
+</ol>
+
+<p>Then compare what is left with the honest guarantees above: deliverables in writing, lead based reporting, your ownership of everything, and a 90 day checkpoint. That package protects you far better than a position promise, because every part of it can be checked while there is still time to act. If you want a second opinion on a proposal you have been given, bring it to a <a href=\"/strategy-call\">strategy call</a> and we will go through it line by line. And if you are still comparing prices, our guide to <a href=\"/local-seo-cost\">how much local SEO costs</a> shows what the money should be buying at each level.</p>
+
+<h2 id=\"a-short-checklist-of-what-to-get-guaranteed-in-writing\">A short checklist of what to get guaranteed in writing</h2>
+
+<ol>
+<li>The month by month deliverables list.</li>
+<li>The monthly report contents, including calls, leads and cost per lead.</li>
+<li>Your ownership of the website, profile, analytics and call tracking.</li>
+<li>The contract length, price and cancellation terms.</li>
+<li>A progress checkpoint at 90 to 100 days against agreed indicators.</li>
+<li>A named contact and a fixed update rhythm.</li>
+</ol>
+
+<p>If an agency will sign its name to those six, you do not need it to promise you the number 1 spot. You already have the guarantees that matter.</p>
+
+<h2 id=\"faqs\">Frequently Asked Questions</h2>
+
+<details>
+        <summary>Can an SEO agency guarantee number 1 rankings?</summary>
+        <p>No. Rankings are decided by Google, and Google itself warns against companies that guarantee them. An agency can guarantee its work, its reporting and its communication. A number 1 promise is a red flag, because it can only be kept by luck, by choosing keywords nobody wants, or by risky shortcuts.</p>
+      </details>
+
+<details>
+        <summary>What is a fair guarantee to ask for instead?</summary>
+        <p>Ask for the deliverables in writing, monthly reporting on calls and leads, ownership of your accounts and data, clear cancellation terms, and a progress review at 90 to 100 days against indicators you agree at the start. Every one of those is inside the agency\'s control, so every one can genuinely be guaranteed.</p>
+      </details>
+
+<details>
+        <summary>Is a money back guarantee a good sign?</summary>
+        <p>Usually not in SEO. It sounds safe, but the conditions are often narrow, the period too short for SEO to work, or the guarantee is quietly priced into a higher fee. A short initial term with clear deliverables protects you better than a refund promise wrapped in fine print.</p>
+      </details>
+
+<details>
+        <summary>How long should I give an agency before judging the guarantee?</summary>
+        <p>Judge the work and reporting from month one, because those are guaranteed immediately. Judge progress at the 90 to 100 day checkpoint. Judge lead results over 3 to 6 months, and longer in competitive markets. If the guaranteed items are missing early, do not wait for the results argument; the contract is already being broken.</p>
+      </details>
+
+<details>
+        <summary>What if my current agency guaranteed rankings and delivered nothing?</summary>
+        <p>Check what you own before you do anything else: the website, the profile, the analytics and the tracking should be in your name. Then get an independent view of the site\'s current state with a <a href=\"/seo-audit-services\">free SEO audit</a> or our <a href=\"/tools\">free SEO tools</a>, so your next decision is based on evidence, not on another promise.</p>
+      </details>`,
+  },
+
+  {
+    id: "are-image-filenames-a-ranking-factor",
+
+    title: "Are Image Filenames a Ranking Factor? What Google Actually Says",
+
+    seoTitle: "Are Image Filenames a Ranking Factor?",
+
+    metaDescription:
+      "Descriptive image filenames help Google understand your images, but a filename alone does not move page rankings. Here is what Google documents, and what matters more.",
+
+    ogTitle: "Are Image Filenames a Ranking Factor? What Google Actually Says",
+
+    socialDescription:
+      "Descriptive image filenames help Google understand your images, but a filename alone does not move page rankings. Here is what Google documents, and what matters more.",
+
+    date: "Dec 23, 2026",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+
+    author: "RankVelt Editorial Team",
+    authorType: "Organization",
+
+    category: "TECHNICAL SEO",
+    readTime: "9 min read",
+
+    image: "/blog/are-image-filenames-a-ranking-factor.webp",
+
+    imageAlt:
+      "Ranked list graphic showing what makes an image rank in Google Images, with the page and alt text at the top and the filename as a small clue at the bottom",
+
+    excerpt:
+      "No, an image filename by itself is not a ranking factor that moves your page up or down in Google search. A short, descriptive filename helps Google understand what the image shows, which matters for image search, so treat filenames as good hygiene, not a lever.",
+
+    relatedPostIds: [
+      "technical-seo-audit-services",
+      "crawl-budget-optimization",
+      "seo-audit-cost",
+    ],
+
+    primaryService: {
+      title: "SEO Audit Services",
+      description:
+        "A proper technical and AI-readiness audit with prioritised fixes, the classic foot-in-the-door to a stronger site.",
+      path: "/seo-audit-services",
+    },
+
+    showStandardCta: true,
+
+    keyTakeaways: [
+      "Google's documentation says descriptive filenames help it understand images; it never promises a page ranking benefit.",
+      "Alt text, surrounding text, the host page and image quality all matter more than the filename.",
+      "Do not mass rename existing images: renaming changes image URLs and can cost image search presence for no ranking gain.",
+      "Name new images in two to five plain words with hyphens, describing what the image shows, never stuffed with keywords.",
+    ],
+
+    faqItems: [
+      {
+        question: "Are image filenames a ranking factor, yes or no?",
+        answer:
+          "No, not for a page's position in web search. Google's documentation says descriptive filenames help it understand what an image shows, which supports image search and accessibility. That is a small understanding clue, not a ranking lever, and no filename change will move a page on its own.",
+      },
+      {
+        question: "What matters more, the filename or the alt text?",
+        answer:
+          "Alt text matters more. It describes the image directly, it serves people using screen readers, and Google treats it as a stronger clue about the image's subject. The page's own content and relevance matter more than both, for web search and for the images on the page.",
+      },
+      {
+        question: "Should I rename all the images on my site?",
+        answer:
+          "No. Renaming changes image URLs and can cost you image search presence and broken embeds, for no page ranking gain. Use descriptive names for new uploads, where it costs nothing, and only rename existing files when they are misleading or already being replaced.",
+      },
+      {
+        question: "Can keyword stuffed filenames hurt my site?",
+        answer:
+          "They can work against you in the sense that stuffing is a spam signal pattern, and at best it wastes the filename's small value. Name the image for what it shows, in two to five plain words, and leave your keywords to the places built for them: titles, headings and content.",
+      },
+      {
+        question: "Do image filenames help my images appear in Google Images?",
+        answer:
+          "A little, as one clue among stronger ones. What decides image search placement is the combination: a relevant host page, accurate alt text, helpful surrounding text and captions, and a clear, useful image. The filename supports that picture; it does not create it. If you are unsure where your site stands on basics like this, a free SEO audit will show you the order to fix things in.",
+      },
+    ],
+
+    toc: [
+      {
+        id: "what-does-google-actually-say-about-image-filenames",
+        title: "What does Google actually say about image filenames?",
+        level: 2,
+      },
+      {
+        id: "if-filenames-do-not-rank-pages-what-makes-images-rank-in-image-search",
+        title: "If filenames do not rank pages, what makes images rank in image search?",
+        level: 2,
+      },
+      {
+        id: "filename-versus-the-things-that-matter-more",
+        title: "Filename versus the things that matter more",
+        level: 2,
+      },
+      {
+        id: "does-renaming-all-your-existing-images-help",
+        title: "Does renaming all your existing images help?",
+        level: 2,
+      },
+      {
+        id: "how-should-you-name-image-files-a-short-practical-guide",
+        title: "How should you name image files? A short practical guide",
+        level: 2,
+      },
+      {
+        id: "when-do-good-filenames-genuinely-pay-off",
+        title: "When do good filenames genuinely pay off?",
+        level: 2,
+      },
+      {
+        id: "so-why-does-this-debate-never-die",
+        title: "So why does this debate never die?",
+        level: 2,
+      },
+      {
+        id: "faqs",
+        title: "Frequently Asked Questions",
+        level: 2,
+      },
+    ],
+
+    content: `<p>No, an image filename by itself is not a ranking factor that moves your page up or down in Google search. What Google\'s own documentation says is narrower and still useful: a short, descriptive filename helps Google understand what the image shows, which matters for image search and for how the image supports the page. Treat filenames as good hygiene, worth two minutes when you upload, and never as a lever that will rescue a weak page.</p>
+
+<h2 id=\"what-does-google-actually-say-about-image-filenames\">What does Google actually say about image filenames?</h2>
+
+<p>Google\'s image SEO guidance is public, and it recommends descriptive filenames in plain terms. Google explains that filenames give it clues about the subject of the image, and that a name like black-puppy-playing.jpg tells it far more than IMG_0023.jpg. The same guidance recommends descriptive alt text for the same reason: it helps Google understand the image, and it helps people using screen readers.</p>
+
+<p>Read that guidance carefully, though, and you will notice what it does not say. It never promises that renaming files will improve a page\'s position in web search. The guidance lives inside documentation about images: how they get understood, indexed and shown in Google Images. The filename is one small clue among many, and Google lists stronger context around it, including the page\'s content, the text near the image, the image caption and the page title.</p>
+
+<p>So the documented position is this: descriptive filenames help Google understand your images. Understanding an image is not the same as rewarding the page that hosts it. Conflating the two is how a minor housekeeping task gets sold as a ranking strategy.</p>
+
+<h2 id=\"if-filenames-do-not-rank-pages-what-makes-images-rank-in-image-search\">If filenames do not rank pages, what makes images rank in image search?</h2>
+
+<p>Images earn their places in Google Images through the overall context Google can verify, not through any single field. The main inputs are:</p>
+
+<p><strong>The page itself.</strong> An image on a relevant, well regarded page about the same subject starts ahead of the same image on a thin or unrelated page. Image search is still search; the host page carries most of the weight.</p>
+
+<p><strong>Alt text.</strong> A short, accurate description of what the image shows. Alt text is written for people first, especially people using screen readers, and Google uses it as a strong clue about the image\'s subject.</p>
+
+<p><strong>Surrounding text.</strong> The paragraphs, headings and captions near the image tell Google what the image is doing on the page. An image surrounded by text about the same topic is easy to place; an image dropped into unrelated content is not.</p>
+
+<p><strong>The filename.</strong> A genuine but minor clue, as covered above. Descriptive is better than a camera default name, and that is the whole of its power.</p>
+
+<p><strong>Image quality and usefulness.</strong> Clear, relevant, reasonably sized images that load fast and actually help the reader. A helpful diagram or a real photo of the work beats a decorative stock image, for readers and for search.</p>
+
+<p><strong>Technical basics.</strong> The image loads properly, is reachable by crawlers, and is included where relevant in structured data or image sitemaps for larger sites. Housekeeping again, but housekeeping that decides whether the image is in the index at all.</p>
+
+<p>Notice the pattern: the filename is the smallest item on the list, and everything above it is about the page and the reader. That ordering is the honest answer to the debate.</p>
+
+<h2 id=\"filename-versus-the-things-that-matter-more\">Filename versus the things that matter more</h2>
+
+<table>
+      <thead>
+        <tr>
+          <th>Element</th>
+          <th>What it does</th>
+          <th>How much it matters</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Page content and relevance</td>
+          <td>Tells Google what the page is about and whether it deserves to rank</td>
+          <td>The main factor, for the page and its images</td>
+        </tr>
+        <tr>
+          <td>Alt text</td>
+          <td>Describes the image for Google and for screen reader users</td>
+          <td>Strong clue for image understanding and image search</td>
+        </tr>
+        <tr>
+          <td>Surrounding text and captions</td>
+          <td>Places the image in context on the page</td>
+          <td>Strong supporting signal</td>
+        </tr>
+        <tr>
+          <td>Image quality and usefulness</td>
+          <td>Decides whether the image helps the reader</td>
+          <td>Matters for image search and for the page experience</td>
+        </tr>
+        <tr>
+          <td>Filename</td>
+          <td>Gives Google a small clue about the image subject</td>
+          <td>Minor hygiene, worth doing, not a ranking lever</td>
+        </tr>
+      </tbody>
+    </table>
+
+<h2 id=\"does-renaming-all-your-existing-images-help\">Does renaming all your existing images help?</h2>
+
+<p>For most sites, a mass renaming project is poor value for the time it takes, and it can do harm if done carelessly. Changing an image filename changes its URL, and image URLs collect their own history in image search. Rename a well indexed image without care and you can lose its image search presence, break embeds, and create a pile of housekeeping for no ranking gain on the page itself.</p>
+
+<p>The sensible approach is split in two. For new images, use descriptive names from the start, because it costs nothing at upload time. For existing images, leave them alone unless the name is actively misleading or the image is being replaced anyway. If you do rename important images, keep a list, check nothing breaks, and accept that the benefit is tidiness, not movement in the rankings.</p>
+
+<p>This is the same judgement call we make in a <a href=\"/seo-audit-services\">full SEO audit</a>: fix what blocks understanding and indexing first, and let small hygiene items ride along when files are touched anyway. Owners who want to check their alt text today can use the checker among our <a href=\"/tools\">free SEO tools</a> rather than starting a renaming project.</p>
+
+<h2 id=\"how-should-you-name-image-files-a-short-practical-guide\">How should you name image files? A short practical guide</h2>
+
+<p>When you do upload a new image, these five rules cover everything Google\'s guidance asks for:</p>
+
+<ol>
+<li><strong>Describe the image in a few words.</strong> black-puppy-playing.jpg says something. IMG_0023.jpg and screenshot-final-v2.jpg say nothing.</li>
+<li><strong>Keep it short.</strong> Two to five words is plenty. A filename is a label, not a sentence, and stuffing it with keywords looks exactly like what it is.</li>
+<li><strong>Use hyphens between words.</strong> Google reads hyphens as word separators in URLs and filenames, so use plumber-fixing-leak.jpg rather than underscores or joined words.</li>
+<li><strong>Use lowercase and plain characters.</strong> It avoids case sensitivity surprises between servers and keeps URLs clean.</li>
+<li><strong>Name the image, not the keyword you want to rank for.</strong> A photo of your team gets team-photo.jpg style naming based on what it shows. Naming every image with your target keyword is stuffing, and stuffing is the one filename behaviour that can genuinely work against you.</li>
+</ol>
+
+<p>Then spend the time you saved on the stronger items: accurate alt text, a useful caption where it helps, and text around the image that earns its place on the page.</p>
+
+<h2 id=\"when-do-good-filenames-genuinely-pay-off\">When do good filenames genuinely pay off?</h2>
+
+<p>There is one area where tidy image housekeeping, filenames included, earns real returns: businesses where customers browse visually and image search itself sends traffic. Recipes, home design, fashion, events, products and before and after work all get discovered through Google Images. In those cases an image that Google understands well, sitting on a relevant page with proper alt text and a descriptive filename, can win image search clicks that turn into enquiries. Owners in visual trades sometimes find image search is a genuine secondary channel, not a rounding error.</p>
+
+<p>Even there, be precise about the credit. The filename is the smallest part of why those images surface; the page topic, the alt text, the surrounding content and the quality of the image do the heavy lifting. The practical lesson is not "rename everything." It is "when images are a real channel for your business, run the whole image basics properly, filenames included, because the combined effect is worth having." A bakery or a flooring company gets more from one excellent, well described project gallery than from a weekend spent renaming old files, and our pages for trades like <a href=\"/seo-for-flooring-companies\">flooring companies</a> treat visuals as part of the local package for exactly that reason.</p>
+
+<h2 id=\"so-why-does-this-debate-never-die\">So why does this debate never die?</h2>
+
+<p>Because filenames are easy. Renaming fifty files feels like progress, takes an afternoon, and needs no strategy, no content and no links. Real ranking work, the kind covered in our guide to <a href=\"/local-seo-services\">local SEO services</a>, is slower and harder to package. Advice that promises movement from easy tasks will always travel further than advice that tells the truth about hard ones.</p>
+
+<p>There is also a grain of truth keeping the myth alive: sites that bother with descriptive filenames usually bother with alt text, captions and relevant pages too. The filename gets the credit for the company it keeps. When you see a well ranked page with perfectly named images, you are looking at a well run page overall, not proof that the filenames did the lifting.</p>
+
+<p>The verdict, plainly: name your images properly because it helps Google understand them and costs almost nothing. Do not rename your library, do not stuff keywords into filenames, and do not expect a single position of movement from it. Put the real effort into the page, the alt text and the reader, and let the filename be what it is: good manners, not a strategy.</p>
+
+<h2 id=\"faqs\">Frequently Asked Questions</h2>
+
+<details>
+        <summary>Are image filenames a ranking factor, yes or no?</summary>
+        <p>No, not for a page\'s position in web search. Google\'s documentation says descriptive filenames help it understand what an image shows, which supports image search and accessibility. That is a small understanding clue, not a ranking lever, and no filename change will move a page on its own.</p>
+      </details>
+
+<details>
+        <summary>What matters more, the filename or the alt text?</summary>
+        <p>Alt text matters more. It describes the image directly, it serves people using screen readers, and Google treats it as a stronger clue about the image\'s subject. The page\'s own content and relevance matter more than both, for web search and for the images on the page.</p>
+      </details>
+
+<details>
+        <summary>Should I rename all the images on my site?</summary>
+        <p>No. Renaming changes image URLs and can cost you image search presence and broken embeds, for no page ranking gain. Use descriptive names for new uploads, where it costs nothing, and only rename existing files when they are misleading or already being replaced.</p>
+      </details>
+
+<details>
+        <summary>Can keyword stuffed filenames hurt my site?</summary>
+        <p>They can work against you in the sense that stuffing is a spam signal pattern, and at best it wastes the filename\'s small value. Name the image for what it shows, in two to five plain words, and leave your keywords to the places built for them: titles, headings and content.</p>
+      </details>
+
+<details>
+        <summary>Do image filenames help my images appear in Google Images?</summary>
+        <p>A little, as one clue among stronger ones. What decides image search placement is the combination: a relevant host page, accurate alt text, helpful surrounding text and captions, and a clear, useful image. The filename supports that picture; it does not create it. If you are unsure where your site stands on basics like this, a <a href=\"/seo-audit-services\">free SEO audit</a> will show you the order to fix things in.</p>
+      </details>`,
+  },
+
+  {
+    id: "free-ai-seo-visibility-check",
+
+    title: "AI SEO Tracking Is Too Expensive: The Free Manual Method That Works",
+
+    seoTitle: "Free AI SEO Visibility Check: The Manual Method",
+
+    metaDescription:
+      "Paid AI tracking tools add up fast. Here is the free manual method: fixed buyer questions, 3 runs each, a weekly sheet, and the trend that actually matters.",
+
+    ogTitle: "AI SEO Tracking Is Too Expensive: The Free Manual Method That Works",
+
+    socialDescription:
+      "Paid AI tracking tools add up fast. Here is the free manual method: fixed buyer questions, 3 runs each, a weekly sheet, and the trend that actually matters.",
+
+    date: "Dec 24, 2026",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+
+    author: "RankVelt Editorial Team",
+    authorType: "Organization",
+
+    category: "AI SEARCH SEO",
+    readTime: "9 min read",
+
+    image: "/blog/free-ai-seo-visibility-check.webp",
+
+    imageAlt:
+      "Five step process graphic for the free AI SEO visibility check, from picking buyer questions to judging the weekly trend",
+
+    excerpt:
+      "You do not need a paid AI tracking tool to know whether AI answers mention your business. Pick 5 to 10 real buyer questions, run each one 3 times in ChatGPT, Perplexity and Google AI Overviews, record whether your business appears, and repeat weekly. The trend tells the truth.",
+
+    relatedPostIds: [
+      "ai-overview-tracker",
+      "how-to-measure-generative-engine-optimization",
+      "show-up-in-google-ai-overviews",
+    ],
+
+    primaryService: {
+      title: "AI SEO Agency",
+      description:
+        "AI-first SEO, AEO and GEO services built to win classic rankings and AI citations together, from $525/month.",
+      path: "/ai-seo-agency",
+    },
+
+    showStandardCta: true,
+
+    keyTakeaways: [
+      "Track AI visibility free with a fixed set of 5 to 10 real buyer questions, run 3 times each per engine, every week.",
+      "Record three things per question: mentioned or not, what the answer said, and which competitors were named.",
+      "Never judge a single run; AI answers vary, so only consistent patterns across weeks are real signals.",
+      "Treat wrong facts about your business as urgent and absence as slow; both are fixed by clearer sources, not by more checking.",
+      "A paid tool earns its fee only when locations, questions and reporting needs outgrow an hour a week.",
+    ],
+
+    faqItems: [
+      {
+        question: "How many questions should I track?",
+        answer:
+          "Start with 5 to 10. Fewer than 5 misses parts of your market, and more than 10 makes the weekly routine heavy enough that you will stop doing it. A small fixed set you actually repeat beats a large set you abandon.",
+      },
+      {
+        question: "Why run each question 3 times?",
+        answer:
+          "Because AI answers change between runs. Three runs show whether a mention is a pattern or an accident. A business mentioned in 3 of 3 runs is genuinely present in that answer. A business mentioned once in three runs is only on the edge.",
+      },
+      {
+        question: "Which engines should I check?",
+        answer:
+          "ChatGPT, Perplexity and Google AI Overviews cover where most buyers currently ask. Keep the results separate by engine, because the engines draw on different sources and often name different businesses for the same question.",
+      },
+      {
+        question: "How long before the manual method shows anything useful?",
+        answer:
+          "The first run is only a baseline. By week three or four you have a trend worth reading: which questions consistently name you, which consistently name competitors, and whether any wrong facts keep repeating. Judge movement across a month, not across days.",
+      },
+      {
+        question: "Can I just use a free tool tier instead?",
+        answer:
+          "Free tiers exist, and one is noted in owner discussions as allowing a limited number of prompts before payment. They are fine for a first look, but they usually show snapshots, and snapshots are the weak point of all AI tracking. Whatever you use, keep your own weekly sheet. The sheet is the memory that makes any tool meaningful.",
+      },
+    ],
+
+    toc: [
+      {
+        id: "why-do-ai-tracking-tools-feel-so-expensive",
+        title: "Why do AI tracking tools feel so expensive?",
+        level: 2,
+      },
+      {
+        id: "what-are-you-actually-trying-to-measure",
+        title: "What are you actually trying to measure?",
+        level: 2,
+      },
+      {
+        id: "what-is-the-free-manual-method-step-by-step",
+        title: "What is the free manual method, step by step?",
+        level: 2,
+      },
+      {
+        id: "what-should-your-weekly-tracking-sheet-look-like",
+        title: "What should your weekly tracking sheet look like?",
+        level: 2,
+      },
+      {
+        id: "how-do-you-run-the-weekly-check-without-it-eating-your-week",
+        title: "How do you run the weekly check without it eating your week?",
+        level: 2,
+      },
+      {
+        id: "how-do-you-read-the-results-without-fooling-yourself",
+        title: "How do you read the results without fooling yourself?",
+        level: 2,
+      },
+      {
+        id: "what-about-google-ai-overviews-specifically",
+        title: "What about Google AI Overviews specifically?",
+        level: 2,
+      },
+      {
+        id: "when-is-a-paid-ai-tracking-tool-worth-it",
+        title: "When is a paid AI tracking tool worth it?",
+        level: 2,
+      },
+      {
+        id: "faqs",
+        title: "Frequently Asked Questions",
+        level: 2,
+      },
+    ],
+
+    content: `<p>Yes. You do not need a paid AI tracking tool to know whether AI answers mention your business. Pick 5 to 10 real questions your buyers ask, run each one 3 times in ChatGPT, Perplexity and Google AI Overviews, write down whether your business appears, and repeat with the exact same questions every week. The trend across weeks tells you the truth. A single run tells you almost nothing.</p>
+
+<h2 id=\"why-do-ai-tracking-tools-feel-so-expensive\">Why do AI tracking tools feel so expensive?</h2>
+
+<p>Because most of them charge you every month to do a job that is, at its core, asking questions and writing down the answers. In public discussions among owners and practitioners, AI tracking tools are quoted in a band of roughly $25 to $100 per month, with some named tools at $100 per month. That is market talk, not a price list, but it explains the complaint: the tools feel expensive for what they return.</p>
+
+<p>There is a second problem owners raise in those same discussions. Some dashboards look polished but rest on thin data, and two AI engines rarely agree with each other. In one test mentioned in discussion, ChatGPT and Perplexity agreed on only 1 of 6 prompts. If answers shift from run to run and engine to engine, one neat score from one run is false confidence.</p>
+
+<p>None of this means tracking AI visibility is pointless. Buyers really are asking ChatGPT and AI Overviews which plumber, lawyer or shop to use. It means the measurement has to respect how unstable the answers are, which is what the manual method does for about an hour a week.</p>
+
+<h2 id=\"what-are-you-actually-trying-to-measure\">What are you actually trying to measure?</h2>
+
+<p>You are not measuring a ranking. AI answers do not have a fixed position 4 that you hold all month. You are measuring a habit: when a buyer asks a question in your market, does your business show up in the answer, and what does the answer say about you?</p>
+
+<p>That gives you three things worth recording:</p>
+
+<ol>
+<li><strong>Mentioned or not.</strong> Does your business name appear at all?</li>
+<li><strong>What is said.</strong> Is the description accurate? Wrong facts about your services, prices or location are a finding on their own.</li>
+<li><strong>Who appears instead.</strong> The competitors named in answers you are missing tell you who AI engines currently trust in your market.</li>
+</ol>
+
+<p>A paid tool packages these three things for you. The manual method gets you the same three things with a spreadsheet.</p>
+
+<h2 id=\"what-is-the-free-manual-method-step-by-step\">What is the free manual method, step by step?</h2>
+
+<p>This is the method experienced practitioners describe when they are asked how they audit AI visibility without a tool budget. It has six steps.</p>
+
+<p><strong>Step 1: Write down 5 to 10 real buyer questions.</strong> Use the questions customers actually ask before they buy, in their words. For a local business that means things like: best emergency plumber in your town, how much does a kitchen remodel cost in your area, which dentist near me is good with nervous patients. Mix in questions about your category and about specific services. Avoid questions that contain your own business name: you want to know if AI finds you without being told your name.</p>
+
+<p><strong>Step 2: Fix the set and do not change it.</strong> The whole method depends on asking the identical questions every week. The moment you swap questions in and out, your week to week comparison is broken. Treat the set as settled for at least a couple of months.</p>
+
+<p><strong>Step 3: Run each question 3 times per engine.</strong> Ask the same question three separate times in ChatGPT, then three times in Perplexity, then check it in Google AI Overviews where it appears. Three runs matter because AI answers vary, and a single run cannot tell you whether a mention is a pattern or an accident.</p>
+
+<p><strong>Step 4: Record the result in a simple sheet.</strong> One row per question per engine per week: mentioned or not, what the answer said about you, and which competitors were named. The table below shows the columns.</p>
+
+<p><strong>Step 5: Only act on consistent patterns.</strong> If your business is missing once, do nothing. If it is missing across most runs for several weeks, or the answers keep repeating a wrong fact about you, that is a real signal worth working on.</p>
+
+<p><strong>Step 6: Repeat weekly and judge the trend.</strong> Your score for a question is a pattern over weeks, not a snapshot. Moving from 0 of 3 runs to 1 of 3, then 2 of 3 across a month is real progress.</p>
+
+<h2 id=\"what-should-your-weekly-tracking-sheet-look-like\">What should your weekly tracking sheet look like?</h2>
+
+<p>Keep it boring. A plain spreadsheet with these columns does the whole job:</p>
+
+<table>
+      <thead>
+        <tr>
+          <th>Column</th>
+          <th>What to write</th>
+          <th>Why it matters</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Week and date</td>
+          <td>The Monday of the week you ran the check</td>
+          <td>Lets you compare the same question across weeks</td>
+        </tr>
+        <tr>
+          <td>Engine</td>
+          <td>ChatGPT, Perplexity or Google AI Overviews</td>
+          <td>Engines disagree, so results must stay separate</td>
+        </tr>
+        <tr>
+          <td>Buyer question</td>
+          <td>The exact fixed question, word for word</td>
+          <td>Changed wording breaks the comparison</td>
+        </tr>
+        <tr>
+          <td>Runs mentioned</td>
+          <td>0 of 3, 1 of 3, 2 of 3 or 3 of 3</td>
+          <td>Shows strength of the mention, not just yes or no</td>
+        </tr>
+        <tr>
+          <td>What the answer said</td>
+          <td>A short note on how your business was described</td>
+          <td>Catches wrong facts early</td>
+        </tr>
+        <tr>
+          <td>Competitors named</td>
+          <td>The businesses the answer listed instead of you</td>
+          <td>Shows who AI trusts in your market right now</td>
+        </tr>
+        <tr>
+          <td>Action</td>
+          <td>Nothing, watch, or fix, with a one line note</td>
+          <td>Stops you reacting to single random runs</td>
+        </tr>
+      </tbody>
+    </table>
+
+<h2 id=\"how-do-you-run-the-weekly-check-without-it-eating-your-week\">How do you run the weekly check without it eating your week?</h2>
+
+<p>Use this short routine once a week, same day, same order:</p>
+
+<ol>
+<li>Open your fixed question list and your sheet from last week.</li>
+<li>Run the ChatGPT pass: every question, 3 runs each, record as you go.</li>
+<li>Run the Perplexity pass the same way.</li>
+<li>Search the questions on Google and note which ones trigger an AI Overview and whether you are in it.</li>
+<li>Compare each question with last week. Mark only two things: consistent absence and wrong facts.</li>
+<li>Pick at most one fix for the week, for example correcting a wrong service description at its source.</li>
+<li>Stop. Resist adding questions mid month.</li>
+</ol>
+
+<p>The whole routine takes 45 to 60 minutes once the sheet exists. The first week takes longer because you are choosing the questions. After that it is repetition, which is the point.</p>
+
+<h2 id=\"how-do-you-read-the-results-without-fooling-yourself\">How do you read the results without fooling yourself?</h2>
+
+<p>Three reading rules keep this honest.</p>
+
+<p><strong>Never judge a single run.</strong> AI answers are generated fresh each time. One mention is luck until it repeats. One absence is noise until it repeats.</p>
+
+<p><strong>Judge questions, not averages.</strong> A blended score across all questions hides the useful detail. You want to know which specific buyer questions you are missing, because each missing question points at a page, a profile or a fact that needs work.</p>
+
+<p><strong>Treat wrong facts as urgent and absence as slow.</strong> If AI answers describe your business wrongly, with services you do not offer or an old address, fix the sources those answers draw from as soon as you can. Absence improves slowly, as your website, your Google Business Profile and your wider web presence get clearer and stronger. That is normal SEO work paying off in a new place, measured in weeks and months, not days.</p>
+
+<h2 id=\"what-about-google-ai-overviews-specifically\">What about Google AI Overviews specifically?</h2>
+
+<p>AI Overviews are the one part of this you can get help with for free. RankVelt offers a free AI Overviews tracker on our <a href=\"/tools\">tools hub</a>, one of 36 free tools there. It checks whether your business appears in Google AI Overviews for your chosen searches, so you do not have to trigger and read every Overview by hand.</p>
+
+<p>Use it for exactly what it is: free help with the Google AI Overviews slice of the weekly check. It does not replace the manual method for ChatGPT and Perplexity, and no tool, ours included, turns one run into a reliable verdict. Run the tracker inside the same weekly routine, record its results in the same sheet, and still judge the trend over weeks.</p>
+
+<h2 id=\"when-is-a-paid-ai-tracking-tool-worth-it\">When is a paid AI tracking tool worth it?</h2>
+
+<p>Honestly, sometimes. If you run many locations, track dozens of questions across several markets, or need tidy client facing reports every week, a paid tool buys you time and presentation.</p>
+
+<p>If you are one business checking its own name in its own market, the manual method gives you the same decisions for free. The questions are the same 5 to 10 questions, and the trend in a dashboard is the same trend your sheet shows. Start manual. If the routine ever grows past what an hour a week can hold, that is the moment a tool has earned its fee.</p>
+
+<p>If you would rather have this done for you, AI visibility checking is part of how we report on our SEO work, and a <a href=\"/strategy-call\">strategy call</a> shows what working with us looks like.</p>
+
+<h2 id=\"faqs\">Frequently Asked Questions</h2>
+
+<details>
+        <summary>How many questions should I track?</summary>
+        <p>Start with 5 to 10. Fewer than 5 misses parts of your market, and more than 10 makes the weekly routine heavy enough that you will stop doing it. A small fixed set you actually repeat beats a large set you abandon.</p>
+      </details>
+
+<details>
+        <summary>Why run each question 3 times?</summary>
+        <p>Because AI answers change between runs. Three runs show whether a mention is a pattern or an accident. A business mentioned in 3 of 3 runs is genuinely present in that answer. A business mentioned once in three runs is only on the edge.</p>
+      </details>
+
+<details>
+        <summary>Which engines should I check?</summary>
+        <p>ChatGPT, Perplexity and Google AI Overviews cover where most buyers currently ask. Keep the results separate by engine, because the engines draw on different sources and often name different businesses for the same question.</p>
+      </details>
+
+<details>
+        <summary>How long before the manual method shows anything useful?</summary>
+        <p>The first run is only a baseline. By week three or four you have a trend worth reading: which questions consistently name you, which consistently name competitors, and whether any wrong facts keep repeating. Judge movement across a month, not across days.</p>
+      </details>
+
+<details>
+        <summary>Can I just use a free tool tier instead?</summary>
+        <p>Free tiers exist, and one is noted in owner discussions as allowing a limited number of prompts before payment. They are fine for a first look, but they usually show snapshots, and snapshots are the weak point of all AI tracking. Whatever you use, keep your own weekly sheet. The sheet is the memory that makes any tool meaningful.</p>
+      </details>`,
+  },
+
+  {
+    id: "local-seo-multi-location-one-time-or-ongoing",
+
+    title: "Multi Location Local SEO: One Time Setup or Ongoing Work?",
+
+    seoTitle: "Multi Location SEO: One Time Setup or Ongoing Work?",
+
+    metaDescription:
+      "A one time setup gets every location listed. Ongoing work keeps listings accurate, reviewed and visible. Here is what each side covers, task by task.",
+
+    ogTitle: "Multi Location Local SEO: One Time Setup or Ongoing Work?",
+
+    socialDescription:
+      "A one time setup gets every location listed. Ongoing work keeps listings accurate, reviewed and visible. Here is what each side covers, task by task.",
+
+    date: "Dec 25, 2026",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+
+    author: "RankVelt Editorial Team",
+    authorType: "Organization",
+
+    category: "LOCAL SEO",
+    readTime: "9 min read",
+
+    image: "/blog/local-seo-multi-location-one-time-or-ongoing.webp",
+
+    imageAlt:
+      "Two column graphic comparing one time multi location SEO setup tasks with the ongoing monthly tasks each location still needs",
+
+    excerpt:
+      "A one time setup is not enough for a multi location business. Setup builds a verified profile and a location page for every site, but listings decay, reviews need a system and competitors keep moving, so the businesses that hold map positions treat local SEO as ongoing work.",
+
+    relatedPostIds: [
+      "franchise-seo",
+      "local-citations-seo",
+      "service-area-pages",
+    ],
+
+    primaryService: {
+      title: "Local SEO",
+      description:
+        "Win local searches and AI answers with optimized profiles, citations, reviews, and location content that turns nearby searchers into customers.",
+      path: "/local-seo",
+    },
+
+    showStandardCta: true,
+
+    keyTakeaways: [
+      "Setup makes each location eligible to appear; ongoing work is what keeps it visible as listings, hours and competitors change.",
+      "The one time column is mostly building; the ongoing column is mostly proof: reviews, accuracy checks, fresh photos and per location tracking.",
+      "Locations left alone after setup fade quietly, and without per location tracking you find the weak site months late.",
+      "A sane monthly rhythm per location: check profiles, reply to reviews, add photos and a post, read the numbers, and give the weakest location extra help.",
+    ],
+
+    faqItems: [
+      {
+        question: "I have two locations. How does local SEO work for a business like mine?",
+        answer:
+          "Each location gets its own Google Business Profile and its own page on your website, because customers search near one location or the other, not near your company in general. The setup builds both. The ongoing work then runs per location: reviews, accuracy checks and tracking for each site separately, so you can see which location is growing and which needs help.",
+      },
+      {
+        question: "Can I pay for a one time setup and do the ongoing work myself?",
+        answer:
+          "Yes, and for a small number of locations that can be a sensible split. The setup gives you correct profiles and pages. You then own the monthly checklist above. The honest warning is that the ongoing work fails quietly. It rarely feels urgent in a busy week, so it slips, and the slip shows up in rankings a few months later. If you do it yourself, put the checklist on a calendar with a named owner per location.",
+      },
+      {
+        question: "Why does every location need its own page instead of one locations page?",
+        answer:
+          "Because a location page is what ranks and converts for that town. One combined page cannot carry each location's services, photos, reviews and map properly, and it gives Google one weak page instead of a strong page per site. Location pages on one central domain also pool their strength together, which separate mini sites do not.",
+      },
+      {
+        question: "How do I know which location needs help first?",
+        answer:
+          "Track calls and direction requests per location every month. The location falling behind its own trend, or far behind your other locations in a similar market, is the one to help first. Without per location tracking you are guessing, and owners usually guess wrong because the busiest front desk is not always the strongest search performer.",
+      },
+      {
+        question: "Is ongoing local SEO worth it for a small business with a few locations?",
+        answer:
+          "If your customers find you through maps and near me searches, yes, because that is where the calls come from and the position is defended monthly or lost slowly. The local SEO services question is not really setup or ongoing. It is whether you want the setup to still be working for you a year from now. Ongoing work is what makes the answer yes.",
+      },
+    ],
+
+    toc: [
+      {
+        id: "what-does-a-one-time-setup-actually-cover",
+        title: "What does a one time setup actually cover?",
+        level: 2,
+      },
+      {
+        id: "why-do-listings-decay-after-setup",
+        title: "Why do listings decay after setup?",
+        level: 2,
+      },
+      {
+        id: "which-tasks-are-one-time-and-which-are-ongoing",
+        title: "Which tasks are one time, and which are ongoing?",
+        level: 2,
+      },
+      {
+        id: "what-happens-if-you-stop-after-the-setup",
+        title: "What happens if you stop after the setup?",
+        level: 2,
+      },
+      {
+        id: "what-does-the-ongoing-work-look-like-month-by-month",
+        title: "What does the ongoing work look like month by month?",
+        level: 2,
+      },
+      {
+        id: "how-much-does-ongoing-multi-location-seo-cost",
+        title: "How much does ongoing multi location SEO cost?",
+        level: 2,
+      },
+      {
+        id: "a-monthly-checklist-for-each-location",
+        title: "A monthly checklist for each location",
+        level: 2,
+      },
+      {
+        id: "faqs",
+        title: "Frequently Asked Questions",
+        level: 2,
+      },
+    ],
+
+    content: `<p>A one time setup is not enough for a multi location business. Setup does the heavy lifting once: a verified Google Business Profile for every location, correct categories, clean name, address and phone data, and a location page for each site on your website. But listings decay, reviews need a system, competitors keep moving, and Google keeps changing the rules. The businesses that hold their map positions treat local SEO as ongoing work with a strong setup at the start, not as a one time project.</p>
+
+<h2 id=\"what-does-a-one-time-setup-actually-cover\">What does a one time setup actually cover?</h2>
+
+<p>Setup is real work, and it matters. A proper setup for each location includes:</p>
+
+<ol>
+<li>Creating or claiming the Google Business Profile and getting it verified.</li>
+<li>Setting the primary category and secondary categories correctly for what that location actually does.</li>
+<li>Checking that the name, address and phone number match your website and your other listings exactly.</li>
+<li>Adding services, opening hours, photos and attributes.</li>
+<li>Building a location page on your main website domain for that location, with its own services, photos, map and reviews.</li>
+<li>Cleaning up duplicate or wrong listings in the main directories.</li>
+</ol>
+
+<p>When this is done well, a location becomes eligible to show up properly in maps and local results. That word, eligible, is the honest one. Setup puts you in the race. It does not keep you in front, because everything setup touches starts changing the week after it is finished.</p>
+
+<h2 id=\"why-do-listings-decay-after-setup\">Why do listings decay after setup?</h2>
+
+<p>Owners in multi location discussions, including a detailed self storage thread where operators compared notes, describe the same pattern. The setup looks great at launch. Then real life starts editing it.</p>
+
+<p>Your own business changes first. Hours change for holidays. A location gets a new phone number. A service is added at one site and dropped at another. Staff update one listing and forget the other five.</p>
+
+<p>Google changes things too. Customers and even competitors can suggest edits to your listings, and some of those edits go live. Categories get renamed. New features appear, like new attributes or new ways to message a business, and profiles that use them look more complete than profiles that do not.</p>
+
+<p>Competitors are the third force. The location across town is collecting reviews every week, adding photos and answering questions on their profile. A static profile next to an active one slowly looks like the weaker business, to Google and to customers alike.</p>
+
+<p>None of this is dramatic on its own. Together, it is why a profile that ranked well after setup can slide over six quiet months without anything being obviously broken.</p>
+
+<h2 id=\"which-tasks-are-one-time-and-which-are-ongoing\">Which tasks are one time, and which are ongoing?</h2>
+
+<p>This table is the clearest way to see the split:</p>
+
+<table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>One time setup covers it</th>
+          <th>Needs ongoing work</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Google Business Profile creation and verification</td>
+          <td>Yes, once per location</td>
+          <td>Only again if a listing is suspended or duplicated</td>
+        </tr>
+        <tr>
+          <td>Categories, services and attributes</td>
+          <td>Yes, the initial correct setup</td>
+          <td>Recheck when services change or Google renames categories</td>
+        </tr>
+        <tr>
+          <td>Name, address and phone cleanup</td>
+          <td>Yes, the first full cleanup</td>
+          <td>Monitor, because wrong data creeps back through directories</td>
+        </tr>
+        <tr>
+          <td>Location pages on your website</td>
+          <td>Yes, the initial build</td>
+          <td>Update with new services, photos, staff and seasonal changes</td>
+        </tr>
+        <tr>
+          <td>Review system</td>
+          <td>The process can be set up once</td>
+          <td>Asking, replying and handling problem reviews never stops</td>
+        </tr>
+        <tr>
+          <td>Photos on profiles</td>
+          <td>The first full set</td>
+          <td>Fresh photos regularly, especially after refits or seasonal changes</td>
+        </tr>
+        <tr>
+          <td>Suggested edits and listing spam</td>
+          <td>No</td>
+          <td>Check regularly, reject wrong edits, report fake competitor listings</td>
+        </tr>
+        <tr>
+          <td>Per location tracking</td>
+          <td>The tracking setup is one time</td>
+          <td>Read calls and direction requests per location every month and act on them</td>
+        </tr>
+        <tr>
+          <td>Local content and questions</td>
+          <td>No</td>
+          <td>New questions, posts and answers as customers ask new things</td>
+        </tr>
+        <tr>
+          <td>Competitor watching</td>
+          <td>No</td>
+          <td>Notice when a rival location starts out reviewing or out posting you</td>
+        </tr>
+      </tbody>
+    </table>
+
+<p>Read the table from the bottom up and the pattern is obvious. The one time column is mostly building. The ongoing column is mostly proof: proof the business is active, accurate and chosen by customers. Local rankings reward proof over time, not a single tidy launch.</p>
+
+<h2 id=\"what-happens-if-you-stop-after-the-setup\">What happens if you stop after the setup?</h2>
+
+<p>The self storage discussion is instructive because storage operators run many locations and compare results openly. The lesson that came out of it was plain: locations left alone after setup faded, while locations with steady attention to reviews, accuracy and per location tracking held their positions. Nothing had gone wrong with the faded locations. They had simply stopped moving while the market kept moving.</p>
+
+<p>There is a quieter cost too. Without ongoing tracking per location, you cannot tell which site is carrying the business and which is leaking. Owners often discover a problem location months late, usually after a manager mentions that calls feel quiet. By then the reviews gap and the accuracy problems have had months to compound. Ongoing work is as much about seeing early as it is about ranking.</p>
+
+<h2 id=\"what-does-the-ongoing-work-look-like-month-by-month\">What does the ongoing work look like month by month?</h2>
+
+<p>For most multi location businesses, a sane monthly rhythm per location looks like this:</p>
+
+<ol>
+<li>Check every profile for wrong edits, wrong hours and new questions from customers.</li>
+<li>Reply to all new reviews, and make sure the review request habit is alive at the front desk or in follow up messages.</li>
+<li>Add a few fresh photos and one short profile post per location.</li>
+<li>Read the per location numbers: calls, direction requests and searches, compared with last month.</li>
+<li>Update location pages where services, staff or offers changed.</li>
+<li>Pick the weakest location and give it extra attention that month, for example a citations cleanup or a reviews push.</li>
+</ol>
+
+<p>That is not a huge workload per location, but multiplied across locations it needs an owner, a system and a calendar. This is the work our <a href=\"/local-seo-for-multi-location-businesses\">multi location local SEO service</a> is built around: one Google Business Profile per location, location pages on one central domain, and tracking that shows each location separately instead of hiding weak sites inside a company wide average.</p>
+
+<h2 id=\"how-much-does-ongoing-multi-location-seo-cost\">How much does ongoing multi location SEO cost?</h2>
+
+<p>Owners discussing local SEO pricing in public threads report a wide market range, most often somewhere between $1,000 and $3,000 per month for agency local SEO, with higher figures in competitive markets. That is market talk from those discussions, not a standard rate card, and multi location work sits toward the serious end of it because the work repeats per location.</p>
+
+<p>RankVelt\'s local SEO starts at $525 per month on a 3 month term, with the work, the reporting and the communication agreed in writing. For a multi location business the honest conversation is about scope: how many locations, how competitive each market is, and which locations need the most help first. That is a <a href=\"/strategy-call\">strategy call</a> conversation, and the price you agree is the price in writing, with no ranking guarantee and no lock in beyond the term. What we guarantee is the work list and the reporting, which is the part an agency can honestly control.</p>
+
+<p>If you are comparing offers, use the table in this post. Ask any provider, including us, which rows of the ongoing column their price actually covers. The cheapest quote usually covers the setup column and calls it a day.</p>
+
+<h2 id=\"a-monthly-checklist-for-each-location\">A monthly checklist for each location</h2>
+
+<p>Copy this into whatever tool your team already uses:</p>
+
+<ol>
+<li>Profile hours, phone and address checked against the website.</li>
+<li>New customer questions on the profile answered.</li>
+<li>All new reviews replied to, good and bad.</li>
+<li>Review requests sent or handed out this month, counted.</li>
+<li>Two or three fresh photos added.</li>
+<li>One profile post published.</li>
+<li>Calls and direction requests recorded next to last month\'s figures.</li>
+<li>Location page checked for out of date services or offers.</li>
+<li>One competitor profile glanced at for new moves.</li>
+<li>Anything broken logged and assigned to a named person.</li>
+</ol>
+
+<p>Ten small items per location, done monthly, will beat one large setup followed by silence almost every time.</p>
+
+<h2 id=\"faqs\">Frequently Asked Questions</h2>
+
+<details>
+        <summary>I have two locations. How does local SEO work for a business like mine?</summary>
+        <p>Each location gets its own Google Business Profile and its own page on your website, because customers search near one location or the other, not near your company in general. The setup builds both. The ongoing work then runs per location: reviews, accuracy checks and tracking for each site separately, so you can see which location is growing and which needs help.</p>
+      </details>
+
+<details>
+        <summary>Can I pay for a one time setup and do the ongoing work myself?</summary>
+        <p>Yes, and for a small number of locations that can be a sensible split. The setup gives you correct profiles and pages. You then own the monthly checklist above. The honest warning is that the ongoing work fails quietly. It rarely feels urgent in a busy week, so it slips, and the slip shows up in rankings a few months later. If you do it yourself, put the checklist on a calendar with a named owner per location.</p>
+      </details>
+
+<details>
+        <summary>Why does every location need its own page instead of one locations page?</summary>
+        <p>Because a location page is what ranks and converts for that town. One combined page cannot carry each location\'s services, photos, reviews and map properly, and it gives Google one weak page instead of a strong page per site. Location pages on one central domain also pool their strength together, which separate mini sites do not.</p>
+      </details>
+
+<details>
+        <summary>How do I know which location needs help first?</summary>
+        <p>Track calls and direction requests per location every month. The location falling behind its own trend, or far behind your other locations in a similar market, is the one to help first. Without per location tracking you are guessing, and owners usually guess wrong because the busiest front desk is not always the strongest search performer.</p>
+      </details>
+
+<details>
+        <summary>Is ongoing local SEO worth it for a small business with a few locations?</summary>
+        <p>If your customers find you through maps and near me searches, yes, because that is where the calls come from and the position is defended monthly or lost slowly. The <a href=\"/local-seo-services\">local SEO services</a> question is not really setup or ongoing. It is whether you want the setup to still be working for you a year from now. Ongoing work is what makes the answer yes.</p>
+      </details>`,
+  },
+
+  {
+    id: "backlinks-or-location-pages-first",
+
+    title: "Backlinks or Location Pages First? The Right Order for a New Local Business",
+
+    seoTitle: "Backlinks or Location Pages First for Local SEO?",
+
+    metaDescription:
+      "New local business and unsure where to start? Build your Google profile and location pages first, then earn local links. Here is the order, and why.",
+
+    ogTitle: "Backlinks or Location Pages First? The Right Order for a New Local Business",
+
+    socialDescription:
+      "New local business and unsure where to start? Build your Google profile and location pages first, then earn local links. Here is the order, and why.",
+
+    date: "Dec 26, 2026",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+
+    author: "RankVelt Editorial Team",
+    authorType: "Organization",
+
+    category: "LOCAL SEO",
+    readTime: "9 min read",
+
+    image: "/blog/backlinks-or-location-pages-first.webp",
+
+    imageAlt:
+      "Five step staircase graphic showing the right order for local SEO, from Google Business Profile setup through location pages to local links and content",
+
+    excerpt:
+      "Location pages first, and your Google Business Profile before both. A backlink is a vote for a page, and if that page is thin or missing, the vote is wasted. Build the profile and the pages that target your money searches first, then earn local links into those pages.",
+
+    relatedPostIds: [
+      "local-citations-seo",
+      "service-area-pages",
+      "google-maps-seo",
+    ],
+
+    primaryService: {
+      title: "Local SEO",
+      description:
+        "Win local searches and AI answers with optimized profiles, citations, reviews, and location content that turns nearby searchers into customers.",
+      path: "/local-seo",
+    },
+
+    showStandardCta: true,
+
+    keyTakeaways: [
+      "Build in this order: Google Business Profile, name address and phone consistency, location and service pages, then local links, then supporting content.",
+      "A link to a thin page is wasted; the same link to a complete page can rank and convert.",
+      "Honest local links come from suppliers, partners, community involvement, local press and chambers, never from bought link packages.",
+      "Links earned into thin pages do not bank their value; the same links earned after the pages are strong start working immediately.",
+    ],
+
+    faqItems: [
+      {
+        question: "How many location pages does a new business need?",
+        answer:
+          "One per location you actually operate from, plus service pages for the services buyers search for. A single location business usually needs one strong location page and a handful of service pages, not dozens of thin pages for every nearby town. Pages for towns you do not serve, stuffed with swapped place names, are the kind of shortcut that ages badly.",
+      },
+      {
+        question: "Are citations the same as backlinks?",
+        answer:
+          "No. A citation is a mention of your business name, address and phone, with or without a link, on a directory or listing site. Citations prove your business exists and is consistent. Backlinks are links from other websites to your pages, and they carry ranking weight for those pages. You need citations early for trust and accuracy, and links later for strength. They are cousins, not twins.",
+      },
+      {
+        question: "Can a strong Google Business Profile rank without any backlinks?",
+        answer:
+          "In a quiet market, yes, for a while. The profile itself does much of the map ranking work, and plenty of small town businesses hold map positions with very few links. As competition grows, or as you target website results and not only the map, links to your location and service pages become the gap you have to close. The profile gets you into the race. Pages and links decide the harder races.",
+      },
+      {
+        question: "How long should the pages phase take before links start?",
+        answer:
+          "For most small local businesses, the profile, accuracy cleanup and core pages take a few weeks of focused work, not months. The point is sequence, not delay. Links work can begin the moment the main pages are live and complete, and for many businesses that is inside the first month or two of serious effort.",
+      },
+      {
+        question: "What if I already bought links and my pages are weak?",
+        answer:
+          "Stop buying, and do not panic. Build the pages now: profile, accuracy, location and service pages, in that order. Existing decent links will start doing more once they point at real pages. If the links were very poor quality, that is a separate cleanup conversation, and it is worth having honestly with whoever advises you, before more money goes anywhere.",
+      },
+    ],
+
+    toc: [
+      {
+        id: "why-do-links-to-thin-pages-waste-effort",
+        title: "Why do links to thin pages waste effort?",
+        level: 2,
+      },
+      {
+        id: "what-should-exist-before-you-earn-a-single-link",
+        title: "What should exist before you earn a single link?",
+        level: 2,
+      },
+      {
+        id: "what-is-the-right-order-of-work-step-by-step",
+        title: "What is the right order of work, step by step?",
+        level: 2,
+      },
+      {
+        id: "where-do-honest-local-links-come-from",
+        title: "Where do honest local links come from?",
+        level: 2,
+      },
+      {
+        id: "when-do-backlinks-start-to-matter-more",
+        title: "When do backlinks start to matter more?",
+        level: 2,
+      },
+      {
+        id: "what-goes-wrong-when-a-business-buys-links-first",
+        title: "What goes wrong when a business buys links first?",
+        level: 2,
+      },
+      {
+        id: "the-before-links-checklist",
+        title: "The before links checklist",
+        level: 2,
+      },
+      {
+        id: "faqs",
+        title: "Frequently Asked Questions",
+        level: 2,
+      },
+    ],
+
+    content: `<p>Location pages first, and your Google Business Profile before both. A backlink is a vote for a page. If the page a link points to is thin, unclear or missing, the vote is wasted, because there is nothing strong for Google to rank or for a customer to act on. Build the profile and the pages that target your money searches first. Then earn local links into those pages. Then add content. That order is not a preference. It is how the pieces depend on each other.</p>
+
+<h2 id=\"why-do-links-to-thin-pages-waste-effort\">Why do links to thin pages waste effort?</h2>
+
+<p>Think about what a link actually does. Another website points at one of your pages and, in effect, says this page is worth visiting. Google follows that signal and looks at the page. If the page is a stub with two sentences and a phone number, there is very little to rank, and even less to convert a visitor into a call.</p>
+
+<p>Now picture the same link landing on a complete location page: the service named clearly, the town named clearly, photos of real work, reviews from real customers, opening hours, a map, and an obvious way to call or book. That page can rank for the searches that make money, and it can turn the visit into revenue. The link did not change. The page did.</p>
+
+<p>This is why experienced local SEO practitioners, debating exactly this question in a thread about a stuck appliance repair business, kept returning to the same answer. The business had tools and listings in place but weak location pages, and the advice was to fix the pages, the profile accuracy and the reviews first. Links were part of the answer, but later in the order, once there was something worth linking to.</p>
+
+<h2 id=\"what-should-exist-before-you-earn-a-single-link\">What should exist before you earn a single link?</h2>
+
+<p>Four foundations, in this order:</p>
+
+<ol>
+<li><strong>A complete Google Business Profile.</strong> Correct primary category, services listed, hours right, photos of the real business. For most local businesses the profile drives more calls than the website at the start, and it costs nothing but care.</li>
+<li><strong>Consistent name, address and phone everywhere.</strong> Your website, your profile and your directory listings must say the same thing. Inconsistent details confuse Google about which business is which, and no link fixes that confusion.</li>
+<li><strong>Location and service pages that target money searches.</strong> One page per location, and pages for the services people actually search for, written around service plus town. These are the pages your links will point to, so they have to exist and be good first.</li>
+<li><strong>A working way to be contacted.</strong> Click to call on mobile, a form that works, hours that are true. Rankings and links are pointless if the page cannot turn a visit into an enquiry.</li>
+</ol>
+
+<p>With those four in place, links stop being decoration and start being fuel.</p>
+
+<h2 id=\"what-is-the-right-order-of-work-step-by-step\">What is the right order of work, step by step?</h2>
+
+<table>
+      <thead>
+        <tr>
+          <th>Step</th>
+          <th>What to do</th>
+          <th>Why it comes at this point</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Set up and complete your Google Business Profile</td>
+          <td>It is free, it drives map visibility and calls, and it needs no website work to start</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Fix name, address and phone consistency, then core citations</td>
+          <td>Google must trust that your business is one real business before anything else compounds</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Build location and service pages on your website</td>
+          <td>These pages target the money searches and give links somewhere valuable to point</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Earn local links into those pages</td>
+          <td>Links now strengthen pages that can rank and convert, instead of leaking into thin pages</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>Add content answering real local questions</td>
+          <td>Content supports the money pages, answers what customers ask, and earns natural links over time</td>
+        </tr>
+      </tbody>
+    </table>
+
+<p>Notice where content sits. Helpful content matters, and over time it earns links of its own. But content published before your service and location pages exist is effort spent supporting pages that are not there yet. Money pages first, supporting content second.</p>
+
+<h2 id=\"where-do-honest-local-links-come-from\">Where do honest local links come from?</h2>
+
+<p>Local links are not bought in bulk. They come from the real relationships a local business already has:</p>
+
+<ol>
+<li><strong>Suppliers and brands you stock or install.</strong> Many keep dealer or partner listings and will link to you.</li>
+<li><strong>Partners who serve the same customers.</strong> A plumber and an electrician, a venue and a florist, a builder and a kitchen showroom. You recommend each other because the customer genuinely needs both.</li>
+<li><strong>Community involvement.</strong> Sponsoring a youth team, a school event or a local charity usually comes with a listing and a link, and it is a real one.</li>
+<li><strong>Local press and local sites.</strong> A genuine story, an opening, an award, a useful comment on a local issue. Local papers link to local businesses that give them something real to write about.</li>
+<li><strong>Chambers and local business groups.</strong> Membership listings are modest links, but they are accurate, relevant and safe.</li>
+</ol>
+
+<p>Every link on that list is white hat in the only sense that matters: a real organisation linking to a real business for a real reason. If someone offers to sell you a package of links, or talks about networks of sites built to pass ranking power, walk away. That is the fastest way for a new business to start its life on the wrong side of Google, and it is the opposite of the order in this post. Links should be earned into strong pages, slowly, from your own market.</p>
+
+<h2 id=\"when-do-backlinks-start-to-matter-more\">When do backlinks start to matter more?</h2>
+
+<p>Once your pages exist and are solid, links become the difference maker in competitive markets. If you and the rival across town both have complete profiles and good location pages, the business with the stronger, more relevant local links usually wins the argument. Links also matter sooner in one case: if your pages are built but stuck below rivals with similar pages, a links gap is a likely cause.</p>
+
+<p>There is a timing point owners miss. Links earned early, into thin pages, do not bank their value for later. Rebuilding the page later helps, but you will often find the early link effort simply has to be done again. The same links earned after the pages are strong start working immediately and keep working. Order is not about patience for its own sake. It is about not paying for the same work twice.</p>
+
+<h2 id=\"what-goes-wrong-when-a-business-buys-links-first\">What goes wrong when a business buys links first?</h2>
+
+<p>The pattern is common enough that practitioners describe it almost word for word. A new business is sold links before it has pages worth ranking. Money goes out. Nothing moves, because the site has a homepage, a contact page and no real location or service content. The owner concludes that SEO does not work, or buys more links to fix the problem, which makes it worse. Meanwhile the competitor who spent the same months on a profile, accurate listings and proper pages is taking the calls.</p>
+
+<p>The fix, when we see this in a <a href=\"/local-seo-services\">local SEO services</a> conversation, is rarely more links. It is going back to steps 1 to 3 of the table and building what should have been built first. If you are starting from zero, you have the advantage: you can do it in the right order the first time. If you are unsure where your own site stands, a <a href=\"/tools\">free audit</a> will show you whether your pages or your links are the gap, before you spend anything.</p>
+
+<h2 id=\"the-before-links-checklist\">The before links checklist</h2>
+
+<p>Do not spend an hour or a dollar on links until every line here is true:</p>
+
+<ol>
+<li>Your Google Business Profile is verified, categorised correctly and has real photos.</li>
+<li>Your business name, address and phone match exactly on your website, profile and main directories.</li>
+<li>You have a page for your location and a page for each main service, written for service plus town searches.</li>
+<li>Each of those pages has reviews or proof, clear services and an easy way to call or book.</li>
+<li>You can name five real local organisations that could link to you for a genuine reason.</li>
+</ol>
+
+<p>Five out of five means you are ready for step 4. Anything less means the next hour belongs to your pages, not your links.</p>
+
+<h2 id=\"faqs\">Frequently Asked Questions</h2>
+
+<details>
+        <summary>How many location pages does a new business need?</summary>
+        <p>One per location you actually operate from, plus service pages for the services buyers search for. A single location business usually needs one strong location page and a handful of service pages, not dozens of thin pages for every nearby town. Pages for towns you do not serve, stuffed with swapped place names, are the kind of shortcut that ages badly.</p>
+      </details>
+
+<details>
+        <summary>Are citations the same as backlinks?</summary>
+        <p>No. A citation is a mention of your business name, address and phone, with or without a link, on a directory or listing site. Citations prove your business exists and is consistent. Backlinks are links from other websites to your pages, and they carry ranking weight for those pages. You need citations early for trust and accuracy, and links later for strength. They are cousins, not twins.</p>
+      </details>
+
+<details>
+        <summary>Can a strong Google Business Profile rank without any backlinks?</summary>
+        <p>In a quiet market, yes, for a while. The profile itself does much of the map ranking work, and plenty of small town businesses hold map positions with very few links. As competition grows, or as you target website results and not only the map, links to your location and service pages become the gap you have to close. The profile gets you into the race. Pages and links decide the harder races.</p>
+      </details>
+
+<details>
+        <summary>How long should the pages phase take before links start?</summary>
+        <p>For most small local businesses, the profile, accuracy cleanup and core pages take a few weeks of focused work, not months. The point is sequence, not delay. Links work can begin the moment the main pages are live and complete, and for many businesses that is inside the first month or two of serious effort.</p>
+      </details>
+
+<details>
+        <summary>What if I already bought links and my pages are weak?</summary>
+        <p>Stop buying, and do not panic. Build the pages now: profile, accuracy, location and service pages, in that order. Existing decent links will start doing more once they point at real pages. If the links were very poor quality, that is a separate cleanup conversation, and it is worth having honestly with whoever advises you, before more money goes anywhere.</p>
+      </details>`,
+  },
+
+  {
+    id: "what-does-an-seo-virtual-assistant-do",
+
+    title: "What Does an SEO Virtual Assistant Do? Tasks, Limits and How to Brief One",
+
+    seoTitle: "What Does an SEO Virtual Assistant Do?",
+
+    metaDescription:
+      "An SEO virtual assistant carries out repeatable SEO tasks under someone else's strategy. Here is the full task list, the limits, and how to brief one well.",
+
+    ogTitle: "What Does an SEO Virtual Assistant Do? Tasks, Limits and How to Brief One",
+
+    socialDescription:
+      "An SEO virtual assistant carries out repeatable SEO tasks under someone else's strategy. Here is the full task list, the limits, and how to brief one well.",
+
+    date: "Dec 27, 2026",
+    datePublished: "2026-12-27",
+    dateModified: "2026-12-27",
+
+    author: "RankVelt Editorial Team",
+    authorType: "Organization",
+
+    category: "SEO SERVICES",
+    readTime: "9 min read",
+
+    image: "/blog/what-does-an-seo-virtual-assistant-do.webp",
+
+    imageAlt:
+      "Task board graphic showing a week in the life of an SEO virtual assistant across profile, website and data tasks",
+
+    excerpt:
+      "An SEO virtual assistant carries out the repeatable, clearly defined tasks inside an SEO workflow: citations, profile upkeep, content uploads, audit data gathering and report assembly. A VA implements work under someone else's strategy; they do not set it.",
+
+    relatedPostIds: [
+      "in-house-vs-outsourced-seo",
+      "hire-remote-seo-specialist",
+      "seo-freelancer-vs-agency",
+    ],
+
+    primaryService: {
+      title: "Hire an SEO Expert",
+      description:
+        "Senior-led SEO strategy, technical fixes and content, with clear monthly reporting and direct access to the person doing the work, from $525/month.",
+      path: "/hire-seo-expert",
+    },
+
+    showStandardCta: true,
+
+    keyTakeaways: [
+      "An SEO VA owns defined, checkable tasks: citations, profile upkeep, content uploads, data gathering, review monitoring and report assembly.",
+      "Strategy, prioritisation and technical decisions stay with the strategist; a VA gathers the four hundred issues, someone senior picks the ten that matter.",
+      "Brief with five parts: the outcome in one sentence, a written SOP, a finished example, the master data and the done definition.",
+      "Check smart with spot samples against the master data instead of redoing the work, about an hour a week for a steady workload.",
+    ],
+
+    faqItems: [
+      {
+        question: "What does SEO VA mean?",
+        answer:
+          "It means an SEO virtual assistant: a remote assistant who performs defined SEO support tasks, such as citations, profile upkeep, content uploads, data gathering and report assembly, under the direction of a business owner, freelancer or agency. The VA implements a plan. Setting the plan is someone else's job in the arrangement.",
+      },
+      {
+        question: "Is an SEO virtual assistant the same as an SEO freelancer?",
+        answer:
+          "No. A freelancer is usually hired for their judgement and experience in a specialism, and is expected to recommend what to do. A virtual assistant is hired to carry out tasks that someone else has already decided and defined. Some experienced VAs grow toward freelancer level work over time, but the roles start from different expectations, and mixing them up is how both sides end up frustrated.",
+      },
+      {
+        question: "Can an SEO VA run my whole SEO?",
+        answer:
+          "Not safely. A VA can carry most of the doing once the direction is set, but strategy, prioritisation and technical decisions need an experienced owner. Businesses that hand the whole thing to a VA usually discover the gap a few months in, when plenty of tasks are done and the results still do not move, because nobody chose the right tasks.",
+      },
+      {
+        question: "What tasks should I give a new SEO VA first?",
+        answer:
+          "Start with citation checks, profile photo and hours upkeep, review monitoring and report assembly. These are high volume, easy to brief with an SOP, and easy to spot check. Add intermediate work like outreach list building and internal link suggestions once the basics come back clean for a few weeks running.",
+      },
+      {
+        question: "Who checks an SEO VA's work?",
+        answer:
+          "Whoever owns the strategy: you, your freelancer or your agency. Budget the checking time honestly, roughly an hour a week for a steady VA workload, using sampling rather than full reviews. If nobody has that hour, the VA is not yet the right hire, because unchecked small errors, especially in business details, quietly undo the good work.",
+      },
+    ],
+
+    toc: [
+      {
+        id: "why-is-the-definition-so-hard-to-find",
+        title: "Why is the definition so hard to find?",
+        level: 2,
+      },
+      {
+        id: "what-does-an-seo-virtual-assistant-do-day-to-day",
+        title: "What does an SEO virtual assistant do day to day?",
+        level: 2,
+      },
+      {
+        id: "what-can-an-seo-virtual-assistant-not-replace",
+        title: "What can an SEO virtual assistant not replace?",
+        level: 2,
+      },
+      {
+        id: "seo-va-freelancer-or-agency-which-do-you-actually-need",
+        title: "SEO VA, freelancer or agency: which do you actually need?",
+        level: 2,
+      },
+      {
+        id: "how-do-you-brief-an-seo-va-so-the-work-comes-back-right",
+        title: "How do you brief an SEO VA so the work comes back right?",
+        level: 2,
+      },
+      {
+        id: "how-do-you-check-a-vas-work-without-redoing-it",
+        title: "How do you check a VA's work without redoing it?",
+        level: 2,
+      },
+      {
+        id: "faqs",
+        title: "Frequently Asked Questions",
+        level: 2,
+      },
+    ],
+
+    content: `<p>An SEO virtual assistant, often shortened to SEO VA, is a remote assistant who carries out the repeatable, clearly defined tasks inside an SEO workflow: things like building citations, checking business details, uploading and formatting content, gathering audit data and assembling reports. A VA works from instructions and checklists set by someone else. They implement work. They do not set the strategy, and a good arrangement never pretends otherwise. That one distinction explains almost everything about when a VA helps and when a VA hire disappoints.</p>
+
+<h2 id=\"why-is-the-definition-so-hard-to-find\">Why is the definition so hard to find?</h2>
+
+<p>The question what does an SEO VA do gets asked a lot, and the ranking discussions about it tend to circle job ads and sales pitches instead of answering plainly. Part of the confusion is that the title covers a wide range. At one end, a VA does data entry with an SEO flavour. At the other, an experienced VA runs a tight weekly routine of profile updates, content uploads and reporting that a busy agency would struggle without.</p>
+
+<p>The honest way to define the role is by its tasks and its limits, both set out below. Owners usually hire a VA for one of two wrong reasons: expecting a cheap strategist, or assuming the role is only data entry and underusing a good person.</p>
+
+<h2 id=\"what-does-an-seo-virtual-assistant-do-day-to-day\">What does an SEO virtual assistant do day to day?</h2>
+
+<p>Here is the task list a competent SEO VA can genuinely own, with the skill level each task honestly needs:</p>
+
+<table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>What it involves</th>
+          <th>Skill level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Citation building and checks</td>
+          <td>Adding the business to directories and checking that name, address and phone match the master record exactly</td>
+          <td>Basic, with a careful eye</td>
+        </tr>
+        <tr>
+          <td>Google Business Profile upkeep</td>
+          <td>Uploading photos, updating hours, posting updates, flagging new reviews and questions for reply</td>
+          <td>Basic</td>
+        </tr>
+        <tr>
+          <td>Keyword data collection</td>
+          <td>Pulling keyword lists from tools, cleaning duplicates, sorting by volume and topic in a spreadsheet</td>
+          <td>Basic to intermediate</td>
+        </tr>
+        <tr>
+          <td>Content uploads and formatting</td>
+          <td>Putting written content into the website, setting headings, adding internal links from a given list, compressing images</td>
+          <td>Basic to intermediate</td>
+        </tr>
+        <tr>
+          <td>Image preparation</td>
+          <td>Renaming image files sensibly, writing alt text from the page content, checking image sizes</td>
+          <td>Basic</td>
+        </tr>
+        <tr>
+          <td>Review monitoring</td>
+          <td>Watching for new reviews across platforms, drafting replies for approval, logging ratings</td>
+          <td>Basic</td>
+        </tr>
+        <tr>
+          <td>Audit data gathering</td>
+          <td>Running crawl exports, collecting screenshots, listing pages with missing titles or descriptions from tool output</td>
+          <td>Intermediate</td>
+        </tr>
+        <tr>
+          <td>Outreach list building</td>
+          <td>Finding relevant local sites, recording contact pages and details, checking a site is real and active before anyone pitches it</td>
+          <td>Intermediate</td>
+        </tr>
+        <tr>
+          <td>Report assembly</td>
+          <td>Pulling Search Console and analytics figures into the monthly report template and flagging anything unusual</td>
+          <td>Intermediate</td>
+        </tr>
+        <tr>
+          <td>Internal link suggestions</td>
+          <td>Reading a new post and listing which existing pages it should link to and from, for approval</td>
+          <td>Intermediate</td>
+        </tr>
+      </tbody>
+    </table>
+
+<p>Read the table again and notice the pattern. Every task has a clear input, a clear output and a way to check it was done right. That is the natural territory of a VA. The moment a task needs a judgement call about what matters most, it has left VA territory, which is the next section.</p>
+
+<h2 id=\"what-can-an-seo-virtual-assistant-not-replace\">What can an SEO virtual assistant not replace?</h2>
+
+<p>A VA cannot replace the thinking layer of SEO, and hiring one as if they can is the most common failure in this whole arrangement.</p>
+
+<p><strong>Strategy.</strong> Deciding which market, which services and which pages deserve the next three months of effort is a business decision. It depends on margins, capacity and local competition. No checklist contains it.</p>
+
+<p><strong>Prioritisation.</strong> A crawl export might list four hundred issues. Ninety percent of them do not matter. Choosing the ten that do, and the order to fix them, is experienced judgement. A VA can gather the four hundred. Someone senior has to pick the ten.</p>
+
+<p><strong>Technical decisions.</strong> Redirect plans, site structure changes, schema choices and anything that can break a working site need someone who understands the consequences, not someone following steps.</p>
+
+<p><strong>Client judgement.</strong> What to tell a client, how to handle a bad month, when to push back on a request that would hurt results. This is relationship work, and it is why agencies do not hand it to assistants.</p>
+
+<p>The healthy workflow has three stages: audit, prioritise, implement. A VA is excellent at gathering for the audit and at carrying out the implementation. The middle stage, prioritise, belongs to the strategist. Skip it, and a VA will happily implement the wrong things very efficiently.</p>
+
+<h2 id=\"seo-va-freelancer-or-agency-which-do-you-actually-need\">SEO VA, freelancer or agency: which do you actually need?</h2>
+
+<table>
+      <thead>
+        <tr>
+          <th>Option</th>
+          <th>Best for</th>
+          <th>Watch out for</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>SEO virtual assistant</td>
+          <td>A steady flow of defined tasks when you or your team already know what needs doing</td>
+          <td>You are the strategy and the quality check, so your time is the hidden cost</td>
+        </tr>
+        <tr>
+          <td>Freelancer</td>
+          <td>A defined specialism or a small business that needs one experienced pair of hands</td>
+          <td>Quality and availability vary, and everything depends on one person</td>
+        </tr>
+        <tr>
+          <td>Agency</td>
+          <td>Businesses that want strategy, implementation and reporting handled together</td>
+          <td>Price is higher, so the work list and reporting must be agreed in writing</td>
+        </tr>
+      </tbody>
+    </table>
+
+<p>Owners discussing hiring in public threads often describe climbing a ladder: starting with very cheap help, then paying more as they learn what good work looks like. The lesson inside that pattern is not the prices. It is that the cheap option only worked once the owner understood SEO well enough to direct it. A VA multiplies the output of someone who knows what to ask for. A VA does not replace that knowledge.</p>
+
+<p>For a small business with no SEO knowledge in house, the honest order is usually agency or experienced freelancer first, because they bring the prioritise stage with them. A VA becomes a smart hire later, when the routine work is defined and someone can brief and check it in an hour a week.</p>
+
+<h2 id=\"how-do-you-brief-an-seo-va-so-the-work-comes-back-right\">How do you brief an SEO VA so the work comes back right?</h2>
+
+<p>VAs succeed or fail on the quality of the brief. A good brief for any recurring task has five parts:</p>
+
+<ol>
+<li><strong>The outcome in one sentence.</strong> Not do citations, but every directory on this list shows our name, address and phone exactly as in the master record.</li>
+<li><strong>The steps, written once as an SOP.</strong> Numbered, in order, with screenshots if the task lives inside a tool. Write it once, use it for a year.</li>
+<li><strong>A finished example.</strong> Show one completed task done perfectly. Examples settle more questions than instructions do.</li>
+<li><strong>The master data.</strong> One source of truth for business details, logins process, brand wording and anything the VA must copy exactly.</li>
+<li><strong>The done definition.</strong> What the VA sends back: links, a sheet, screenshots, or a short summary, and by when.</li>
+</ol>
+
+<p>Set expectations before the first task, agree a simple rhythm of daily or weekly check ins in a shared document, and keep the SOPs where both of you can update them. White label and agency teams who work with remote assistants at scale describe the same recipe: clear SOPs, shared docs, regular check ins, expectations written down first. It is unglamorous and it is the whole secret.</p>
+
+<h2 id=\"how-do-you-check-a-vas-work-without-redoing-it\">How do you check a VA\'s work without redoing it?</h2>
+
+<p>Checking everything defeats the purpose. Check smart instead:</p>
+
+<ol>
+<li><strong>Spot check a sample.</strong> Review five items out of every fifty. If the sample is clean twice in a row, sample less often.</li>
+<li><strong>Check against the master data.</strong> Most VA errors are copy errors: a digit wrong in a phone number, an old address pasted in. Compare outputs to the source of truth, not to your memory.</li>
+<li><strong>Require evidence in the delivery.</strong> A sheet with live URLs beats a message saying done. You cannot spot check what you cannot see.</li>
+<li><strong>Watch the trend, not single tasks.</strong> A VA whose error rate falls month by month is learning your business. One whose errors stay flat needs a better SOP or a different role.</li>
+<li><strong>Review the task list monthly.</strong> As your VA learns, basic tasks should shrink as a share of their time and intermediate tasks should grow. If the list never changes, nobody is developing the arrangement.</li>
+</ol>
+
+<p>If you would rather skip the hiring, briefing and checking entirely, that is the real difference an agency offers: the strategy, the implementation and the reporting arrive as one service. It is why our own <a href=\"/local-seo-services\">SEO work</a> is sold as a monthly service at $525 per month on a 3 month term rather than as hours of assistance. Different need, different tool. A <a href=\"/strategy-call\">strategy call</a> is a reasonable place to talk it through.</p>
+
+<h2 id=\"faqs\">Frequently Asked Questions</h2>
+
+<details>
+        <summary>What does SEO VA mean?</summary>
+        <p>It means an SEO virtual assistant: a remote assistant who performs defined SEO support tasks, such as citations, profile upkeep, content uploads, data gathering and report assembly, under the direction of a business owner, freelancer or agency. The VA implements a plan. Setting the plan is someone else\'s job in the arrangement.</p>
+      </details>
+
+<details>
+        <summary>Is an SEO virtual assistant the same as an SEO freelancer?</summary>
+        <p>No. A freelancer is usually hired for their judgement and experience in a specialism, and is expected to recommend what to do. A virtual assistant is hired to carry out tasks that someone else has already decided and defined. Some experienced VAs grow toward freelancer level work over time, but the roles start from different expectations, and mixing them up is how both sides end up frustrated.</p>
+      </details>
+
+<details>
+        <summary>Can an SEO VA run my whole SEO?</summary>
+        <p>Not safely. A VA can carry most of the doing once the direction is set, but strategy, prioritisation and technical decisions need an experienced owner. Businesses that hand the whole thing to a VA usually discover the gap a few months in, when plenty of tasks are done and the results still do not move, because nobody chose the right tasks.</p>
+      </details>
+
+<details>
+        <summary>What tasks should I give a new SEO VA first?</summary>
+        <p>Start with citation checks, profile photo and hours upkeep, review monitoring and report assembly. These are high volume, easy to brief with an SOP, and easy to spot check. Add intermediate work like outreach list building and internal link suggestions once the basics come back clean for a few weeks running.</p>
+      </details>
+
+<details>
+        <summary>Who checks an SEO VA\'s work?</summary>
+        <p>Whoever owns the strategy: you, your freelancer or your agency. Budget the checking time honestly, roughly an hour a week for a steady VA workload, using sampling rather than full reviews. If nobody has that hour, the VA is not yet the right hire, because unchecked small errors, especially in business details, quietly undo the good work.</p>
+      </details>`,
+  }
 ];
 const validateBlogPosts = (posts: BlogPost[]): void => {
   const postIds = new Set<string>();
