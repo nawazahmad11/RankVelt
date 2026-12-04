@@ -519,6 +519,21 @@ const Footer = () => {
               height={48}
             />
           </a>
+
+          <a
+            href="https://launchstag.com/p/rankvelt-free-seo-tools"
+            target="_blank"
+            rel="noopener"
+            title="Featured on LaunchStag"
+          >
+            <img
+              src="https://launchstag.com/badge-light.svg"
+              alt="Featured on LaunchStag"
+              width={198}
+              height={62}
+              loading="lazy"
+            />
+          </a>
         </div>
 
         {/* Bottom bar */}
