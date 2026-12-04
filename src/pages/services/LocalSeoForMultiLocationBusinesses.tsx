@@ -282,6 +282,14 @@ const localSeoForMultiLocationBusinessesConfig: SeoServicePageConfig = {
     },
   ],
 
+  deliverablesImage: {
+    src: "/blog/multi-location-seo-system.webp",
+    alt: "Infographic: One system, every location. One Google Business Profile per location, one real page per location on your central domain, reviews that belong to each location, and calls and direction requests tracked per location.",
+  },
+  processImage: {
+    src: "/blog/multi-location-seo-order-of-work.webp",
+    alt: "Infographic: Multi Location SEO, the order of work in six steps, from one accurate profile per location to ongoing content, reviews and profile care.",
+  },
   faqs: [
     {
       question: "I have two locations. How does local SEO work for my business?",

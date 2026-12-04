@@ -168,6 +168,10 @@ const seoForFlooringCompaniesConfig: SeoServicePageConfig = {
           "A clear picture of which services and towns produce quote requests",
         ],
       ],
+      image: {
+        src: "/blog/flooring-seo-first-three-months.webp",
+        alt: "Infographic: Your First Three Months of Flooring SEO. Month 1 foundations, month 2 pages and proof, month 3 push and report.",
+      },
     },
     {
       title: "How Long Results Take",
@@ -282,6 +286,10 @@ const seoForFlooringCompaniesConfig: SeoServicePageConfig = {
     },
   ],
 
+  deliverablesImage: {
+    src: "/blog/epoxy-floor-coatings-page-checklist.webp",
+    alt: "Infographic: What a dedicated epoxy page covers, how long the coating lasts, how the concrete is prepared, how long the car stays off the floor, cost per square foot in plain ranges, and photos of prep, coating and finish.",
+  },
   faqs: [
     {
       question: "How much does SEO cost for a flooring company?",

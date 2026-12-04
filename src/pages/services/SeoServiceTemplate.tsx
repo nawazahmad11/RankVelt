@@ -30,6 +30,7 @@ type ServiceTable = {
   columns: string[];
   rows: string[][];
   note?: string;
+  image?: { src: string; alt: string };
 };
 
 export type SeoServicePageConfig = {
@@ -96,6 +97,11 @@ export type SeoServicePageConfig = {
   };
 
   tables?: ServiceTable[];
+
+  overviewImage?: { src: string; alt: string };
+  deliverablesImage?: { src: string; alt: string };
+  processImage?: { src: string; alt: string };
+  pricingImage?: { src: string; alt: string };
 
   faqs: ServiceFaq[];
   relatedServices: RelatedService[];
@@ -349,6 +355,26 @@ const SeoServiceTemplate = ({
             </ul>
           </div>
         </div>
+
+        {config.overviewImage && (
+          <div className="mx-auto mt-12 max-w-5xl px-6">
+            <img
+              src={config.overviewImage.src}
+              alt={config.overviewImage.alt}
+              loading="lazy" className="w-full rounded-3xl border border-white/10"
+            />
+          </div>
+        )}
+
+        {config.deliverablesImage && (
+          <div className="mx-auto mt-12 max-w-5xl px-6">
+            <img
+              src={config.deliverablesImage.src}
+              alt={config.deliverablesImage.alt}
+              loading="lazy" className="w-full rounded-3xl border border-white/10"
+            />
+          </div>
+        )}
       </section>
 
       {config.aiVisibility && (
@@ -466,6 +492,16 @@ const SeoServiceTemplate = ({
               </article>
             ))}
           </div>
+
+          {config.processImage && (
+            <div className="mx-auto mt-12 max-w-5xl">
+              <img
+                src={config.processImage.src}
+                alt={config.processImage.alt}
+                loading="lazy" className="w-full rounded-3xl border border-white/10"
+              />
+            </div>
+          )}
         </div>
       </section>
 
@@ -547,6 +583,16 @@ const SeoServiceTemplate = ({
                 {config.pricing.founderNote}
               </p>
             </div>
+
+            {config.pricingImage && (
+              <div className="mx-auto mt-12 max-w-5xl">
+                <img
+                  src={config.pricingImage.src}
+                  alt={config.pricingImage.alt}
+                  loading="lazy" className="w-full rounded-3xl border border-white/10"
+                />
+              </div>
+            )}
           </div>
         </section>
       )}
@@ -606,6 +652,15 @@ const SeoServiceTemplate = ({
                     <p className="mt-4 text-sm leading-relaxed text-white/55">
                       {table.note}
                     </p>
+                  )}
+
+                  {table.image && (
+                    <img
+                      src={table.image.src}
+                      alt={table.image.alt}
+                      loading="lazy"
+                      className="mt-8 w-full rounded-2xl border border-white/10"
+                    />
                   )}
                 </div>
               ))}

@@ -36676,6 +36676,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
       </tbody>
     </table>
 
+<img src=\"/blog/local-seo-cost-price-ladder.webp\" alt=\"Infographic: What local SEO costs in 2026. Low competition $800 to $1,500 a month, medium competition $1,500 to $3,000 a month, high competition $3,000 to $6,000 or more a month. Most owners pay $1,000 to $3,000 a month, plus a $500 to $2,500 setup fee.\" />
+
 <p>Across almost every discussion, the most common band owners land on is $1,000 to $3,000 per month. Some owners pay as little as $500, and a few pay $5,000 or more, but those are the edges. One experienced voice in a pricing discussion advised not spending more than $1,500 to $2,000 a month unless the market clearly demands it, which is good advice for most local businesses.</p>
 
 <p>Two things in the table matter more than the totals. First, the setup fee is real and normal. Auditing the site, fixing the Google Business Profile, cleaning citations and setting up tracking takes concentrated work in month one, and many agencies charge for it separately. Second, the monthly price is mostly buying hours of skilled work. When two quotes differ by a lot, the difference is almost always how much work is actually done each month, not how clever the agency is.</p>
@@ -36708,6 +36710,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 </ul>
 
 <p>None of this means the most expensive quote is the best one. It means price only makes sense next to a written list of what will be done each month. Ask every agency for that list before you compare prices, and compare the lists, not just the totals.</p>
+
+<img src=\"/blog/local-seo-cost-cheap-seo-skips.webp\" alt=\"Infographic: What cheap SEO usually skips, call tracking, location and service pages, real local links, review work, content that answers real questions, and the monthly explanation.\" />
 
 <h2 id=\"what-are-the-red-flags-in-a-local-seo-quote\">What are the red flags in a local SEO quote?</h2>
 
@@ -36916,6 +36920,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
 <p><strong>You understand your own report.</strong> This sign is easy to miss because it is about you, not the numbers. If, after three months, you can explain in your own words where your leads come from and what the agency did to earn them, the reporting is doing its job. If every report leaves you nodding along without really knowing, the agency is either hiding behind jargon or has nothing clearer to show you. A working relationship should make you more informed over time, not more dependent. Ask questions, and judge the answers: a good agency treats a curious client as an asset, and its explanations get simpler and more specific the longer you work together, because the evidence gets stronger.</p>
 
+<img src=\"/blog/signs-seo-working-vs-vanity.webp\" alt=\"Infographic: Signs your SEO is working, qualified calls rising, direction requests rising, form leads and bookings rising, and cost per lead steady or falling, versus signs that prove nothing, rankings with no call data, impressions as the headline, traffic with no source breakdown, and screenshots instead of data.\" />
+
 <h2 id=\"what-are-the-vanity-signs-that-hide-failure\">What are the vanity signs that hide failure?</h2>
 
 <p>These numbers are not fake, but they are easy to inflate and they do not prove the phone should ring. Treat a report built mainly on them with suspicion.</p>
@@ -36991,6 +36997,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <h2 id=\"the-closed-loop-knowing-which-searches-brought-the-lead\">The closed loop: knowing which searches brought the lead</h2>
 
 <p>Here is the idea that separates serious reporting from guesswork, in plain words. A closed loop means every lead can be traced back to where it came from.</p>
+
+<img src=\"/blog/closed-loop-four-steps.webp\" alt=\"Infographic: The closed loop, in four steps. A customer searches, they land on a page, they call or send a form, and the lead is recorded with its source, so you know which pages bring customers.\" />
 
 <p>When someone calls, call tracking records which page they were on and, where possible, what they searched. When someone fills a form, the form quietly carries the page they landed on and the campaign or search that brought them. At the end of the month, instead of "traffic went up," you can say "the new appliance repair page for your second town brought eleven calls and four form leads, and three became jobs."</p>
 
@@ -37196,6 +37204,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
 <p><strong>Honest timelines.</strong> Early movement in 2 to 3 months, substantial results in 3 to 6, competitive markets 6 to 12. An agency can guarantee it will tell you this on day one instead of promising the phone will ring in week two.</p>
 
+<img src=\"/blog/can-vs-cannot-guarantee.webp\" alt=\"Infographic: An agency can guarantee the work listed in writing, monthly reporting on calls and leads, clear communication on schedule, and that you own your website, profile and data. An agency cannot guarantee a number 1 ranking, a set amount of traffic, a set number of leads, or results by a fixed date.\" />
+
 <h2 id=\"which-guarantee-claims-are-honest-and-which-are-red-flags\">Which guarantee claims are honest, and which are red flags?</h2>
 
 <p>Use this table when you compare agencies. It is the fastest way to sort confidence from salesmanship.</p>
@@ -37271,6 +37281,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <p>Sales language: "We guarantee top rankings and a flood of traffic, fast."</p>
 
 <p>Honest language: "We guarantee the deliverables in this plan, a monthly report on your calls and leads that you can open yourself, and a review at day 90 against the indicators we agree today. We do not guarantee a ranking position, because Google decides that, and any agency that promises it is not being straight with you."</p>
+
+<img src=\"/blog/honest-guarantee-language.webp\" alt=\"Infographic: Honest guarantee language sounds like this. We guarantee the deliverables in this plan. We guarantee a monthly report on calls and leads. We do not guarantee a ranking position, because Google decides that.\" />
 
 <p>The second version is longer and less exciting. That is the point. It survives being checked. When an agency writes this way in the proposal, it usually works this way too, because the same care shows up in the reporting and the monthly explanations.</p>
 
@@ -37487,6 +37499,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
 <p>Notice the pattern: the filename is the smallest item on the list, and everything above it is about the page and the reader. That ordering is the honest answer to the debate.</p>
 
+<img src=\"/blog/what-makes-an-image-rank.webp\" alt=\"Infographic: What actually makes an image rank, the page it sits on, alt text, text around the image, image quality and usefulness, and the filename as a small clue. The filename helps Google understand the image; it does not rank the page.\" />
+
 <h2 id=\"filename-versus-the-things-that-matter-more\">Filename versus the things that matter more</h2>
 
 <table>
@@ -37545,6 +37559,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <li><strong>Use lowercase and plain characters.</strong> It avoids case sensitivity surprises between servers and keeps URLs clean.</li>
 <li><strong>Name the image, not the keyword you want to rank for.</strong> A photo of your team gets team-photo.jpg style naming based on what it shows. Naming every image with your target keyword is stuffing, and stuffing is the one filename behaviour that can genuinely work against you.</li>
 </ol>
+
+<img src=\"/blog/good-vs-bad-filenames.webp\" alt=\"Infographic: Filename examples. IMG_0023.jpg, screenshot-final-v2.jpg and best-cheap-plumber-near-me-keyword.jpg say nothing; black-puppy-playing.jpg, plumber-fixing-leak.jpg and team-photo.jpg say what the image shows.\" />
 
 <p>Then spend the time you saved on the stronger items: accurate alt text, a useful caption where it helps, and text around the image that earns its place on the page.</p>
 
@@ -37762,6 +37778,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
 <p><strong>Step 6: Repeat weekly and judge the trend.</strong> Your score for a question is a pattern over weeks, not a snapshot. Moving from 0 of 3 runs to 1 of 3, then 2 of 3 across a month is real progress.</p>
 
+<img src=\"/blog/free-ai-visibility-check-steps.webp\" alt=\"Infographic: The Free AI Visibility Check in five steps, pick 5 to 10 real buyer questions, fix the set and do not change it, run each question 3 times per engine, record mentioned or not in a sheet, and repeat weekly and judge the trend.\" />
+
 <h2 id=\"what-should-your-weekly-tracking-sheet-look-like\">What should your weekly tracking sheet look like?</h2>
 
 <p>Keep it boring. A plain spreadsheet with these columns does the whole job:</p>
@@ -37812,6 +37830,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
         </tr>
       </tbody>
     </table>
+
+<img src=\"/blog/ai-visibility-tracking-sheet.webp\" alt=\"Example AI visibility tracking sheet, one row per question, per engine, per week, with example rows for ChatGPT and Perplexity on the question best emergency plumber in Austin.\" />
 
 <h2 id=\"how-do-you-run-the-weekly-check-without-it-eating-your-week\">How do you run the weekly check without it eating your week?</h2>
 
@@ -38102,6 +38122,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
       </tbody>
     </table>
 
+<img src=\"/blog/one-time-vs-ongoing.webp\" alt=\"Infographic: One time setup, profiles created and verified, categories and services set, name, address and phone cleaned, and location pages built, versus ongoing every month, reviews asked for and answered, edits and accuracy checked, fresh photos and posts, and calls tracked per location.\" />
+
 <p>Read the table from the bottom up and the pattern is obvious. The one time column is mostly building. The ongoing column is mostly proof: proof the business is active, accurate and chosen by customers. Local rankings reward proof over time, not a single tidy launch.</p>
 
 <h2 id=\"what-happens-if-you-stop-after-the-setup\">What happens if you stop after the setup?</h2>
@@ -38149,6 +38171,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <li>One competitor profile glanced at for new moves.</li>
 <li>Anything broken logged and assigned to a named person.</li>
 </ol>
+
+<img src=\"/blog/monthly-check-per-location.webp\" alt=\"Infographic: Monthly check, per location. Hours, phone and address checked, all new reviews replied to, fresh photos and one post added, calls and directions recorded, and the weakest location given extra help.\" />
 
 <p>Ten small items per location, done monthly, will beat one large setup followed by silence almost every time.</p>
 
@@ -38314,6 +38338,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
 <p>Now picture the same link landing on a complete location page: the service named clearly, the town named clearly, photos of real work, reviews from real customers, opening hours, a map, and an obvious way to call or book. That page can rank for the searches that make money, and it can turn the visit into revenue. The link did not change. The page did.</p>
 
+<img src=\"/blog/thin-page-vs-complete-page.webp\" alt=\"Infographic: Link to a thin page, two sentences and a phone number, little for Google to rank, and the visit ends with no call, versus link to a complete page, service and town named clearly, reviews, photos and hours, and one tap to call or book.\" />
+
 <p>This is why experienced local SEO practitioners, debating exactly this question in a thread about a stuck appliance repair business, kept returning to the same answer. The business had tools and listings in place but weak location pages, and the advice was to fix the pages, the profile accuracy and the reviews first. Links were part of the answer, but later in the order, once there was something worth linking to.</p>
 
 <h2 id=\"what-should-exist-before-you-earn-a-single-link\">What should exist before you earn a single link?</h2>
@@ -38367,6 +38393,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
         </tr>
       </tbody>
     </table>
+
+<img src=\"/blog/right-order-for-local-seo.webp\" alt=\"Infographic: The right order for local SEO, Google Business Profile, name, address and phone consistency, location and service pages, local links, then content that answers local questions.\" />
 
 <p>Notice where content sits. Helpful content matters, and over time it earns links of its own. But content published before your service and location pages exist is effort spent supporting pages that are not there yet. Money pages first, supporting content second.</p>
 
@@ -38633,6 +38661,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
       </tbody>
     </table>
 
+<img src=\"/blog/seo-va-week-task-board.webp\" alt=\"Infographic: A week in the life of an SEO VA, profile tasks, website tasks and data tasks, including photos and hours updated, reviews flagged for reply, content uploaded and formatted, images named and sized, citations checked, and report figures pulled.\" />
+
 <p>Read the table again and notice the pattern. Every task has a clear input, a clear output and a way to check it was done right. That is the natural territory of a VA. The moment a task needs a judgement call about what matters most, it has left VA territory, which is the next section.</p>
 
 <h2 id=\"what-can-an-seo-virtual-assistant-not-replace\">What can an SEO virtual assistant not replace?</h2>
@@ -38648,6 +38678,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <p><strong>Client judgement.</strong> What to tell a client, how to handle a bad month, when to push back on a request that would hurt results. This is relationship work, and it is why agencies do not hand it to assistants.</p>
 
 <p>The healthy workflow has three stages: audit, prioritise, implement. A VA is excellent at gathering for the audit and at carrying out the implementation. The middle stage, prioritise, belongs to the strategist. Skip it, and a VA will happily implement the wrong things very efficiently.</p>
+
+<img src=\"/blog/audit-prioritise-implement-flow.webp\" alt=\"Infographic: Audit, prioritise, implement. A VA strengthens stages one and three; stage two is the judgement you cannot outsource.\" />
 
 <h2 id=\"seo-va-freelancer-or-agency-which-do-you-actually-need\">SEO VA, freelancer or agency: which do you actually need?</h2>
 

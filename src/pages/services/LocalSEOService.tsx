@@ -160,6 +160,10 @@ const localSeoConfig: SeoServicePageConfig = {
           "A fixed panel of buyer questions run monthly on AI search engines",
         ],
       ],
+      image: {
+        src: "/blog/local-seo-cost-comparison.webp",
+        alt: "Infographic: What local SEO costs, honestly. Ranges owners report paying by market competition level, with RankVelt at $525 per month, 3 month term, no setup fee.",
+      },
     },
   ],
 

@@ -168,6 +168,10 @@ const seoForFenceCompaniesConfig: SeoServicePageConfig = {
           "A clear view of which fence types and towns produce estimate requests",
         ],
       ],
+      image: {
+        src: "/blog/fence-seo-first-three-months.webp",
+        alt: "Infographic: Your First Three Months of Fence Company SEO. Month 1 profile strength, month 2 pages and reviews, month 3 push and report.",
+      },
     },
     {
       title: "How Long Results Take",
@@ -282,6 +286,10 @@ const seoForFenceCompaniesConfig: SeoServicePageConfig = {
     },
   ],
 
+  deliverablesImage: {
+    src: "/blog/fence-company-gbp-checklist.webp",
+    alt: "Infographic: A fence company profile that ranks, correct primary category, every fence type listed as a service, service areas set town by town, before, during and after job photos, and reviews that name the fence type and the town.",
+  },
   faqs: [
     {
       question: "How much does SEO cost for a fence company?",

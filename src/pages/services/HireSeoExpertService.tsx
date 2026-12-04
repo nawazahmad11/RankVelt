@@ -148,6 +148,10 @@ const hireSeoExpertConfig: SeoServicePageConfig = {
           "One monthly report leading with calls and leads, plus the next work list",
         ],
       ],
+      image: {
+        src: "/blog/seo-retainer-month-at-a-glance.webp",
+        alt: "Infographic: One retainer month at a glance, Google Business Profile kept current, citations cleaned, location and service pages improved, content answering real customer questions, technical fixes, AI search visibility checked, and one report.",
+      },
     },
   ],
 

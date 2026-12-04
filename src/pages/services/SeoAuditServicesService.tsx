@@ -171,6 +171,10 @@ const seoAuditServicesConfig: SeoServicePageConfig = {
           "A plain language call explaining every finding",
         ],
       ],
+      image: {
+        src: "/blog/free-audit-vs-full-audit.webp",
+        alt: "Infographic: Free audit vs full audit. The free audit flags main blockers, checks titles and meta on key pages and gives the overall speed picture; the full audit checks every section with a fix list, reviews backlinks and competitors, and gives a full plan ordered by impact.",
+      },
     },
   ],
 

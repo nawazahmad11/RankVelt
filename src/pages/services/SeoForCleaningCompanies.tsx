@@ -288,6 +288,14 @@ const seoForCleaningCompaniesConfig: SeoServicePageConfig = {
     },
   ],
 
+  deliverablesImage: {
+    src: "/blog/cleaning-services-one-page-per-service.webp",
+    alt: "Infographic: One page for every cleaning service, house cleaning, deep cleaning, move in and move out cleaning, recurring maid service, janitorial and commercial cleaning, and window cleaning.",
+  },
+  processImage: {
+    src: "/blog/cleaning-seo-order-of-work.webp",
+    alt: "Infographic: Cleaning Company SEO, the order of work in seven steps, from Google Business Profile first to call tracking and AI checks from month one.",
+  },
   faqs: [
     {
       question: "How much does cleaning service SEO cost per month?",

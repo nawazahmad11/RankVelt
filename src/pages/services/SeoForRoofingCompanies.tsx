@@ -178,6 +178,10 @@ const seoForRoofingCompaniesConfig: SeoServicePageConfig = {
           "A trend line: calls, forms, key rankings, and whether AI tools name your company",
         ],
       ],
+      image: {
+        src: "/blog/roofing-seo-first-three-months.webp",
+        alt: "Infographic: Your First Three Months of Roofing SEO. Month 1 foundations, month 2 pages and proof, month 3 push and measure.",
+      },
     },
     {
       title: "How Long Results Take",
@@ -298,6 +302,10 @@ const seoForRoofingCompaniesConfig: SeoServicePageConfig = {
     },
   ],
 
+  processImage: {
+    src: "/blog/roofing-seo-order-of-work.webp",
+    alt: "Infographic: Roofing SEO, the order of work in seven steps, from Google Business Profile first to tracking and AI checks from month one.",
+  },
   faqs: [
     {
       question: "How much does SEO for roofing contractors cost per month?",

@@ -248,6 +248,14 @@ const whiteLabelSeoServicesConfig: SeoServicePageConfig = {
     },
   ],
 
+  overviewImage: {
+    src: "/blog/white-label-monthly-report.webp",
+    alt: "Infographic: Inside your monthly report, calls and leads tracked, work completed this month, rankings as supporting detail, AI visibility check, and next month’s work list, presented under your logo and your brand.",
+  },
+  pricingImage: {
+    src: "/blog/white-label-partnership-process.webp",
+    alt: "Infographic: How the partnership works. Strategy call, one client pilot, delivery in your brand, and you keep the client.",
+  },
   faqs: [
     {
       question: "What is white label SEO?",

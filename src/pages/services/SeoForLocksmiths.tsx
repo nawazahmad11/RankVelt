@@ -279,6 +279,14 @@ const seoForLocksmithsConfig: SeoServicePageConfig = {
     },
   ],
 
+  deliverablesImage: {
+    src: "/blog/locksmith-profile-accuracy-checklist.webp",
+    alt: "Infographic: The locksmith profile accuracy check, correct categories, real service areas, true opening hours including emergency hours, name, address and phone identical everywhere, and risky duplicate listings removed.",
+  },
+  processImage: {
+    src: "/blog/locksmith-seo-order-of-work.webp",
+    alt: "Infographic: Locksmith SEO, the order of work in six steps, from profile accuracy to content answering emergency and booking questions.",
+  },
   faqs: [
     {
       question: "How much does SEO cost for a locksmith?",

@@ -288,6 +288,14 @@ const seoForApplianceRepairCompaniesConfig: SeoServicePageConfig = {
     },
   ],
 
+  overviewImage: {
+    src: "/blog/appliance-repair-seo-why-you-are-stuck.webp",
+    alt: "Infographic: Why repair companies stay stuck, inconsistent name, address and phone data, one general page instead of service and town pages, reviews that name no appliance or town, and low quality citations.",
+  },
+  processImage: {
+    src: "/blog/appliance-repair-seo-order-of-work.webp",
+    alt: "Infographic: Appliance Repair SEO, the order of work in seven steps, from one Google Business Profile per location to call tracking and AI checks.",
+  },
   faqs: [
     {
       question:
