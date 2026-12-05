@@ -2658,6 +2658,7 @@ export const blogPosts: BlogPost[] = [
     <p>No amount of ranking helps a 2.8 star practice.</p>
     <p>Or when your market has one dominant practice with 2,000 reviews and you have $400 a month to spend. Be honest about the budget gap.</p>
     <p>The right agency will tell you all of this on the first call. Instead of pitching you a package. If the first call ends with a price and a contract instead of questions about your market, your reviews, and your capacity, walk away.</p>
+    <p>If you are comparing specialities before deciding, our <a href="/local-seo/dentists">local SEO for dentists</a> page sets out the wider dental picture, and our guide to <a href="/blog/bing-seo-for-dentists">Bing SEO for dentists</a> covers the extra channel many practices forget to claim.</p>
     <h2 id="faqs">Frequently Asked Questions</h2>
     <details>
       <summary>How much do pediatric dental SEO services cost per month?</summary>
@@ -4411,6 +4412,7 @@ export const blogPosts: BlogPost[] = [
       <p>Handle it in-house when you have one store, a small catalog, and someone who owns SEO weekly. Bring in help when AI answers already influence your category and competitors show up in them instead of you. <a href="/">RankVelt</a> runs ecommerce AI search programs: product page rewrites, schema and feed cleanup, review strategy, and monthly citation tracking across the platforms that recommend products.</p>
 
       <div class="cta-premium-block">
+        <p>Whichever route you take, start from evidence rather than opinion. A proper <a href="/blog/ecommerce-seo-audit">ecommerce SEO audit</a> shows where your store stands today on both traditional search and AI answers, and it gives you the baseline every later improvement gets measured against.</p>
         <h2>Want AI to Recommend Your Products?</h2>
         <p>RankVelt gets ecommerce products cited in AI shopping answers with page rewrites, trust signals, and monthly tracking.</p>
         <a href="/strategy-call?package=Ecommerce%20SEO" class="shimmer-btn">Get Your Ecommerce SEO Audit</a>
@@ -5143,6 +5145,7 @@ export const blogPosts: BlogPost[] = [
     <img src="/blog/best-seo-audit-companies-chart.webp" alt="One-time SEO audit price tiers in 2026 by audit depth" />
     <p><strong>Which should you buy?</strong> A one-time audit if you have an in-house person or developer to implement fixes. A retainer if you want the fixes done for you. Paying a retainer for diagnosis alone is the worst of both.</p>
     <p><strong>Beware the upsell audit.</strong> Some providers sell a cheap audit purely to push a retainer. Ask upfront: can I buy just the audit? If the answer is evasive, the audit was never the product.</p>
+    <p>For the full breakdown of what drives audit pricing and what each price band usually includes, see our guide to <a href="/blog/seo-audit-cost">SEO audit cost</a>.</p>
     <h2 id="7-red-flags-when-choosing-an-seo-audit-company">7 Red Flags When Choosing an SEO Audit Company</h2>
     <ol>
       <li><strong>The audit is 100% automated but sold as manual.</strong> A $99 "comprehensive audit" delivered in an hour is a tool export. Real audits take days. Seo.co's framing is the honest version: free scan for headline issues, full 200+ factor audit at $2,499 over 10 to 14 business days.</li>
@@ -12232,6 +12235,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
       <p>Use this to evaluate any online store: unique product descriptions on all products, optimized category page content, logical site architecture (3 clicks max), faceted navigation controlled, mobile page speed under 3 seconds, Product schema on all products, review schema implemented, XML sitemap submitted, no major crawl errors, HTTPS throughout, checkout process optimized, internal linking between related products, blog or guides section active, backlink profile growing naturally, Google Business Profile optimized (if local), analytics and Search Console configured.</p>
       <p>Stores failing more than a few of these have significant untapped SEO potential.</p>
       <p>If the audit shows your checkout is where buyers leave, that is a fixable problem rather than a traffic problem. Our <a href="/services/checkout-flow">Shopify cart and checkout optimisation service</a> works through those steps with you.</p><p>Speed belongs on that checklist because product and category templates carry the revenue. Our free <a href="/tools/website-speed-test">Website Speed Test</a> scores those templates on mobile and desktop and shows which Core Web Vitals are failing, so the audit starts from measured numbers instead of guesses.</p>
+<p>A checklist tells you what to look at, but a worked audit shows you what each problem is costing. Our <a href="/blog/ecommerce-seo-audit">ecommerce SEO audit guide</a> walks through the checks in the order we run them and the revenue leaks they usually uncover.</p>
 <h2 id="choosing-an-ecommerce-seo-agency">Choosing an Ecommerce SEO Agency</h2>
       <p>Ask potential agencies: How many ecommerce stores have you grown? What platforms do you specialize in? How do you handle faceted navigation? What is your approach to product page content at scale? How do you report on revenue, not just rankings? Can you show ecommerce-specific case studies?</p>
       <p>Avoid agencies that treat ecommerce like regular SEO, cannot discuss technical platform specifics, report only on traffic without revenue, or promise guaranteed rankings. Ecommerce SEO requires specialized knowledge. Generalists miss the store-specific issues that matter most.</p>
@@ -17267,6 +17271,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
         unnecessary risk.
       </p>
 
+      <p>Internal links guide visitors, but the bigger wins on a Shopify store usually come from the platform level settings covered above. If you would rather have that side handled for you, our guide on <a href="/blog/shopify-seo-expert">what a Shopify SEO expert does</a> explains where expert help pays off and where a checklist like this one is enough.</p>
+
       <h2 id="shopping-ai-search">
         How Do Shopify Stores Prepare for Shopping and AI Search?
       </h2>
@@ -20046,6 +20052,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
         <li>The AI readiness layer covered as its own section, not a footnote.</li>
       </ul>
       <p>A bad report is a PDF export from a crawler with your logo on the cover. If you could have generated it yourself in one click, you overpaid.</p>
+      <p>Price is the other half of judging a report. A thorough audit that costs more can be cheaper than a thin one you have to redo, and our guide to <a href="/blog/seo-audit-cost">SEO audit cost</a> shows what each price band normally buys you.</p>
       <h2 id="red-flags-in-audit-services">Red Flags in Audit Services</h2>
       <p><strong>Red flag 1: Instant delivery.</strong> A real audit takes days of analysis. A report delivered an hour after payment is automated output.</p>
       <p><strong>Red flag 2: No priorities.</strong> Hundreds of undifferentiated warnings help nobody. Prioritisation is the actual skill you are buying.</p>
@@ -25261,6 +25268,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   
         <p>Ask any candidate how they handle duplicate collection URLs. If they look confused, keep looking.</p>
   
+        <p>If you want the fuller picture of the role before you start interviewing, our guide on <a href="/blog/shopify-seo-expert">what a Shopify SEO expert does and when a store needs one</a> walks through the platform specific work in detail.</p>
+  
         <h2 id="when-to-hire">When Should You Hire One?</h2>
   
         <p>Hire when SEO is the bottleneck, not everything else. Signs it is time:</p>
@@ -25326,6 +25335,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
         <p>What drives cost: your catalog size, technical debt, content needs, and competition in your niche. A 50 product store in a quiet niche costs less to move than a 5,000 SKU store fighting national brands. Any quote given before an audit is a guess. Treat it like one.</p>
   
         <p>Published market data gives you a reality check before you collect quotes. Upwork's own pricing page lists a median of $21 per hour for SEO experts with a typical band of $15 to $35, and ecommerce SEO projects on the platform commonly fall between $500 and $2,500 per project. Ahrefs surveyed 439 providers and found the most popular retainer band was $501 to $1,000 per month and the most popular hourly band was $75 to $100. Shopify specialized retainers run higher: a 2026 rate card for Shopify experts puts monthly retainers at $2,700 to $3,600. These are market observations, not our prices. Use them to spot quotes that are suspiciously cheap or wildly inflated.</p>
+  
+        <p>For a concrete reference point, RankVelt's own pricing is published rather than quoted in a sales call. You can see what is included at each level on <a href="/shopify-seo-services">our Shopify SEO services</a> page and compare it against any quote you receive.</p>
   
         <h2 id="contract-terms">Contract Terms That Protect You</h2>
   
@@ -25541,6 +25552,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
       <p>One more distinction: ask who implements. Some auditors deliver a PDF and disappear. Others fix everything as part of the engagement. Know which one you are buying.</p>
 
+      <p>The middle path many stores take is to run the basic checks in house and bring in platform experience for the fixes that need it. Our breakdown of <a href="/blog/shopify-seo-expert">what a Shopify SEO expert actually does</a> shows where that experience changes the outcome and where your own team can safely handle the work.</p>
+
       <h2 id="audit-rankvelt">Get a Professional Audit from RankVelt</h2>
 
       <p>We audit Shopify stores against this exact checklist, then implement the fixes in priority order. No generic reports. No vanity metrics. A fix list tied to your revenue, worked through by people who know Shopify's platform constraints.</p>
@@ -25716,6 +25729,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
       </ul>
 
       <p>For the full vetting system: red flags, interview questions, pricing models, and contract terms, read our guide on <a href="/blog/hire-shopify-seo-expert">how to hire a Shopify SEO expert</a>.</p>
+
+      <p>One thing that confuses store owners at this stage is the wording. A Shopify SEO agency, a Shopify SEO company, a Shopify SEO consultant and a Shopify SEO expert are four labels for the same hiring decision, and the label tells you nothing about quality. What matters is whether the people doing the work know Shopify's platform limits and can show you a plan built around them. That is the standard our own team works to, and you can see exactly what is included on <a href="/shopify-seo-services">our Shopify SEO services</a> page before you talk to anyone.</p>
 
       <h2 id="rankvelt-expert">Work With a RankVelt Shopify SEO Expert</h2>
 
@@ -27627,6 +27642,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
       <p>Add real photos of the office and the team, and build the review habit described above into your weekly routine. Those basics decide which local searches your profile can appear in at all. They are shared with every dental practice, so rather than repeat the full playbook here, we cover it step by step in our <a href=\"/blog/dentist-seo-guide\">dental SEO guide</a>, and it applies to an orthodontic practice in the same way.</p>
 
+      <p>Two companion guides complete the picture for dental practices. Our <a href=\"/local-seo/dentists\">local SEO for dentists</a> page covers the wider dental market beyond orthodontics, and our guide to <a href=\"/blog/bing-seo-for-dentists\">Bing SEO for dentists</a> covers the second search engine, which still sends real patients through Bing Places and the Windows search box.</p>
+
       <h2 id=\"how-can-an-orthodontist-get-recommended-by-ai-assistants\">How can an orthodontist get recommended by AI assistants?</h2>
 
       <p>AI assistants recommend practices they can verify. That means consistent facts about your practice across your website and profiles, clear treatment and payment pages they can quote, and recent reviews on more than one platform.</p>
@@ -28584,6 +28601,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <p>Yes, with realistic expectations. A well set up practice in a mid sized town might see a handful of extra calls a month from Bing and Copilot combined at first, growing as the listing gathers reviews and the site settles into Bing's index. The value per patient is often high, because this audience over indexes on implants, dentures and cosmetic work researched carefully on a desktop.</p>
 <p>Track it properly so you can judge for yourself. Ask new patients how they found you, watch Bing Webmaster Tools for impressions and clicks, and check which phone calls come from your Bing listing if you use call tracking. After three months you will know exactly what the channel is worth to your practice, and it will have cost you almost nothing to find out.</p>
 <p>The bigger point is strategic. Search is splitting across Google, AI assistants and other engines. The practices that keep their information accurate everywhere, including the seo keywords for dentists work that powers their treatment pages, are the ones AI tools can confidently recommend. Bing is where that wider presence starts, because its data feeds so many of those answers.</p>
+
+<p>Bing works best as one part of a wider dental search strategy. Google still drives most new patient searches, and our guides to <a href="/blog/seo-for-orthodontists">SEO for orthodontists</a> and <a href="/blog/pediatric-dental-seo">pediatric dental SEO</a> cover the specialities in depth, while our <a href="/local-seo/dentists">local SEO for dentists</a> page pulls the whole approach together for general practices.</p>
 
 <h2 id="what-mistakes-do-practices-make-on-bing">What Mistakes Do Practices Make on Bing?</h2>
 <p><strong>Creating a duplicate listing.</strong> If Bing already has a listing built from public data and you add a new one instead of claiming it, your information splits across two entries and both look weaker. Always search for the practice first and claim what exists.</p>
@@ -31270,6 +31289,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <p>It depends on what the service actually does, because the honest version and the common version are very different jobs. The honest version is an audit and cleanup: finding your existing listings, fixing wrong numbers and old addresses, removing duplicates, claiming the major platforms, and setting up the aggregators correctly. That is real, finite work, and paying for it once is reasonable if you lack the hours.</p>
 <p>The common version is a package of hundreds of new directory submissions, or a monthly retainer to keep building listings forever. That is paying for volume Google does not reward, and for maintenance that barely exists once your core set is clean. Before paying anyone, ask what you will see afterwards: a list of listings claimed and corrected, with details before and after. If the deliverable is only a count of submissions, keep your money.</p>
 
+<p>If you decide the work is worth outsourcing, the next question is what a proper service actually does each month and what it should cost. Our guide to <a href=\"/blog/local-citation-building-services\">local citation building services</a> breaks down the deliverables, the timelines and the red flags to avoid.</p>
+
 <h2 id=\"faqs\">Frequently Asked Questions</h2>
 <details><summary>What is a local citation in SEO?</summary><p>A local citation is any online listing or mention of your business name, address, and phone number together: directories, map platforms, social profiles, industry sites, and local pages. Google uses them to verify that your business is real and its details are trustworthy.</p></details>
 <details><summary>Do citations still help local rankings?</summary><p>Yes, as a trust foundation rather than a magic lever. Consistent citations support your map visibility and remove doubt about your details. They work alongside your Google profile, reviews, and website, and they often decide close contests between similar businesses.</p></details>
@@ -32509,6 +32530,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <p><strong>Route 2: Generate it and paste it in.</strong> For the types your platform misses, a generator turns the job into filling in a form. Our free Schema Markup Generator at rankvelt.com/tools builds the JSON-LD block for the common types: enter your real details, copy the code, and paste it into the page head or your site's custom code area. This route suits service and location pages.</p>
 <p><strong>Route 3: Add it to your templates.</strong> If you have a developer, or you manage many similar pages such as products or articles, the markup belongs in the template so it is generated for every page automatically, with the right values pulled from the page itself. This is the most work up front and the least work forever after.</p>
 <p>Whichever route you take, work in this order: homepage and business identity first, then your money pages (services and products), then articles. And a note for owners asking how do I implement schema markup for AEO as well as for classic search: it is the same markup. The structured data that clarifies your business, services and articles for Google also helps AI engines confirm your facts, so one careful implementation serves both. There is no separate AEO schema to add.</p>
+
+<p>You do not have to write this code by hand. Our free <a href="/tools/schema-markup-generator">schema markup generator</a> builds the JSON-LD for the common types, including product listings, and you can paste the output straight into your site and then test it with the steps in the next section.</p>
 
 <h2 id="how-do-you-test-schema-markup-after-adding-it">How do you test schema markup after adding it?</h2>
 <p>Testing is a two step habit, and skipping it is the most common reason markup quietly does nothing. Run a schema markup check with both free official tools, because they answer different questions:</p>
@@ -34278,6 +34301,16 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
 <p>A human led free audit, the kind we offer, covers the first checks properly: indexing state, a sample of product and collection pages, speed, structured data and the obvious revenue leaks, explained in plain language. For many small stores that is genuinely enough to know what to fix first. Large catalogues, migrations and stubborn traffic drops need the full paid depth, and an honest provider will tell you which situation you are in before quoting. This is also the practical difference between hiring an ecommerce seo consultant for a one off diagnosis and an ecommerce seo specialist for ongoing work: the audit tells you whether you need either.</p>
 
+<h2 id=\"after-the-audit-turning-findings-into-fixes\">What happens after the audit: turning findings into fixes</h2>
+
+<p>An audit only pays for itself when the findings turn into finished work. In practice that means sorting every issue into three groups: fixes your own team can ship this week, fixes that need a developer, and fixes that should wait because the revenue impact is small. Work through them in that order and remeasure after each group, because changing everything at once makes it impossible to tell which fix moved the numbers.</p>
+
+<p>A realistic post audit sequence looks like this:</p>
+
+<ul><li>Week 1 to 2: indexation, canonical and redirect fixes, plus any broken internal links the audit found</li><li>Week 3 to 4: template level work on product and collection pages, including titles, internal links and structured data</li><li>Month 2: content gaps the audit identified, starting with the pages closest to page one</li><li>Month 3: remeasure against the audit baseline and decide what the next round of work should be</li></ul>
+
+<p>If your team does not have the hours to run that sequence, it is the implementation, not the audit, that you need help with. That ongoing work is what <a href=\"/ecommerce-seo-services\">our ecommerce SEO services</a> cover, and it starts from the audit findings rather than from a generic checklist.</p>
+
 <h2 id=\"faqs\">Frequently Asked Questions</h2>
 <details><summary>What does an ecommerce SEO audit include?</summary><p>Indexing and crawl health, product page quality, collection page targeting, filter and facet handling, technical health including speed and structured data, and content and internal linking, with every finding tied to its revenue impact.</p></details>
 <details><summary>How much does an ecommerce SEO audit cost?</summary><p>Automated tools and introductory human led audits are often free. Paid audits for stores typically run from the low hundreds for a small catalogue to several thousand for a large one, because the price follows the number of products, templates and problems to work through rather than a fixed rate.</p></details>
@@ -34964,6 +34997,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <p>Free citation checks give you a one time snapshot, which is enough to find the big problems. Paid listing management earns its keep when you have many locations, a recent move or rebrand to clean up, or an agency\'s worth of clients to keep consistent. If you only do one thing from this section, run a snapshot check and fix the worst errors: a wrong phone number on a busy directory costs you calls every single week.</p>
 
 <p>Owners also search for a seo tool similar to moz local search when a listing subscription comes up for renewal, because Moz Local is the name many people know first. The honest comparison is not about the brand. Check what the scan actually covers, whether fixes are included or only reported, and whether the tool watches for errors creeping back after you fix them. Any tool that answers those three points well is a fair alternative, whichever name is on it.</p>
+
+<p>Tools flag listing errors, but fixing them across dozens of directories is still manual work. If the error list is long, our guide to <a href=\"/blog/local-citation-building-services\">local citation building services</a> explains what it looks like to hand that cleanup over and what it should include.</p>
 
 <h2 id=\"what-tools-show-if-ai-answers-mention-my-business\">What tools show if AI answers mention my business?</h2>
 
