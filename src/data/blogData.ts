@@ -3381,7 +3381,7 @@ export const blogPosts: BlogPost[] = [
       <li><strong>Can I talk to two current reseller partners?</strong> Not testimonials on their site. Real conversations.</li>
       <li><strong>What does AEO and GEO fulfillment actually include?</strong> See the AEO section below. If they cannot answer, their 2026 offering is a line item, not a service.</li>
     </ol>
-    <p>Score each answer 0, 1, or 2. Anyone under 20 out of 30 does not get a pilot.</p>
+    <p>Score each answer 0, 1, or 2. Anyone under 20 out of 30 does not get a pilot.</p><p>One simple vetting test: ask the provider to show speed results for a client page, not just a promise. You can run the same check yourself with our free <a href="/tools/website-speed-test">website speed test</a>, which reports Core Web Vitals and a performance score for any URL. A provider who welcomes that comparison is usually doing the work.</p>
     <h2 id="paid-pilot-playbook">The Paid Pilot: Budget, Timeline, and Success Criteria</h2>
     <p>Every guide says "run a pilot." None of them say what to buy. Here is a concrete one.</p>
     <p><strong>What to buy:</strong> put 2 to 3 of your own lowest risk clients on the partner's entry or mid tier plan for 90 days. Do not pilot on your biggest client. Do not pilot on a brand new site with no history, because you will have no baseline. Pick established small business sites with Search Console history.</p>
@@ -12231,7 +12231,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
       <h2 id="ecommerce-seo-audit-checklist">Ecommerce SEO Audit Checklist</h2>
       <p>Use this to evaluate any online store: unique product descriptions on all products, optimized category page content, logical site architecture (3 clicks max), faceted navigation controlled, mobile page speed under 3 seconds, Product schema on all products, review schema implemented, XML sitemap submitted, no major crawl errors, HTTPS throughout, checkout process optimized, internal linking between related products, blog or guides section active, backlink profile growing naturally, Google Business Profile optimized (if local), analytics and Search Console configured.</p>
       <p>Stores failing more than a few of these have significant untapped SEO potential.</p>
-      <p>If the audit shows your checkout is where buyers leave, that is a fixable problem rather than a traffic problem. Our <a href="/services/checkout-flow">Shopify cart and checkout optimisation service</a> works through those steps with you.</p>
+      <p>If the audit shows your checkout is where buyers leave, that is a fixable problem rather than a traffic problem. Our <a href="/services/checkout-flow">Shopify cart and checkout optimisation service</a> works through those steps with you.</p><p>Speed belongs on that checklist because product and category templates carry the revenue. Our free <a href="/tools/website-speed-test">Website Speed Test</a> scores those templates on mobile and desktop and shows which Core Web Vitals are failing, so the audit starts from measured numbers instead of guesses.</p>
 <h2 id="choosing-an-ecommerce-seo-agency">Choosing an Ecommerce SEO Agency</h2>
       <p>Ask potential agencies: How many ecommerce stores have you grown? What platforms do you specialize in? How do you handle faceted navigation? What is your approach to product page content at scale? How do you report on revenue, not just rankings? Can you show ecommerce-specific case studies?</p>
       <p>Avoid agencies that treat ecommerce like regular SEO, cannot discuss technical platform specifics, report only on traffic without revenue, or promise guaranteed rankings. Ecommerce SEO requires specialized knowledge. Generalists miss the store-specific issues that matter most.</p>
@@ -12544,7 +12544,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
       <p>This reveals not just what is broken but what opportunities competitors are capturing that you are not.</p>
       <h3 id="international-seo-assessment">International SEO Assessment</h3>
       <p>For global sites, we audit: hreflang implementation correctness, regional content strategy, local link authority by market, translated versus localized content quality, and country-specific technical issues.</p>
-      <p>Hreflang errors are extremely common on enterprise sites and silently prevent correct regional pages from ranking.</p>
+      <p>Hreflang errors are extremely common on enterprise sites and silently prevent correct regional pages from ranking.</p><p>Speed is measured, not assumed, and you can see the starting numbers yourself. Our free <a href="/tools/website-speed-test">Website Speed Test</a> reports a performance score and Core Web Vitals for any page on mobile and desktop, the same metrics the audit then investigates in depth across your templates.</p>
       <h2 id="the-enterprise-seo-audit-process">The Enterprise SEO Audit Process</h2>
       <p><strong>Phase 1: Discovery (Week 1).</strong> We learn your business goals, site history, past SEO efforts, technical stack, and stakeholder structure. We get access to analytics, Search Console, and CMS.</p>
       <p><strong>Phase 2: Crawling and Data Collection (Weeks 1-2).</strong> We run comprehensive crawls, pull API data from Google Search Console and analytics, gather backlink data, and collect competitor intelligence.</p>
@@ -16893,7 +16893,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
         Translate more than navigation labels. Localize collection copy,
         product details, measurements, shipping information, currency
         context and keyword targeting.
-      </p>
+      </p><p>Speed is one part of technical SEO you can measure in minutes. RankVelt's free <a href="/tools/website-speed-test">Website Speed Test</a> scores any Shopify page on mobile and desktop, shows its Core Web Vitals, and lists the fixes in priority order, so you can see whether your theme and apps are slowing the store down before you change anything.</p>
 
       <h2 id="product-collection-seo">
         How Should Shopify Product and Collection Pages Be Optimized?
@@ -20017,7 +20017,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
         <li><strong>Interaction to Next Paint.</strong> How quickly the page responds to input. Bloated JavaScript is the usual suspect.</li>
         <li><strong>Cumulative Layout Shift.</strong> How much the layout jumps while loading. Missing image dimensions and late loading ads cause it.</li>
       </ul>
-      <p>The audit should separate template level issues from page level ones. A slow header affects every page and is worth fixing first. A slow single page is a smaller job. Good audits also check mobile separately, since most of your visitors are on phones and mobile scores often differ sharply from desktop.</p>
+      <p>The audit should separate template level issues from page level ones. A slow header affects every page and is worth fixing first. A slow single page is a smaller job. Good audits also check mobile separately, since most of your visitors are on phones and mobile scores often differ sharply from desktop.</p><p>Any site owner can see their own starting point free. Our <a href="/tools/website-speed-test">Website Speed Test</a> runs Lighthouse based checks: a performance score, Core Web Vitals on mobile and desktop, and the fixes ranked by impact. Run your most important template first, because that is the number your customers feel.</p>
       <h2 id="structured-data-and-schema">Structured Data and Schema</h2>
       <p>Schema markup helps search engines understand your pages and can earn rich results. The audit should check:</p>
       <ul>
@@ -20289,7 +20289,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
       <h2 id="app-bloat-and-core-web-vitals">App Bloat and Core Web Vitals</h2>
       <p>Every Shopify app injects JavaScript. Reviews, upsells, chat widgets, popups, loyalty programmes: each one adds weight. Individually they seem harmless. Together they can push a product page's load time from acceptable to painful.</p>
       <p>The audit measures Core Web Vitals on real templates, not just the homepage. Largest Contentful Paint, Interaction to Next Paint and Cumulative Layout Shift are checked on collection and product pages, because that is where the money is. Then it traces the slowdowns to their sources: which apps load on which templates, which scripts block rendering, which ones can be deferred or removed.</p>
-      <p>Common findings include apps loading on every page when they only work on one template, duplicate functionality from two apps doing the same job, and heavy scripts from apps that were installed for a test and never removed. The fix list usually starts with deleting what is not needed, which is free and often the biggest single speed win.</p>
+      <p>Common findings include apps loading on every page when they only work on one template, duplicate functionality from two apps doing the same job, and heavy scripts from apps that were installed for a test and never removed. The fix list usually starts with deleting what is not needed, which is free and often the biggest single speed win.</p><p>You do not need a full audit to see the damage. Run the affected template through our free <a href="/tools/website-speed-test">website speed test</a> and compare its Core Web Vitals with a lean page on the same store. A wide gap between the two is usually app weight, and it gives you a before picture to measure every removal against.</p>
       <h2 id="structured-data-for-products">Structured Data for Products</h2>
       <p>Product schema tells search engines the facts about your catalogue: name, price, availability, reviews, images. Done right, it powers rich results with prices and star ratings. Done wrong, it generates errors that sit in Search Console for months.</p>
       <p>An audit validates the product markup across templates and checks for the errors that actually matter:</p>
