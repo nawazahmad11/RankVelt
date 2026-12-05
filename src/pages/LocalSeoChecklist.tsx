@@ -289,6 +289,11 @@ const pageFaqs = [
       "No. This scorecard tracks implementation coverage, not ranking guarantees. Local visibility can be affected by relevance, distance, prominence, competition, customer location, business category, website quality, reviews, and other factors.",
   },
   {
+    question: "Does this tool check my live Google Maps ranking?",
+    answer:
+      "No. A rank checker shows the position your business holds for a search made from one specific place, and that position changes with the searcher's location. This scorecard checks the setup behind the position: profile accuracy, categories, citations, reviews, service pages and on-page signals, and scores how much of that foundation is in place. A weak score usually explains a weak position, and fixing the low scoring areas is the part you control.",
+  },
+  {
     question: "What should I fix first for Local SEO?",
     answer:
       "Start with accurate Google Business Profile details, a verified profile, correct contact information, useful service pages, mobile usability, genuine reviews, and clear ways for customers to contact the business.",
@@ -540,9 +545,9 @@ const LocalSeoChecklist = () => {
   }, [businessDetails, checkedItems, notes, storageLoaded]);
 
   useEffect(() => {
-    const pageTitle = "Free Local SEO Checklist & Scorecard | RankVelt";
+    const pageTitle = "Free Local SEO Checker & Checklist Scorecard | RankVelt";
     const pageDescription =
-      "Use RankVelt's free Local SEO Checklist and Scorecard to review Google Business Profile accuracy, service pages, local trust, reviews, citations, and ongoing local SEO priorities.";
+      "Free local SEO checker and checklist scorecard: score your Google Business Profile, citations, reviews and on-page local signals, and see what to fix first.";
 
     document.title = pageTitle;
 
@@ -582,7 +587,7 @@ const LocalSeoChecklist = () => {
       "@graph": [
         {
           "@type": "WebApplication",
-          name: "Local SEO Checklist & Scorecard",
+          name: "Local SEO Checker & Checklist Scorecard",
           url: `${SITE_URL}/tools/local-seo-checklist`,
           description: pageDescription,
           applicationCategory: "BusinessApplication",
@@ -763,12 +768,12 @@ const LocalSeoChecklist = () => {
           </span>
 
           <h1 className="mt-6 text-4xl font-black leading-[0.98] tracking-[-0.05em] text-white sm:text-5xl md:text-6xl">
-            Local SEO Checklist &{" "}
-            <span className="text-gradient-gold">Scorecard</span>
+            Local SEO Checker &{" "}
+            <span className="text-gradient-gold">Checklist Scorecard</span>
           </h1>
 
           <p className="mx-auto mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-lg">
-            Review your Google Business Profile, local service pages, customer
+            Check your Google Business Profile, local service pages, customer
             trust, reviews, citations, and ongoing local SEO process in one
             practical scorecard.
           </p>
@@ -1350,6 +1355,16 @@ function LocalSeoChecklistArticle() {
           <p>When someone searches for a service near them, Google usually answers with the map pack: a map and a short list of businesses pulled largely from Google Business Profile data. Your website matters, your reviews matter, but the profile itself is the foundation. That is why a serious local SEO checklist starts there, before touching anything else.</p>
           <p>Google weighs local results mainly by relevance, distance, and prominence. Relevance asks how well your profile matches the search. Distance asks how close you are to the searcher or the place they named. Prominence asks how well known and trusted your business appears across the web. You cannot move your building closer to every customer, so your practical levers are relevance and prominence, and both begin with a complete, accurate profile.</p>
           <p>Work the checklist above in order. A verified profile with the right category, correct hours, real services, and current photos gives every later task something solid to build on. Skipping this step and jumping to links or content is building on sand.</p>
+        </div>
+      </section>
+
+      <section className="mx-auto mt-16 max-w-4xl">
+        <p className="text-[10px] font-black uppercase tracking-[0.22em] text-primary">Rank Checking</p>
+        <h2 className="mt-3 text-3xl font-black tracking-tight text-white">Local Rank Checker or Checklist Scorecard: Which One Do You Need?</h2>
+        <div className="mt-5 space-y-5 text-base leading-relaxed text-white/75">
+          <p>A local rank checker answers one narrow question: where does my business appear in Google Maps and the local results for a search made from a specific place. That is useful information, but it is only a snapshot. The same search from two streets away can return a different order, because distance is one of the three things Google weighs for every local search, alongside relevance and prominence.</p>
+          <p>This scorecard answers the question behind the snapshot: is my local SEO setup strong enough to earn a better position. It checks the parts you control, your Google Business Profile accuracy and categories, citation consistency, review flow, service pages and on-page local signals, and turns them into a score with a fix list. When a business sits low in the map pack, the reason is almost always sitting in one of those areas.</p>
+          <p>Use both in the right order. Score your setup first and fix the weak areas. Then check your position the way a customer would, searching from the area you serve, and repeat that check monthly from the same places so the comparison is honest. Chasing daily position changes leads to random edits. A rising score followed by steady monthly checks shows whether the work is actually moving you.</p>
         </div>
       </section>
 

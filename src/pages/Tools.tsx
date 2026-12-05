@@ -643,13 +643,13 @@ const tools: ToolConfig[] = [
     slug: "local-seo-checklist",
     contentKey: "local-seo-checklist",
     badge: "Free SEO Tool",
-    title: "Local SEO Checklist",
-    pageTitle: "Free Local SEO Checklist",
-    metaTitle: "Free Local SEO Checklist | RankVelt",
+    title: "Local SEO Checker & Checklist",
+    pageTitle: "Free Local SEO Checker & Checklist",
+    metaTitle: "Free Local SEO Checker & Checklist | RankVelt",
     metaDescription:
-      "Work through a practical local SEO checklist: Google Business Profile, citations, reviews, and on-page local signals.",
+      "Check your local SEO free with a practical scorecard: Google Business Profile, citations, reviews and on-page local signals, scored step by step.",
     shortDescription:
-      "A practical checklist to rank in local search and maps.",
+      "Check and score your local SEO basics to rank in local search and maps.",
     intro:
       "Go through the checklist step by step and tick off each local SEO task, from your Google Business Profile to reviews and citations.",
     guideTitle: "Own Your Local Map Pack",
@@ -1332,8 +1332,8 @@ const tools: ToolConfig[] = [
     ],
     relatedLinks: [
       {
-        title: "Local SEO Checklist",
-        description: "Audit local visibility step by step.",
+        title: "Local SEO Checker & Checklist",
+        description: "Check and score your local visibility step by step.",
         path: "/tools/local-seo-checklist",
       },
     ],
