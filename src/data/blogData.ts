@@ -2391,10 +2391,10 @@ export const blogPosts: BlogPost[] = [
   ],
 
   primaryService: {
-    title: "Business SEO",
+    title: "Local SEO for Dentists",
     description:
-      "Improve technical eligibility, content structure, internal linking, search visibility, and the conversion journey across commercially important pages.",
-    path: "/business-seo",
+      "See how RankVelt helps dental practices win local searches and what the service includes.",
+    path: "/local-seo/dentists",
   },
 
   showStandardCta: true,
@@ -4870,10 +4870,10 @@ export const blogPosts: BlogPost[] = [
   ],
 
   primaryService: {
-    title: "Business SEO",
+    title: "SEO Audit Services",
     description:
-      "Improve technical eligibility, content structure, internal linking, search visibility, and the conversion journey across commercially important pages.",
-    path: "/business-seo",
+      "A proper technical and AI readiness audit with prioritised fixes, from RankVelt.",
+    path: "/seo-audit-services",
   },
 
   showStandardCta: true,
@@ -12337,10 +12337,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "SEO Audit Services",
       description:
-        "Improve technical eligibility, content structure, internal linking, search visibility, and the conversion journey across commercially important pages.",
-      path: "/business-seo",
+        "A proper technical and AI readiness audit with prioritised fixes, from RankVelt.",
+      path: "/seo-audit-services",
     },
 
     showStandardCta: true,
@@ -16131,10 +16131,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
       ],
 
     primaryService: {
-      title: "eCommerce SEO",
+      title: "Shopify SEO Services",
       description:
-        "Improve Shopify indexing, collection visibility, product pages, internal linking, product data and organic ecommerce growth.",
-      path: "/ecommerce-seo",
+        "Shopify SEO services from RankVelt, collection visibility, product pages and organic ecommerce growth.",
+      path: "/shopify-seo-services",
     },
 
     showStandardCta: true,
@@ -19093,10 +19093,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "WordPress SEO Agency",
       description:
-        "Full funnel SEO for WordPress business websites: technical health, content strategy, and authority building tied to revenue.",
-      path: "/business-seo",
+        "WordPress SEO services from RankVelt, technical health, content strategy and revenue focused growth.",
+      path: "/wordpress-seo-agency",
     },
 
     showStandardCta: true,
@@ -19263,10 +19263,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "WordPress SEO Agency",
       description:
-        "Full funnel SEO for WordPress business websites: technical health, content strategy, and authority building tied to revenue.",
-      path: "/business-seo",
+        "WordPress SEO services from RankVelt, technical health, content strategy and revenue focused growth.",
+      path: "/wordpress-seo-agency",
     },
 
     showStandardCta: true,
@@ -25228,10 +25228,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
       ],
   
       primaryService: {
-        title: "eCommerce SEO",
+        title: "Shopify SEO Services",
         description:
-          "Technical SEO, product and collection optimization, and content strategy built for Shopify and other ecommerce platforms.",
-        path: "/ecommerce-seo",
+          "Shopify SEO services from RankVelt, collection visibility, product pages and organic ecommerce growth.",
+        path: "/shopify-seo-services",
       },
   
       showStandardCta: true,
@@ -25441,10 +25441,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "eCommerce SEO",
+      title: "Shopify SEO Services",
       description:
-        "Technical SEO, product and collection optimization, and content strategy built for Shopify and other ecommerce platforms.",
-      path: "/ecommerce-seo",
+        "Shopify SEO services from RankVelt, collection visibility, product pages and organic ecommerce growth.",
+      path: "/shopify-seo-services",
     },
 
     showStandardCta: true,
@@ -25644,10 +25644,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "eCommerce SEO",
+      title: "Shopify SEO Services",
       description:
-        "Technical SEO, product and collection optimization, and content strategy built for Shopify and other ecommerce platforms.",
-      path: "/ecommerce-seo",
+        "Shopify SEO services from RankVelt, collection visibility, product pages and organic ecommerce growth.",
+      path: "/shopify-seo-services",
     },
 
     showStandardCta: true,
@@ -27259,10 +27259,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Local SEO",
+      title: "SEO for Cleaning Companies",
       description:
-        "Win local searches and AI answers with optimized profiles, citations, reviews, and location content that turns nearby searchers into customers.",
-      path: "/local-seo",
+        "See how RankVelt helps cleaning companies win recurring local jobs and what the service includes.",
+      path: "/local-seo/seo-for-cleaning-companies",
     },
 
     showStandardCta: true,
@@ -27782,10 +27782,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "SEO for Roofing Companies",
       description:
-        "Business SEO services that help local companies turn Google searches into calls, quotes and booked work, from $525/month.",
-      path: "/business-seo",
+        "See how RankVelt helps roofing companies win local searches and what the service includes.",
+      path: "/local-seo/seo-for-roofing-companies",
     },
 
     showStandardCta: true,
@@ -28263,10 +28263,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "Local SEO for Dentists",
       description:
-        "SEO services for local and service businesses that need steady enquiries from Google and AI search, from $525/month.",
-      path: "/business-seo",
+        "See how RankVelt helps dental practices win local searches and what the service includes.",
+      path: "/local-seo/dentists",
     },
 
     showStandardCta: true,
@@ -28502,10 +28502,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "Local SEO for Dentists",
       description:
-        "SEO services for local and service businesses that need steady enquiries from Google and AI search, from $525/month.",
-      path: "/business-seo",
+        "See how RankVelt helps dental practices win local searches and what the service includes.",
+      path: "/local-seo/dentists",
     },
 
     showStandardCta: true,
@@ -28702,10 +28702,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "Local SEO for Lawyers",
       description:
-        "SEO services for local and service businesses that need steady enquiries from Google and AI search, from $525/month.",
-      path: "/business-seo",
+        "See how RankVelt helps law firms win local searches and what the service includes.",
+      path: "/local-seo/lawyers",
     },
 
     showStandardCta: true,
@@ -28923,10 +28923,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "Local SEO for Lawyers",
       description:
-        "SEO services for local and service businesses that need steady enquiries from Google and AI search, from $525/month.",
-      path: "/business-seo",
+        "See how RankVelt helps law firms win local searches and what the service includes.",
+      path: "/local-seo/lawyers",
     },
 
     showStandardCta: true,
@@ -29105,10 +29105,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "Local SEO for Lawyers",
       description:
-        "SEO services for local and service businesses that need steady enquiries from Google and AI search, from $525/month.",
-      path: "/business-seo",
+        "See how RankVelt helps law firms win local searches and what the service includes.",
+      path: "/local-seo/lawyers",
     },
 
     showStandardCta: true,
@@ -29332,10 +29332,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "Local SEO for Lawyers",
       description:
-        "SEO services for local and service businesses that need steady enquiries from Google and AI search, from $525/month.",
-      path: "/business-seo",
+        "See how RankVelt helps law firms win local searches and what the service includes.",
+      path: "/local-seo/lawyers",
     },
 
     showStandardCta: true,
@@ -29524,10 +29524,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "Local SEO for Lawyers",
       description:
-        "SEO services for local and service businesses that need steady enquiries from Google and AI search, from $525/month.",
-      path: "/business-seo",
+        "See how RankVelt helps law firms win local searches and what the service includes.",
+      path: "/local-seo/lawyers",
     },
 
     showStandardCta: true,
@@ -29752,10 +29752,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "Local SEO for Lawyers",
       description:
-        "SEO services for local and service businesses that need steady enquiries from Google and AI search, from $525/month.",
-      path: "/business-seo",
+        "See how RankVelt helps law firms win local searches and what the service includes.",
+      path: "/local-seo/lawyers",
     },
 
     showStandardCta: true,
@@ -29948,10 +29948,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "Local SEO for Plumbers",
       description:
-        "SEO services for local and service businesses that need steady enquiries from Google and AI search, from $525/month.",
-      path: "/business-seo",
+        "See how RankVelt helps plumbing companies win local searches and what the service includes.",
+      path: "/local-seo/plumbers",
     },
 
     showStandardCta: true,
@@ -30141,10 +30141,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "Local SEO for Plumbers",
       description:
-        "SEO services for local and service businesses that need steady enquiries from Google and AI search, from $525/month.",
-      path: "/business-seo",
+        "See how RankVelt helps plumbing companies win local searches and what the service includes.",
+      path: "/local-seo/plumbers",
     },
 
     showStandardCta: true,
@@ -30365,10 +30365,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Local SEO",
+      title: "Local SEO for Electricians",
       description:
-        "Win local searches and AI answers with optimized profiles, citations, reviews, and location content that turns nearby searchers into customers.",
-      path: "/local-seo",
+        "See how RankVelt helps electricians win local searches and what the service includes.",
+      path: "/local-seo/electricians",
     },
 
     showStandardCta: true,
@@ -30566,10 +30566,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Local SEO",
+      title: "Local SEO for HVAC Companies",
       description:
-        "Win local searches and AI answers with optimized profiles, citations, reviews, and location content that turns nearby searchers into customers.",
-      path: "/local-seo",
+        "See how RankVelt helps HVAC companies win local searches and what the service includes.",
+      path: "/local-seo/hvac",
     },
 
     showStandardCta: true,
@@ -31611,10 +31611,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
+      title: "WordPress SEO Agency",
       description:
-        "Full funnel SEO for WordPress business websites: technical health, content strategy, and authority building tied to revenue.",
-      path: "/business-seo",
+        "WordPress SEO services from RankVelt, technical health, content strategy and revenue focused growth.",
+      path: "/wordpress-seo-agency",
     },
 
     showStandardCta: true,
@@ -31810,10 +31810,10 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Local SEO",
+      title: "WordPress SEO Agency",
       description:
-        "Rank in Google Maps and get cited in AI answers, with GBP optimisation, citations, reviews, and local content handled for you.",
-      path: "/local-seo",
+        "WordPress SEO services from RankVelt, technical health, content strategy and revenue focused growth.",
+      path: "/wordpress-seo-agency",
     },
 
     showStandardCta: true,

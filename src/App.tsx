@@ -108,6 +108,10 @@ const About = lazy(
   () => import("./pages/About"),
 );
 
+const Pricing = lazy(
+  () => import("./pages/Pricing"),
+);
+
 /*
  * Lead funnel pages
  */
@@ -501,6 +505,10 @@ const App = () => (
               path="/ai-seo-agency"
               element={<AiSeoAgencyService />}
             />
+          <Route
+            path="/pricing"
+            element={<Pricing />}
+          />
           <Route
             path="/about"
             element={<About />}

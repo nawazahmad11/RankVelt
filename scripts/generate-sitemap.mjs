@@ -100,6 +100,7 @@ const staticRoutes = [
   "/terms-of-service",
   "/refund-policy",
 "/about",
+  "/pricing",
 
 
   "/seo-services-abu-dhabi",

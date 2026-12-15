@@ -336,8 +336,8 @@ const BlogPostDetail = () => {
         datePublished,
         dateModified,
         author: {
-          "@type": post.authorType || "Organization",
-          name: post.author || "RankVelt Editorial Team",
+          "@type": post.authorType || "Person",
+          name: post.author || "Nawaz Ahmad",
           url: SITE_URL,
         },
         publisher: {
@@ -589,7 +589,7 @@ const BlogPostDetail = () => {
                 size={14}
                 className="text-[#f9a825]"
               />
-              By {post.author || "RankVelt Editorial Team"}
+              By {post.author || "Nawaz Ahmad, Founder of RankVelt"}
             </span>
 
             <span className="flex items-center gap-2">
