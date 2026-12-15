@@ -1,8 +1,6 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-import { blogPosts } from "@/data/blogData";
-import { caseStudies } from "@/data/caseStudyData";
 
 const SITE_URL = "https://www.rankvelt.com";
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.webp`;
@@ -636,6 +634,8 @@ const RouteSeoManager = () => {
   const location = useLocation();
 
   useEffect(() => {
+    let cancelled = false;
+    const applyMeta = async () => {
     const pathname = normalisePath(location.pathname);
 
     let routeMeta: RouteMeta | undefined =
@@ -644,6 +644,7 @@ const RouteSeoManager = () => {
     if (!routeMeta && pathname.startsWith("/blog/")) {
       const articleId = decodeURIComponent(pathname.replace("/blog/", ""));
 
+      const { blogPosts } = await import("@/data/blogData");
       const article = blogPosts.find((post) => post.id === articleId);
 
       if (article) {
@@ -667,6 +668,7 @@ const RouteSeoManager = () => {
         pathname.replace("/case-studies/", ""),
       );
 
+      const { caseStudies } = await import("@/data/caseStudyData");
       const project = caseStudies.find((item) => item.id === projectId);
 
       if (project) {
@@ -704,6 +706,7 @@ const robots = isParameterizedStrategyCall
 
 
 
+    if (cancelled) return;
     const canonicalUrl = `${SITE_URL}${pathname}`;
     const imageUrl = toAbsoluteImageUrl(routeMeta.image);
 
@@ -725,6 +728,9 @@ const robots = isParameterizedStrategyCall
     setMetaByProperty("og:image", imageUrl);
     setMetaByProperty("og:site_name", "RankVelt");
     setMetaByProperty("og:type", routeMeta.type || "website");
+    };
+    applyMeta();
+    return () => { cancelled = true; };
   }, [location.pathname, location.search]);
 
   return null;

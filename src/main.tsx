@@ -1,5 +1,3 @@
-import { blogPosts } from "./data/blogData";
-import { validateBlogPosts } from "./utils/validateBlogPosts";
 
 
 
@@ -9,7 +7,13 @@ import "./index.css";
 
 
 if (import.meta.env.DEV) {
-    validateBlogPosts(blogPosts);
+    // Sirf development mein load hota hai, production bundle mein blog content nahi jata
+    Promise.all([
+      import("./data/blogData"),
+      import("./utils/validateBlogPosts"),
+    ]).then(([{ blogPosts }, { validateBlogPosts }]) => {
+      validateBlogPosts(blogPosts);
+    });
   }
   
 createRoot(document.getElementById("root")!).render(<App />);

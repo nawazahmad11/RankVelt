@@ -130,6 +130,26 @@ const Footer = () => {
       label: "SEO Case Studies",
       path: "/case-studies",
     },
+    {
+      label: "AI SEO Agency",
+      path: "/ai-seo-agency",
+    },
+    {
+      label: "AEO Services",
+      path: "/aeo-services",
+    },
+    {
+      label: "GEO Services",
+      path: "/geo-services",
+    },
+    {
+      label: "White Label SEO",
+      path: "/white-label-seo-services",
+    },
+    {
+      label: "WordPress SEO Agency",
+      path: "/wordpress-seo-agency",
+    },
   ];
 
   const shopifyServices = [
@@ -190,6 +210,10 @@ const Footer = () => {
     {
       label: "Case Studies",
       path: "/case-studies",
+    },
+    {
+      label: "About RankVelt",
+      path: "/about",
     },
     {
       label: "Privacy Policy",
