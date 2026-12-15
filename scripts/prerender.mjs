@@ -5,49 +5,28 @@ import http from "http";
 import fs from "fs";
 import path from "path";
 
-const routes = [
-  "/",
-  "/local-seo",
-  "/local-seo/dentists",
-  "/local-seo/plumbers",
-  "/blog/plumbing-seo-guide",
+// Routes sitemap se aate hain taake koi page prerender se reh na jaye.
+// prebuild pehle sitemap generate karta hai, postbuild yeh script chalti hai.
+function loadRoutesFromSitemap() {
+  const candidates = [
+    path.resolve("dist/sitemap.xml"),
+    path.resolve("public/sitemap.xml"),
+  ];
+  for (const file of candidates) {
+    if (!fs.existsSync(file)) continue;
+    const xml = fs.readFileSync(file, "utf8");
+    const routes = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
+      .map((m) => new URL(m[1].trim()).pathname.replace(/\/$/, "") || "/")
+      .filter((route, index, all) => all.indexOf(route) === index);
+    if (routes.length) {
+      console.log(`Prerender routes from ${file}: ${routes.length}`);
+      return routes;
+    }
+  }
+  throw new Error("sitemap.xml nahi mili, prerender routes load nahi hue");
+}
 
-
-  "/local-seo/electricians",
-  "/blog/electrician-seo-guide",
-  "/local-seo/hvac",
-  "/blog/hvac-seo-guide",
-
-  "/local-seo/lawyers",
-  "/blog/law-firm-seo-guide",
-
-
-  "/ecommerce-seo",
-  "/business-seo",
-  "/blog",
-  "/blog/seo-vs-aeo-vs-geo",
-  "/blog/optimize-google-ai-overviews",
-  "/blog/local-seo-ai-overviews",
-  "/blog/service-area-pages",
-  "/blog/shopify-seo-checklist",
-  "/blog/structured-website-design",
-  "/blog/website-redesign-seo-checklist",
-  "/blog/internal-linking-seo-ai",
-  "/blog/seo-growth-case-study-lessons",
-  "/blog/why-shopify-stores-fail",
-  "/blog/high-converting-product-pages",
-  "/blog/shopify-redesign-signs",
-  "/case-studies",
-  "/case-studies/product-discovery-at-scale",
-  "/case-studies/civic-access",
-  "/case-studies/clear-ride-auto-glass",
-  "/case-studies/bluebridge",
-  "/case-studies/harborline",
-  "/tools",
-  "/privacy-policy",
-  "/terms-of-service",
-  "/refund-policy",
-];
+const routes = loadRoutesFromSitemap();
 
 const PORT = 5005;
 const DIST = path.resolve("dist");
@@ -134,7 +113,11 @@ server.listen(PORT, async () => {
 
   const browser = await launchBrowser();
 
-  for (const route of routes) {
+  const CONCURRENCY = 4;
+  let cursor = 0;
+  async function worker() {
+   while (cursor < routes.length) {
+    const route = routes[cursor++];
     const page = await browser.newPage();
     const url = `http://localhost:${PORT}${route}`;
 
@@ -142,7 +125,7 @@ server.listen(PORT, async () => {
 
     try {
       await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30000 });
-      await new Promise((resolve) => setTimeout(resolve, 3000));
+      await new Promise((resolve) => setTimeout(resolve, 1200));
 
       const html = await page.content();
       const outDir = route === "/" ? DIST : path.join(DIST, route);
@@ -156,7 +139,19 @@ server.listen(PORT, async () => {
     }
 
     await page.close();
+   }
   }
+  await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
+
+  // 404 page: NotFound route render karke dist/404.html likho
+  try {
+    const page = await browser.newPage();
+    await page.goto(`http://localhost:${PORT}/this-page-does-not-exist-404`, { waitUntil: "domcontentloaded", timeout: 30000 });
+    await new Promise((resolve) => setTimeout(resolve, 1200));
+    fs.writeFileSync(path.join(DIST, "404.html"), await page.content());
+    await page.close();
+    console.log("Saved: 404.html");
+  } catch (err) { console.error("404 page failed", err.message); }
 
   await browser.close();
   server.close();
