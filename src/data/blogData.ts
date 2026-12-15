@@ -79,8 +79,8 @@ export const blogPosts: BlogPost[] = [
     datePublished: "2026-09-30",
     dateModified: "2026-10-21",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "10 min read",
@@ -420,8 +420,8 @@ export const blogPosts: BlogPost[] = [
     datePublished: "2026-09-30",
     dateModified: "2026-09-30",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "11 min read",
@@ -716,8 +716,8 @@ export const blogPosts: BlogPost[] = [
     datePublished: "2026-09-30",
     dateModified: "2026-09-30",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "11 min read",
@@ -991,8 +991,8 @@ export const blogPosts: BlogPost[] = [
     datePublished: "2026-09-30",
     dateModified: "2026-09-30",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "10 min read",
@@ -1254,8 +1254,8 @@ export const blogPosts: BlogPost[] = [
   datePublished: "2026-10-18",
   dateModified: "2026-10-18",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "NICHE SEO",
   readTime: "17 min read",
@@ -1572,8 +1572,8 @@ export const blogPosts: BlogPost[] = [
   datePublished: "2026-10-18",
   dateModified: "2026-10-18",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "NICHE SEO",
   readTime: "18 min read",
@@ -1966,8 +1966,8 @@ export const blogPosts: BlogPost[] = [
   datePublished: "2026-10-18",
   dateModified: "2026-10-18",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "AI SEARCH SEO",
   readTime: "20 min read",
@@ -2369,8 +2369,8 @@ export const blogPosts: BlogPost[] = [
   datePublished: "2026-10-18",
   dateModified: "2026-10-18",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "NICHE SEO",
   readTime: "17 min read",
@@ -2750,8 +2750,8 @@ export const blogPosts: BlogPost[] = [
   datePublished: "2026-10-18",
   dateModified: "2026-10-18",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "NICHE SEO",
   readTime: "17 min read",
@@ -3114,8 +3114,8 @@ export const blogPosts: BlogPost[] = [
   datePublished: "2026-10-18",
   dateModified: "2026-12-15",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "SEO SERVICES",
   readTime: "20 min read",
@@ -3539,8 +3539,8 @@ export const blogPosts: BlogPost[] = [
     datePublished: "2026-09-30",
     dateModified: "2026-09-30",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "10 min read",
@@ -3808,8 +3808,8 @@ export const blogPosts: BlogPost[] = [
     datePublished: "2026-10-03",
     dateModified: "2026-10-03",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "12 min read",
@@ -4023,8 +4023,8 @@ export const blogPosts: BlogPost[] = [
     datePublished: "2026-10-03",
     dateModified: "2026-10-21",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "11 min read",
@@ -4258,8 +4258,8 @@ export const blogPosts: BlogPost[] = [
     datePublished: "2026-10-03",
     dateModified: "2026-12-15",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "ECOMMERCE SEO",
     readTime: "12 min read",
@@ -4445,8 +4445,8 @@ export const blogPosts: BlogPost[] = [
   datePublished: "2026-10-19",
   dateModified: "2026-10-19",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "SEO SERVICES",
   readTime: "16 min read",
@@ -4848,8 +4848,8 @@ export const blogPosts: BlogPost[] = [
   datePublished: "2026-10-19",
   dateModified: "2026-10-19",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "SEO SERVICES",
   readTime: "16 min read",
@@ -5254,8 +5254,8 @@ export const blogPosts: BlogPost[] = [
   datePublished: "2026-10-19",
   dateModified: "2026-10-19",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "NICHE SEO",
   readTime: "17 min read",
@@ -5568,8 +5568,8 @@ export const blogPosts: BlogPost[] = [
   datePublished: "2026-10-19",
   dateModified: "2026-12-15",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "NICHE SEO",
   readTime: "19 min read",
@@ -5952,8 +5952,8 @@ export const blogPosts: BlogPost[] = [
   datePublished: "2026-10-19",
   dateModified: "2026-10-19",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "TECHNICAL SEO",
   readTime: "18 min read",
@@ -6296,8 +6296,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-19",
   dateModified: "2026-10-19",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "TECHNICAL SEO",
   readTime: "19 min read",
@@ -6646,8 +6646,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-19",
   dateModified: "2026-10-19",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "TECHNICAL SEO",
   readTime: "19 min read",
@@ -7030,8 +7030,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-19",
   dateModified: "2026-10-19",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "NICHE SEO",
   readTime: "20 min read",
@@ -7470,8 +7470,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-19",
   dateModified: "2026-10-19",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "SEO SERVICES",
   readTime: "17 min read",
@@ -7833,8 +7833,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-19",
   dateModified: "2026-10-19",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "LOCAL SEO",
   readTime: "21 min read",
@@ -8227,8 +8227,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-03",
     dateModified: "2026-11-09",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "10 min read",
@@ -8473,8 +8473,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-09-30",
     dateModified: "2026-09-30",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "11 min read",
@@ -8886,8 +8886,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-08-11",
     dateModified: "2026-10-03",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
     category: "AI SEARCH SEO",
     readTime: "12 min read",
 
@@ -9477,8 +9477,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-08-11",
     dateModified: "2026-10-01",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "15 min read",
@@ -10321,8 +10321,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-08-11",
     dateModified: "2026-10-10",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "22 min read",
@@ -11159,8 +11159,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-10",
     dateModified: "2026-10-10",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "INDUSTRY SEO",
     readTime: "16 min read",
@@ -11524,8 +11524,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-10",
     dateModified: "2026-10-10",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "CONTENT MARKETING",
     readTime: "16 min read",
@@ -11883,8 +11883,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-10",
     dateModified: "2026-12-15",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "ECOMMERCE SEO",
     readTime: "16 min read",
@@ -12316,8 +12316,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-10",
     dateModified: "2026-10-10",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "TECHNICAL SEO",
     readTime: "15 min read",
@@ -12710,8 +12710,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-10",
     dateModified: "2026-10-10",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "INDUSTRY SEO",
     readTime: "16 min read",
@@ -13133,8 +13133,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-10",
     dateModified: "2026-10-10",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "B2B SEO",
     readTime: "16 min read",
@@ -13585,8 +13585,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-10",
     dateModified: "2026-10-10",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "15 min read",
@@ -13985,8 +13985,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-10",
     dateModified: "2026-10-10",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "INDUSTRY SEO",
     readTime: "15 min read",
@@ -14409,8 +14409,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-10",
     dateModified: "2026-10-10",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO GUIDES",
     readTime: "15 min read",
@@ -14828,8 +14828,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-08-11",
     dateModified: "2026-08-11",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "17 min read",
@@ -16110,8 +16110,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-08-11",
     dateModified: "2026-08-11",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "ECOMMERCE SEO",
     readTime: "20 min read",
@@ -17684,8 +17684,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-08-11",
     dateModified: "2026-08-11",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "TECHNICAL SEO",
     readTime: "14 min read",
@@ -18705,8 +18705,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-04",
     dateModified: "2026-10-21",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "WOOCOMMERCE SEO",
     readTime: "13 min read",
@@ -18906,8 +18906,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-04",
     dateModified: "2026-12-15",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "WOOCOMMERCE SEO",
     readTime: "12 min read",
@@ -19072,8 +19072,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-04",
     dateModified: "2026-10-04",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "WORDPRESS SEO",
     readTime: "11 min read",
@@ -19242,8 +19242,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-04",
     dateModified: "2026-10-04",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "WORDPRESS SEO",
     readTime: "12 min read",
@@ -19413,8 +19413,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-05",
   dateModified: "2026-10-21",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "AI SEARCH SEO",
   readTime: "9 min read",
@@ -19666,8 +19666,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-05",
   dateModified: "2026-10-05",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "SEO SERVICES",
   readTime: "8 min read",
@@ -19877,8 +19877,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-05",
   dateModified: "2026-10-05",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "SEO SERVICES",
   readTime: "10 min read",
@@ -20127,8 +20127,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-05",
   dateModified: "2026-10-05",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "ECOMMERCE SEO",
   readTime: "9 min read",
@@ -20397,8 +20397,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-05",
   dateModified: "2026-10-21",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "SEO SERVICES",
   readTime: "8 min read",
@@ -20701,8 +20701,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-05",
   dateModified: "2026-10-05",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "ECOMMERCE SEO",
   readTime: "9 min read",
@@ -20941,8 +20941,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-05",
   dateModified: "2026-10-10",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "AI SEARCH SEO",
   readTime: "16 min read",
@@ -21303,8 +21303,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-05",
   dateModified: "2026-10-05",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "SEO SERVICES",
   readTime: "8 min read",
@@ -21533,8 +21533,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
   datePublished: "2026-10-05",
   dateModified: "2026-10-05",
 
-  author: "RankVelt Editorial Team",
-  authorType: "Organization",
+  author: "Nawaz Ahmad",
+  authorType: "Person",
 
   category: "LOCAL SEO",
   readTime: "8 min read",
@@ -21751,8 +21751,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-08-11",
     dateModified: "2026-08-11",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "TECHNICAL SEO",
     readTime: "16 min read",
@@ -22486,8 +22486,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-08-11",
     dateModified: "2026-08-11",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "TECHNICAL SEO",
     readTime: "14 min read",
@@ -23112,8 +23112,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-08-11",
     dateModified: "2026-08-11",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO CASE STUDIES",
     readTime: "12 min read",
@@ -23592,8 +23592,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-09-17",
     dateModified: "2026-09-17",
   
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
   
     category: "LOCAL SEO",
     readTime: "11 min read",
@@ -23941,8 +23941,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
       datePublished: "2026-10-02",
       dateModified: "2026-10-02",
 
-      author: "RankVelt Editorial Team",
-      authorType: "Organization",
+      author: "Nawaz Ahmad",
+      authorType: "Person",
 
       category: "LOCAL SEO",
       readTime: "12 min read",
@@ -24303,8 +24303,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-09-17",
     dateModified: "2026-09-30",
   
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
   
     category: "LOCAL SEO",
     readTime: "12 min read",
@@ -24606,8 +24606,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-09-17",
     dateModified: "2026-09-30",
   
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
   
     category: "LOCAL SEO",
     readTime: "12 min read",
@@ -24907,8 +24907,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-09-17",
     dateModified: "2026-09-17",
   
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
   
     category: "LOCAL SEO",
     readTime: "12 min read",
@@ -25207,8 +25207,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
       datePublished: "2026-10-04",
       dateModified: "2026-10-04",
   
-      author: "RankVelt Editorial Team",
-      authorType: "Organization",
+      author: "Nawaz Ahmad",
+      authorType: "Person",
   
       category: "SHOPIFY SEO",
       readTime: "11 min read",
@@ -25420,8 +25420,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-04",
     dateModified: "2026-12-15",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SHOPIFY SEO",
     readTime: "12 min read",
@@ -25623,8 +25623,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-10-04",
     dateModified: "2026-10-04",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SHOPIFY SEO",
     readTime: "10 min read",
@@ -25801,8 +25801,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-17",
     dateModified: "2026-11-17",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO SERVICES",
     readTime: "9 min read",
@@ -26030,8 +26030,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-17",
     dateModified: "2026-11-17",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "9 min read",
@@ -26266,8 +26266,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-17",
     dateModified: "2026-11-17",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "9 min read",
@@ -26519,8 +26519,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-17",
     dateModified: "2026-11-17",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "CONTENT MARKETING",
     readTime: "10 min read",
@@ -26794,8 +26794,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-17",
     dateModified: "2026-11-17",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO SERVICES",
     readTime: "9 min read",
@@ -27016,8 +27016,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-17",
     dateModified: "2026-11-17",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO SERVICES",
     readTime: "10 min read",
@@ -27238,8 +27238,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-17",
     dateModified: "2026-11-17",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "INDUSTRY SEO",
     readTime: "10 min read",
@@ -27525,8 +27525,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-21",
     dateModified: "2026-11-21",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "11 min read",
@@ -27761,8 +27761,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-21",
     dateModified: "2026-11-21",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "11 min read",
@@ -27888,8 +27888,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-21",
     dateModified: "2026-11-21",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO SERVICES",
     readTime: "12 min read",
@@ -28073,8 +28073,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-21",
     dateModified: "2026-11-21",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "13 min read",
@@ -28242,8 +28242,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-27",
     dateModified: "2026-11-27",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "10 min read",
@@ -28482,8 +28482,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-28",
     dateModified: "2026-11-28",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "10 min read",
@@ -28681,8 +28681,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-29",
     dateModified: "2026-11-29",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "10 min read",
@@ -28902,8 +28902,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-30",
     dateModified: "2026-11-30",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "10 min read",
@@ -29084,8 +29084,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-01",
     dateModified: "2026-12-01",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "10 min read",
@@ -29311,8 +29311,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-02",
     dateModified: "2026-12-02",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "10 min read",
@@ -29503,8 +29503,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-03",
     dateModified: "2026-12-03",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "10 min read",
@@ -29731,8 +29731,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-04",
     dateModified: "2026-12-04",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO SERVICES",
     readTime: "10 min read",
@@ -29927,8 +29927,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-05",
     dateModified: "2026-12-15",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "10 min read",
@@ -30120,8 +30120,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-06",
     dateModified: "2026-12-06",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "10 min read",
@@ -30344,8 +30344,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-28",
     dateModified: "2026-11-28",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "10 min read",
@@ -30545,8 +30545,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-29",
     dateModified: "2026-11-29",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "10 min read",
@@ -30757,8 +30757,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-30",
     dateModified: "2026-11-30",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "10 min read",
@@ -30979,8 +30979,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-01",
     dateModified: "2026-12-01",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "10 min read",
@@ -31176,8 +31176,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-02",
     dateModified: "2026-12-02",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "10 min read",
@@ -31365,8 +31365,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-03",
     dateModified: "2026-12-03",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "10 min read",
@@ -31590,8 +31590,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-28",
     dateModified: "2026-12-15",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "WORDPRESS SEO",
     readTime: "10 min read",
@@ -31789,8 +31789,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-29",
     dateModified: "2026-11-29",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "10 min read",
@@ -32006,8 +32006,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-11-30",
     dateModified: "2026-11-30",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "10 min read",
@@ -32201,8 +32201,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-01",
     dateModified: "2026-12-01",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "10 min read",
@@ -32404,8 +32404,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-02",
     dateModified: "2026-12-02",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "TECHNICAL SEO",
     readTime: "10 min read",
@@ -32619,8 +32619,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-03",
     dateModified: "2026-12-03",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "B2B SEO",
     readTime: "10 min read",
@@ -32827,8 +32827,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-04",
     dateModified: "2026-12-04",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "B2B SEO",
     readTime: "10 min read",
@@ -33024,8 +33024,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-05",
     dateModified: "2026-12-05",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "10 min read",
@@ -33232,8 +33232,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-06",
     dateModified: "2026-12-15",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "11 min read",
@@ -33458,8 +33458,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-07",
     dateModified: "2026-12-07",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "10 min read",
@@ -33655,8 +33655,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-08",
     dateModified: "2026-12-08",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "12 min read",
@@ -33891,8 +33891,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-09",
     dateModified: "2026-12-09",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "13 min read",
@@ -34146,8 +34146,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-10",
     dateModified: "2026-12-10",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "ECOMMERCE SEO",
     readTime: "11 min read",
@@ -34387,8 +34387,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-11",
     dateModified: "2026-12-11",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO SERVICES",
     readTime: "11 min read",
@@ -34641,8 +34641,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-12",
     dateModified: "2026-12-15",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "11 min read",
@@ -34887,8 +34887,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-13",
     dateModified: "2026-12-15",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "11 min read",
@@ -35134,8 +35134,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-14",
     dateModified: "2026-12-14",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "NICHE SEO",
     readTime: "11 min read",
@@ -35383,8 +35383,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-15",
     dateModified: "2026-12-15",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "10 min read",
@@ -35608,8 +35608,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-16",
     dateModified: "2026-12-15",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO SERVICES",
     readTime: "11 min read",
@@ -35912,8 +35912,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-17",
     dateModified: "2026-12-17",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "10 min read",
@@ -36138,8 +36138,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-18",
     dateModified: "2026-12-18",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO SERVICES",
     readTime: "11 min read",
@@ -36392,8 +36392,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-19",
     dateModified: "2026-12-19",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "TECHNICAL SEO",
     readTime: "10 min read",
@@ -36623,8 +36623,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-20",
     dateModified: "2026-12-20",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "9 min read",
@@ -36884,8 +36884,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-21",
     dateModified: "2026-12-21",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO SERVICES",
     readTime: "9 min read",
@@ -37158,8 +37158,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-22",
     dateModified: "2026-12-22",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO SERVICES",
     readTime: "9 min read",
@@ -37451,8 +37451,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-23",
     dateModified: "2026-12-23",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "TECHNICAL SEO",
     readTime: "9 min read",
@@ -37712,8 +37712,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-24",
     dateModified: "2026-12-24",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "AI SEARCH SEO",
     readTime: "9 min read",
@@ -38007,8 +38007,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-25",
     dateModified: "2026-12-25",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "9 min read",
@@ -38310,8 +38310,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-26",
     dateModified: "2026-12-26",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "LOCAL SEO",
     readTime: "9 min read",
@@ -38572,8 +38572,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     datePublished: "2026-12-27",
     dateModified: "2026-12-27",
 
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
 
     category: "SEO SERVICES",
     readTime: "9 min read",
@@ -38866,8 +38866,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     date: "Dec 28, 2026",
     datePublished: "2026-12-28",
     dateModified: "2026-12-15",
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
     category: "AI SEARCH SEO",
     readTime: "10 min read",
     image: "/blog/best-ai-seo-tools.webp",
@@ -39069,8 +39069,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     date: "Dec 29, 2026",
     datePublished: "2026-12-29",
     dateModified: "2026-12-15",
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
     category: "ECOMMERCE SEO",
     readTime: "8 min read",
     image: "/blog/shopify-product-title-seo.webp",
@@ -39243,8 +39243,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     date: "Dec 30, 2026",
     datePublished: "2026-12-30",
     dateModified: "2026-12-30",
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
     category: "ECOMMERCE SEO",
     readTime: "9 min read",
     image: "/blog/ecommerce-category-page-seo.webp",
@@ -39413,8 +39413,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     date: "Dec 15, 2026",
     datePublished: "2026-12-15",
     dateModified: "2026-12-15",
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
     category: "LOCAL SEO",
     readTime: "8 min read",
     image: "/blog/seo-for-construction-companies-cover.webp",
@@ -39444,8 +39444,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     date: "Dec 15, 2026",
     datePublished: "2026-12-15",
     dateModified: "2026-12-15",
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
     category: "LOCAL SEO",
     readTime: "8 min read",
     image: "/blog/seo-for-doctors-cover.webp",
@@ -39475,8 +39475,8 @@ http://cheap-guest-posts.example/my-post</code></pre>
     date: "Dec 15, 2026",
     datePublished: "2026-12-15",
     dateModified: "2026-12-15",
-    author: "RankVelt Editorial Team",
-    authorType: "Organization",
+    author: "Nawaz Ahmad",
+    authorType: "Person",
     category: "LOCAL SEO",
     readTime: "8 min read",
     image: "/blog/seo-for-architects-cover.webp",

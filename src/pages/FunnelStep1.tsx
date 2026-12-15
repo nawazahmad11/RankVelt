@@ -659,17 +659,7 @@ const FunnelStep1 = () => {
             </div>
           </div>
 
-  
-        <section className="mx-auto w-full max-w-6xl px-6 py-14 text-center">
-          <p className="text-sm font-black uppercase tracking-[0.18em] text-[#f9a825]">Founder led SEO</p>
-          <h2 className="mt-4 text-3xl font-black text-white md:text-4xl">You work directly with Nawaz Ahmad, founder of RankVelt</h2>
-          <p className="mx-auto mt-4 max-w-2xl text-white/70">RankVelt was founded in 2025. SEO services start at $525 per month with a 3 month minimum term, clear monthly reporting and no ranking guarantees we cannot keep.</p>
-          <div className="mt-6 flex flex-wrap justify-center gap-4">
-            <a href="/about" className="font-semibold text-[#f9a825]">About RankVelt</a>
-            <a href="/pricing" className="font-semibold text-[#f9a825]">See pricing</a>
-          </div>
-        </section>
-        <style>{`
+          <style>{`
             @keyframes marquee-left {
               0% { transform: translateX(0); }
               100% { transform: translateX(-50%); }
@@ -809,6 +799,16 @@ const FunnelStep1 = () => {
             <FAQSection />
           </Suspense>
         </div>
+
+        <section className="mx-auto w-full max-w-6xl px-6 py-14 text-center">
+          <p className="text-sm font-black uppercase tracking-[0.18em] text-[#f9a825]">Founder led SEO</p>
+          <h2 className="mt-4 text-3xl font-black text-white md:text-4xl">You work directly with Nawaz Ahmad, founder of RankVelt</h2>
+          <p className="mx-auto mt-4 max-w-2xl text-white/70">RankVelt was founded in 2025. SEO services start at $525 per month with a 3 month minimum term, clear monthly reporting and no ranking guarantees we cannot keep.</p>
+          <div className="mt-6 flex flex-wrap justify-center gap-4">
+            <a href="/about" className="font-semibold text-[#f9a825]">About RankVelt</a>
+            <a href="/pricing" className="font-semibold text-[#f9a825]">See pricing</a>
+          </div>
+        </section>
 
         {/* FINAL CTA */}
         <section id="final-cta" className="radial-glow relative z-20 py-24">
