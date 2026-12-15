@@ -26,10 +26,33 @@ function loadRoutesFromSitemap() {
   throw new Error("sitemap.xml nahi mili, prerender routes load nahi hue");
 }
 
-const routes = loadRoutesFromSitemap();
+// Yeh asal App routes sitemap mein nahi hain. Catch all rewrite hatnay ke
+// baad inhein prerender na kia to direct visit aur refresh par 404 ayega.
+// Khaas tor par strategy call wala page conversion ka main page hai.
+const EXTRA_ROUTES = [
+  "/strategy-call",
+  "/thank-you",
+  "/funnel/step1",
+  "/tools/bulk-redirect-generator",
+  "/tools/open-graph-preview",
+  "/tools/title-tag-preview",
+  "/tools/bulk-email-extractor",
+  "/tools/bulk-broken-link-checker",
+  "/tools/bulk-http-status-checker",
+  "/tools/ssl-checker",
+  "/tools/utm-builder",
+  "/tools/website-speed-test",
+  "/tools/aeo-readiness-checker",
+];
+
+const routes = [...new Set([...loadRoutesFromSitemap(), ...EXTRA_ROUTES])];
+console.log(`Prerender total routes: ${routes.length}`);
 
 const PORT = 5005;
 const DIST = path.resolve("dist");
+// Asal khaali shell pehle yaad kar lo. Homepage render honay ke baad
+// dist/index.html badal jati hai, baqi pages ko wohi purani shell milni chahiye.
+const SHELL_HTML = fs.readFileSync(path.join(DIST, "index.html"));
 
 const MIME = {
   ".html": "text/html",
@@ -67,7 +90,9 @@ const server = http.createServer((req, res) => {
       }
     }
 
-    return sendFile(path.join(DIST, "index.html"), res);
+    res.writeHead(200, { "Content-Type": "text/html" });
+    res.end(SHELL_HTML);
+    return;
   });
 });
 
@@ -115,6 +140,7 @@ server.listen(PORT, async () => {
 
   const CONCURRENCY = 4;
   let cursor = 0;
+  const failures = [];
   async function worker() {
    while (cursor < routes.length) {
     const route = routes[cursor++];
@@ -125,7 +151,39 @@ server.listen(PORT, async () => {
 
     try {
       await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30000 });
-      await new Promise((resolve) => setTimeout(resolve, 1200));
+      // Lazy pages mein canonical aur title dair se set hotay hain.
+      // Sirf fixed wait par bharosa nahi, asal canonical ka intezaar karo.
+      try {
+        await page.waitForFunction(
+          (expected) => {
+            const link = document.querySelector('link[rel="canonical"]');
+            if (!link) return false;
+            try {
+              const got = new URL(link.href).pathname.replace(/\/$/, "") || "/";
+              return got === expected;
+            } catch { return false; }
+          },
+          { timeout: 8000, polling: 200 },
+          route
+        );
+      } catch {
+        // Kuch pages ka canonical jaan boojh kar ya ghalti se doosri jagah
+        // ho sakta hai, is liay yeh sirf warning hai, build nahi rukegi.
+        console.warn(`Canonical wait timeout: ${route}`);
+      }
+      // Khaali shell capture na ho, asal content ka intezaar karo.
+      try {
+        await page.waitForFunction(
+          () => {
+            const root = document.querySelector("#root");
+            return root && root.innerText && root.innerText.trim().length > 200;
+          },
+          { timeout: 8000, polling: 200 }
+        );
+      } catch {
+        console.warn(`Content wait timeout: ${route}`);
+      }
+      await new Promise((resolve) => setTimeout(resolve, 400));
 
       const html = await page.content();
       const outDir = route === "/" ? DIST : path.join(DIST, route);
@@ -136,6 +194,7 @@ server.listen(PORT, async () => {
       console.log(`Saved: ${route}`);
     } catch (err) {
       console.error(`Failed: ${route}`, err.message);
+      failures.push(`${route} ${err.message}`);
     }
 
     await page.close();
@@ -155,6 +214,12 @@ server.listen(PORT, async () => {
 
   await browser.close();
   server.close();
+  if (failures.length) {
+    console.error(`Prerender failures: ${failures.length}`);
+    for (const f of failures) console.error(f);
+    console.error("Build roki ja rahi hai taake aadhi site deploy na ho.");
+    process.exit(1);
+  }
   console.log("Prerendering complete.");
   process.exit(0);
 });
