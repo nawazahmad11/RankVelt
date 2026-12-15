@@ -152,7 +152,7 @@ function validate(groups: RuleGroup[], sitemap: string): Warning[] {
   return out;
 }
 
-const SITE_URL = "https://rankvelt.com";
+const SITE_URL = "https://www.rankvelt.com";
 
 const FAQS: { q: string; a: string }[] = [
   {

@@ -180,9 +180,14 @@ for (let i = 0; i < idMatches.length; i++) {
     /\bdateModified:\s*["\x27](\d{4}-\d{2}-\d{2})["\x27]/,
   );
 
+  const rawLastmod = dateModifiedMatch?.[1] || datePublishedMatch[1];
+  const today = new Date().toISOString().slice(0, 10);
+
   blogRoutes.push({
     path: `/blog/${match[1]}`,
-    lastmod: dateModifiedMatch?.[1] || datePublishedMatch[1],
+    // Future dated posts ka lastmod aaj par cap hai, taake sitemap
+    // mein aanay wali tareekh na jaye. Tareekh aanay par khud sahi ho jayega.
+    lastmod: rawLastmod > today ? today : rawLastmod,
   });
 }
 
@@ -221,15 +226,20 @@ for (const entry of sitemapEntries) {
   seenUrls.add(absoluteUrl);
 }
 
+const entryByUrl = new Map(
+  sitemapEntries.map((entry) => [createAbsoluteUrl(entry.path), entry]),
+);
+
 const sitemapUrlsXml = Array.from(seenUrls).map((absoluteUrl) => {
+    const entry = entryByUrl.get(absoluteUrl);
     const lines = [
       "  <url>",
       `    <loc>${escapeXml(absoluteUrl)}</loc>`,
     ];
 
-    // Only add lastmod if it corresponds to the /blog path (as per logic)
-    // Or we could try to pass the lastmod for each URL if we wanted.
-    // For now, keeping original logic for /blog lastmod.
+    if (entry?.lastmod) {
+      lines.push(`    <lastmod>${entry.lastmod}</lastmod>`);
+    }
 
     lines.push("  </url>");
 

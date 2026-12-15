@@ -84,11 +84,11 @@ const staticPageMeta: Record<string, RouteMeta> = {
 },
   "/seo-services-uk": {
     title: "SEO Services UK | Founder Led SEO for UK Small Businesses | RankVelt",
-    description: "Founder led SEO for UK small businesses, delivered remotely with published pricing from $525 per month. Local SEO, eCommerce SEO and AI search visibility with clear monthly reporting.",
+    description: "Founder led SEO for UK small businesses, delivered remotely from $525 per month. Local, eCommerce and AI search SEO with clear monthly reporting.",
   },
   "/seo-services-australia": {
     title: "SEO Services Australia | Founder Led SEO for Australian Small Businesses | RankVelt",
-    description: "Founder led SEO for Australian small businesses and tradies, delivered remotely with published pricing from $525 per month. Local SEO, Shopify SEO and AI search visibility.",
+    description: "Founder led SEO for Australian small businesses and tradies, delivered remotely from $525 per month. Local, Shopify and AI search SEO.",
   },
   "/pricing": {
     title: "SEO Pricing | RankVelt",

@@ -30,5 +30,5 @@ User-agent: CCBot
 Disallow: /
 
 # XML sitemaps
-Sitemap: https://rankvelt.com/sitemap.xml
-Sitemap: https://rankvelt.com/image-sitemap.xml
+Sitemap: https://www.rankvelt.com/sitemap.xml
+Sitemap: https://www.rankvelt.com/image-sitemap.xml
