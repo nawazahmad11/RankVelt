@@ -101,6 +101,8 @@ const staticRoutes = [
   "/refund-policy",
 "/about",
   "/pricing",
+  "/seo-services-uk",
+  "/seo-services-australia",
 
 
   "/seo-services-abu-dhabi",

@@ -82,6 +82,14 @@ const staticPageMeta: Record<string, RouteMeta> = {
   description:
     "About RankVelt, a founder led AI first SEO agency in Lahore, Pakistan, founded in 2025. Honest SEO, free tools and clear reports for small businesses.",
 },
+  "/seo-services-uk": {
+    title: "SEO Services UK | Founder Led SEO for UK Small Businesses | RankVelt",
+    description: "Founder led SEO for UK small businesses, delivered remotely with published pricing from $525 per month. Local SEO, eCommerce SEO and AI search visibility with clear monthly reporting.",
+  },
+  "/seo-services-australia": {
+    title: "SEO Services Australia | Founder Led SEO for Australian Small Businesses | RankVelt",
+    description: "Founder led SEO for Australian small businesses and tradies, delivered remotely with published pricing from $525 per month. Local SEO, Shopify SEO and AI search visibility.",
+  },
   "/pricing": {
     title: "SEO Pricing | RankVelt",
     description: "Founder led SEO services from $525 per month with a 3 month minimum term. Local SEO, eCommerce SEO and AI search visibility with clear monthly reporting.",

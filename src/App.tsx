@@ -108,6 +108,14 @@ const About = lazy(
   () => import("./pages/About"),
 );
 
+const SeoServicesUk = lazy(
+  () => import("./pages/services/SeoServicesUk"),
+);
+
+const SeoServicesAustralia = lazy(
+  () => import("./pages/services/SeoServicesAustralia"),
+);
+
 const Pricing = lazy(
   () => import("./pages/Pricing"),
 );
@@ -505,6 +513,14 @@ const App = () => (
               path="/ai-seo-agency"
               element={<AiSeoAgencyService />}
             />
+          <Route
+            path="/seo-services-uk"
+            element={<SeoServicesUk />}
+          />
+          <Route
+            path="/seo-services-australia"
+            element={<SeoServicesAustralia />}
+          />
           <Route
             path="/pricing"
             element={<Pricing />}
