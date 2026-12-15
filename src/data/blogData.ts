@@ -3099,20 +3099,20 @@ export const blogPosts: BlogPost[] = [
 {
     id: "white-label-seo-services",
 
-  title: "White Label SEO Services: Pricing, Margins, Vetting, and a 2026 Pilot Playbook",
+  title: "White Label SEO Pricing Guide: Margins, Vetting and a 2026 Pilot Playbook",
 
-  seoTitle: "White Label SEO Services: Pricing, Margins, Vetting, and a 2026 Pilot Playbook",
+  seoTitle: "White Label SEO Pricing Guide: Margins, Vetting and a 2026 Pilot Playbook",
 
-  metaDescription: "Considering white label SEO services? See 2026 wholesale pricing bands, real net margin math, a 15 point vetting checklist, and a paid pilot playbook.",
+  metaDescription: "Agency guide to white label SEO pricing: see 2026 wholesale pricing bands, real net margin math, a 15 point vetting checklist, and a paid pilot playbook.",
 
-  ogTitle: "White Label SEO Services: Pricing, Margins, Vetting, and a 2026 Pilot Playbook",
+  ogTitle: "White Label SEO Pricing Guide: Margins, Vetting and a 2026 Pilot Playbook",
 
   socialDescription:
     "2026 wholesale pricing bands, real net margin math, a 15 point vetting checklist, and a paid pilot playbook for agency owners.",
 
   date: "Oct 18, 2026",
   datePublished: "2026-10-18",
-  dateModified: "2026-10-18",
+  dateModified: "2026-12-15",
 
   author: "RankVelt Editorial Team",
   authorType: "Organization",
@@ -3120,13 +3120,13 @@ export const blogPosts: BlogPost[] = [
   category: "SEO SERVICES",
   readTime: "20 min read",
 
-  image: "/blog/white-label-seo-services-cover.webp",
+  image: "/blog/white-label-seo-pricing-guide-cover.webp",
 
   imageAlt:
     "Illustration of agency owners reviewing white label SEO pricing bands, net margin math, and a provider vetting checklist",
 
   excerpt:
-    "Considering white label SEO services? This guide for agency owners covers 2026 wholesale pricing bands, the real net margin math, a 15 point vetting checklist, and a paid pilot playbook.",
+    "This guide for agency owners covers 2026 wholesale pricing bands, the real net margin math, a 15 point vetting checklist, and a paid pilot playbook.",
 
   relatedPostIds: [
     "seo-vs-aeo-vs-geo",
@@ -3136,10 +3136,9 @@ export const blogPosts: BlogPost[] = [
   ],
 
   primaryService: {
-    title: "Business SEO",
-    description:
-      "A free look at how your own site and offer are performing from the outside, before you sign any fulfillment partner.",
-    path: "/business-seo",
+    title: "White Label SEO Services",
+    description: "Reseller SEO delivery under your agency brand, with clear scope and reporting.",
+    path: "/white-label-seo-services",
   },
 
   showStandardCta: true,
@@ -3512,7 +3511,11 @@ export const blogPosts: BlogPost[] = [
       <p>Before you sign a white label partner, see what your own site and offer look like from the outside. Get a free audit to see how we evaluate real SEO work.</p>
       <a href="/strategy-call?package=Agency%20Growth%20Plan" class="shimmer-btn">Book a Strategy Call</a>
     </div>
-  `,
+  
+<p>Local delivery is often the first service agencies resell because clients can see Maps movement and calls. Our <a href="/local-seo">local SEO services</a> show the client facing work behind that offer.</p>
+
+<h2>White Label SEO Pricing at a Glance</h2><table><thead><tr><th>Model</th><th>Best for</th><th>Watch out for</th></tr></thead><tbody><tr><td>Fixed monthly package</td><td>Predictable client offers</td><td>Scope must be written clearly</td></tr><tr><td>Per client wholesale rate</td><td>Agencies adding clients one by one</td><td>Margin changes with client size</td></tr><tr><td>Paid pilot</td><td>Testing quality before reselling</td><td>Judge reporting and communication, not rankings alone</td></tr></tbody></table>
+`,
 },
 
 // ======================================================================
@@ -4253,7 +4256,7 @@ export const blogPosts: BlogPost[] = [
 
     date: "Oct 3, 2026",
     datePublished: "2026-10-03",
-    dateModified: "2026-10-03",
+    dateModified: "2026-12-15",
 
     author: "RankVelt Editorial Team",
     authorType: "Organization",
@@ -4417,7 +4420,9 @@ export const blogPosts: BlogPost[] = [
         <p>RankVelt gets ecommerce products cited in AI shopping answers with page rewrites, trust signals, and monthly tracking.</p>
         <a href="/strategy-call?package=Ecommerce%20SEO" class="shimmer-btn">Get Your Ecommerce SEO Audit</a>
       </div>
-    `,
+    
+<p>For stores that want product pages, category pages and AI citations handled as one programme, see our <a href="/ecommerce-seo-services">ecommerce SEO services</a>.</p>
+`,
   },
 
 
@@ -5561,7 +5566,7 @@ export const blogPosts: BlogPost[] = [
 
   date: "Oct 19, 2026",
   datePublished: "2026-10-19",
-  dateModified: "2026-10-19",
+  dateModified: "2026-12-15",
 
   author: "RankVelt Editorial Team",
   authorType: "Organization",
@@ -5925,7 +5930,9 @@ export const blogPosts: BlogPost[] = [
       <p>$525/mo with published deliverables, a review velocity system, and monthly proof of work. Get a free SEO audit or book a strategy call and see exactly what your business needs before you pay anything.</p>
       <a href="/strategy-call?package=Landscaping%20SEO%20Audit" class="shimmer-btn">Get Your Free Landscaping SEO Audit</a>
     </div>
-  `,
+  
+<p>Landscaping companies serving several towns need service and area pages that stay useful, not copied. Our <a href="/local-seo">local SEO services for small business</a> are built around that rule.</p>
+`,
 },
 {
     id: "google-penguin-recovery",
@@ -11862,19 +11869,19 @@ http://cheap-guest-posts.example/my-post</code></pre>
   {
     id: "ecommerce-seo-services",
 
-    title: "Ecommerce SEO Services: Turn Product Searches Into Revenue",
+    title: "Ecommerce SEO Guide: Turn Product Searches Into Revenue",
 
-    seoTitle: "Ecommerce SEO Services & Agency for Online Stores | RankVelt",
+    seoTitle: "Ecommerce SEO Guide for Online Stores | RankVelt",
 
-    metaDescription: "RankVelt's ecommerce SEO services help online stores rank higher, attract buyers & increase revenue. Shopify, WooCommerce & custom platform expertise.",
+    metaDescription: "Ecommerce SEO guide for online stores: product, category, technical and content work that turns searches into revenue.",
 
-    ogTitle: "Ecommerce SEO Services & Agency for Online Stores | RankVelt",
+    ogTitle: "Ecommerce SEO Guide for Online Stores | RankVelt",
 
     socialDescription: "Turn product searches into sales with ecommerce SEO built for online stores.",
 
     date: "Oct 10, 2026",
     datePublished: "2026-10-10",
-    dateModified: "2026-10-10",
+    dateModified: "2026-12-15",
 
     author: "RankVelt Editorial Team",
     authorType: "Organization",
@@ -11882,11 +11889,11 @@ http://cheap-guest-posts.example/my-post</code></pre>
     category: "ECOMMERCE SEO",
     readTime: "16 min read",
 
-    image: "/blog/ecommerce-seo-services.webp",
+    image: "/blog/ecommerce-seo-guide-cover.webp",
 
     imageAlt: "Online store product pages ranking on Google with shopping traffic and revenue analytics",
 
-    excerpt: "Ecommerce SEO services for Shopify, WooCommerce, and custom stores: product and category optimization, technical fixes, content, and link building that turn product searches into revenue.",
+    excerpt: "Ecommerce SEO guide for Shopify, WooCommerce, and custom stores: product and category optimization, technical fixes, content, and link building that turn product searches into revenue.",
 
     relatedPostIds: [
       "woocommerce-seo-services",
@@ -11895,10 +11902,9 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     primaryService: {
-      title: "Business SEO",
-      description:
-        "Improve technical eligibility, content structure, internal linking, search visibility, and the conversion journey across commercially important pages.",
-      path: "/business-seo",
+      title: "Ecommerce SEO Agency",
+      description: "Ecommerce SEO services for product, category and AI search visibility.",
+      path: "/ecommerce-seo-services",
     },
 
     showStandardCta: true,
@@ -12286,7 +12292,9 @@ http://cheap-guest-posts.example/my-post</code></pre>
         <p>RankVelt's ecommerce SEO services optimize your products, categories, and technical foundation to turn organic search into consistent revenue.</p>
         <a href="/strategy-call?package=Ecommerce%20SEO%20Audit" class="shimmer-btn">Get Your Free Ecommerce SEO Audit</a>
       </div>
-    `,
+    
+<h2>Ecommerce SEO Work by Page Type</h2><table><thead><tr><th>Page type</th><th>Main job</th><th>First check</th></tr></thead><tbody><tr><td>Category page</td><td>Rank for buyer searches</td><td>Unique intro and internal links</td></tr><tr><td>Product page</td><td>Convert ready buyers</td><td>Title, images, reviews and stock status</td></tr><tr><td>Guide or blog post</td><td>Answer research questions</td><td>Clear link to the matching category</td></tr></tbody></table>
+`,
   },
   {
 
@@ -18896,7 +18904,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
     date: "Oct 4, 2026",
     datePublished: "2026-10-04",
-    dateModified: "2026-10-04",
+    dateModified: "2026-12-15",
 
     author: "RankVelt Editorial Team",
     authorType: "Organization",
@@ -19040,7 +19048,9 @@ http://cheap-guest-posts.example/my-post</code></pre>
       <p>These twelve problems interact. Faceted navigation bloat plus slow speed plus broken schema is not three separate issues, it is one sick store. Our WooCommerce SEO audits find the root causes in priority order, then we implement the fixes. No generic reports.</p>
 
       <p><a href="/strategy-call">Book a free strategy call</a> and we will start with a mini audit: the top issues on your store, what they cost you, and what fixing them looks like. You keep the findings either way.</p>
-    `,
+    
+<p>Store owners comparing platform fixes with a full growth programme can review our <a href="/ecommerce-seo-services">ecommerce SEO agency</a> approach before choosing the next step.</p>
+`,
   },
   {
     id: "wordpress-seo-expert",
@@ -25378,7 +25388,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
     date: "Oct 4, 2026",
     datePublished: "2026-10-04",
-    dateModified: "2026-10-04",
+    dateModified: "2026-12-15",
 
     author: "RankVelt Editorial Team",
     authorType: "Organization",
@@ -25559,7 +25569,9 @@ http://cheap-guest-posts.example/my-post</code></pre>
       <p>We audit Shopify stores against this exact checklist, then implement the fixes in priority order. No generic reports. No vanity metrics. A fix list tied to your revenue, worked through by people who know Shopify's platform constraints.</p>
 
       <p><a href="/strategy-call">Book a free strategy call</a> and we will start with a mini audit of your store: the top issues, what they cost you, and what fixing them looks like. You keep the findings either way.</p>
-    `,
+    
+<p>If you want the audit findings implemented in priority order, our <a href="/shopify-seo-services">Shopify SEO services</a> cover the fixes, internal links and product page work that usually follow.</p>
+`,
   },
   {
     id: "shopify-seo-expert",
@@ -29883,7 +29895,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
     date: "Dec 5, 2026",
     datePublished: "2026-12-05",
-    dateModified: "2026-12-05",
+    dateModified: "2026-12-15",
 
     author: "RankVelt Editorial Team",
     authorType: "Organization",
@@ -30054,7 +30066,9 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <details><summary>How long does plumbing SEO take to work?</summary><p>Profile and listing fixes can help within weeks. First Map Pack movement often shows in four to eight weeks, with solid positions in three to four months and stronger organic results after that. Competitive metro areas take longer. Be skeptical of anyone who promises a specific position by a specific date.</p></details>
 <details><summary>Is SEO or Google Ads better for emergency plumbing work?</summary><p>Ads work tonight but stop the moment the budget stops, and emergency clicks are expensive. SEO takes longer to build and then delivers calls without a per click cost, including overnight. Most companies do best running a modest ads budget for emergency terms while SEO is built underneath, then shifting spend as organic calls grow.</p></details>
 <details><summary>Can I do my own plumbing SEO, or do I need an agency?</summary><p>You can do the foundations yourself: claim and complete your profile, keep your details consistent, ask every happy customer for a review and make sure your site works on a phone. Many owners start there. An agency earns its fee when the market is competitive, when service and area pages need building properly, or when your time is worth more on the tools than on marketing tasks.</p></details>
-<p>Before you spend anything, find out where you actually appear. Our <a href="/seo-audit-services">free SEO audit</a> includes a Map Pack check for your main service area, a review of your service pages against what homeowners search, and a plain list of the first fixes we would make. If the results show your competitors taking calls that should be yours, a <a href="/strategy-call">strategy call</a> is the next step, and we will talk through the options with no pressure attached.</p>`,
+<p>Before you spend anything, find out where you actually appear. Our <a href="/seo-audit-services">free SEO audit</a> includes a Map Pack check for your main service area, a review of your service pages against what homeowners search, and a plain list of the first fixes we would make. If the results show your competitors taking calls that should be yours, a <a href="/strategy-call">strategy call</a> is the next step, and we will talk through the options with no pressure attached.</p>
+<p>Plumbing companies that want Maps, service pages and call tracking handled together can review our <a href="/local-seo">local SEO services</a>.</p>
+`,
   },
   {
     id: "maps-seo-for-plumbers",
@@ -31544,7 +31558,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
     date: "Nov 28, 2026",
     datePublished: "2026-11-28",
-    dateModified: "2026-11-28",
+    dateModified: "2026-12-15",
 
     author: "RankVelt Editorial Team",
     authorType: "Organization",
@@ -31722,7 +31736,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <details><summary>Is Yoast SEO Premium worth it?</summary><p>It can be for a busy business site, mainly for the redirect manager, internal linking suggestions and extensions for local SEO and WooCommerce. For a small blog or a simple brochure site, the free version covers the essentials.</p></details>
 <details><summary>Does Yoast SEO slow down your website?</summary><p>Only marginally, like any plugin. Its impact is small next to your theme, images and hosting. If your site is slow, check image sizes, your page builder and your hosting plan before blaming the SEO plugin.</p></details>
 <details><summary>Is Rank Math better than Yoast for beginners?</summary><p>For confident beginners, yes: its setup wizard is fast and its free version locks nothing important away. For beginners who want the calmest, most guided writing feedback, Yoast's analysis is friendlier. Switching later is painless because they import each other's settings.</p></details>
-<p>Choosing the plugin is the easy part. Making it earn its place takes keyword choices, content that answers real questions and a technically clean site. If you would rather have that checked properly, start with our <a href="/seo-audit-services">free SEO audit</a>, try the 36 <a href="/tools">free SEO tools</a> we built for site owners at rankvelt.com/tools, or book a <a href="/strategy-call">strategy call</a> and we will tell you plainly which plugin fits your site and what to fix first. Our SEO service is $525 per month if you want us to handle the whole job, and the audit and call are free either way.</p>`,
+<p>Choosing the plugin is the easy part. Making it earn its place takes keyword choices, content that answers real questions and a technically clean site. If you would rather have that checked properly, start with our <a href="/seo-audit-services">free SEO audit</a>, try the 36 <a href="/tools">free SEO tools</a> we built for site owners at rankvelt.com/tools, or book a <a href="/strategy-call">strategy call</a> and we will tell you plainly which plugin fits your site and what to fix first. Our SEO service is $525 per month if you want us to handle the whole job, and the audit and call are free either way.</p><h2>WordPress SEO Plugin Jobs at a Glance</h2><table><thead><tr><th>Job</th><th>What to look for</th></tr></thead><tbody><tr><td>Titles and meta</td><td>Clear controls without bloat</td></tr><tr><td>Sitemaps</td><td>Automatic updates when pages change</td></tr><tr><td>Schema</td><td>Honest markup that matches page content</td></tr></tbody></table><p>After choosing a plugin, check the result with our <a href="/tools">free SEO tools</a>.</p>`,
   },
 
 {
@@ -33186,7 +33200,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
     date: "Dec 6, 2026",
     datePublished: "2026-12-06",
-    dateModified: "2026-12-06",
+    dateModified: "2026-12-15",
 
     author: "RankVelt Editorial Team",
     authorType: "Organization",
@@ -33389,7 +33403,9 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <details><summary>How often should I check AI visibility?</summary><p>Run your panel weekly, but judge results monthly. AI answers vary from day to day, so monthly comparisons separate real progress from noise.</p></details>
 <details><summary>Should I also track Google AI Mode?</summary><p>Yes, as a separate panel with its own baseline. AI Mode answers can name different brands than AI Overviews, so record the two surfaces separately and judge each trend on its own.</p></details>
 <details><summary>Does appearing in AI Overviews bring real customers?</summary><p>Yes, mostly through brand searches, direct visits and warmer enquiries rather than direct clicks. Being named in the answer builds trust before the customer ever reaches your site.</p></details>
-<p>Run your first panel now with our free <a href=\"/tools/ai-overviews-visibility-tracker\">AI Overviews tracker</a> and note the baseline. If AI answers are naming your competitors instead of you, our <a href=\"/seo-audit-services\">free SEO audit</a> includes an AI visibility check and a plain language plan for the pages and mentions you need to close the gap. You can also book a <a href=\"/strategy-call\">strategy call</a> if you would rather talk it through first.</p>`,
+<p>Run your first panel now with our free <a href=\"/tools/ai-overviews-visibility-tracker\">AI Overviews tracker</a> and note the baseline. If AI answers are naming your competitors instead of you, our <a href=\"/seo-audit-services\">free SEO audit</a> includes an AI visibility check and a plain language plan for the pages and mentions you need to close the gap. You can also book a <a href=\"/strategy-call\">strategy call</a> if you would rather talk it through first.</p>
+<p>Tracking is the starting point. Our <a href="/ai-seo-agency">AI SEO agency</a> work uses the same visibility panel to prioritise the pages and answers worth improving.</p>
+`,
   },
 
   {
@@ -34593,7 +34609,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
     date: "Dec 12, 2026",
     datePublished: "2026-12-12",
-    dateModified: "2026-12-12",
+    dateModified: "2026-12-15",
 
     author: "RankVelt Editorial Team",
     authorType: "Organization",
@@ -34816,7 +34832,9 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <details><summary>How much margin can an agency make on resold local SEO?</summary><p>You keep the gap between your retail price and the wholesale rate, minus your account management time. Healthy margins come from pricing on client value, keeping your role to a monthly call and report review, and choosing retention over the cheapest wholesale price.</p></details>
 <details><summary>How much should you mark up white label SEO services?</summary><p>There is no single right answer to how much to mark up white label seo services, because the right markup depends on how much client handling you keep in house. A workable rule is this: your retail price should cover the wholesale rate, your own time on calls and report reviews, and a clear profit margin on top, with room to spare for the client who needs extra attention. If the markup only works when you spend no time on the client at all, it is too thin, because some of your time is exactly what the client is paying for.</p></details>
 <details><summary>What are the risks of white labelling SEO?</summary><p>Unchecked quality carrying your brand, promises you did not make, unclear ownership of listings and content, slow partner communication, and over dependency on one supplier. All are manageable with a careful partner choice and written agreements.</p></details>
-<p>If your clients keep asking for local SEO and your team has no spare capacity, we can deliver it under your name. Start with a strategy call: tell us how many clients you have in mind and what they need, and we will show you the monthly scope, the reporting format and the wholesale terms in plain writing, so you can judge the fit before any client hears a word. <a href=\"/strategy-call\">strategy call</a> If you would like to see how we assess a local business first, our free SEO audit is the same process we run at the start of every white label engagement. <a href=\"/seo-audit-services\">free SEO audit</a></p>`,
+<p>If your clients keep asking for local SEO and your team has no spare capacity, we can deliver it under your name. Start with a strategy call: tell us how many clients you have in mind and what they need, and we will show you the monthly scope, the reporting format and the wholesale terms in plain writing, so you can judge the fit before any client hears a word. <a href=\"/strategy-call\">strategy call</a> If you would like to see how we assess a local business first, our free SEO audit is the same process we run at the start of every white label engagement. <a href=\"/seo-audit-services\">free SEO audit</a></p>
+<p>Agencies that want the full reseller model, reporting format and wholesale scope can review our <a href="/white-label-seo-services">white label SEO services</a> before offering local SEO under their own brand.</p>
+`,
   },
 
   {
@@ -34837,7 +34855,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
     date: "Dec 13, 2026",
     datePublished: "2026-12-13",
-    dateModified: "2026-12-13",
+    dateModified: "2026-12-15",
 
     author: "RankVelt Editorial Team",
     authorType: "Organization",
@@ -35061,7 +35079,9 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <details><summary>What tools show if AI answers mention my business?</summary><p>AI visibility trackers run a fixed panel of customer style prompts and record which businesses the AI names and cites. Repeat the same panel monthly, because one run is noise and a pattern is a signal. Our AI Overviews tracker does this for free.</p></details>
 <details><summary>Is an all in one local SEO platform worth it for a single location?</summary><p>It depends whether you will use the bundle every month. If you will run rank tracking, citation checks and review monitoring monthly, one platform is simpler than three tools. If you only check rankings now and then, it is an expensive habit: the free Google tools plus an occasional citation snapshot cover the same ground.</p></details>
 <details><summary>Do I need paid tools to do local SEO?</summary><p>No. Paid tools buy speed, history and scale. Rankings come from fixing what the tools find: your profile, your listings, your reviews and your pages. Buy software when manual checks stop fitting your week, not before.</p></details>
-<p>Before you spend anything on software, run the free checks in this guide: your profile, your listings, your map positions and your AI visibility. <a href=\"/tools\">free SEO tools hub</a> If the results show more problems than you have time to fix, our free SEO audit goes deeper and turns the findings into a short list of what to fix first, in plain language. <a href=\"/seo-audit-services\">free SEO audit</a> That list is yours to work through yourself, or to hand to us on a strategy call. <a href=\"/strategy-call\">strategy call</a></p>`,
+<p>Before you spend anything on software, run the free checks in this guide: your profile, your listings, your map positions and your AI visibility. <a href=\"/tools\">free SEO tools hub</a> If the results show more problems than you have time to fix, our free SEO audit goes deeper and turns the findings into a short list of what to fix first, in plain language. <a href=\"/seo-audit-services\">free SEO audit</a> That list is yours to work through yourself, or to hand to us on a strategy call. <a href=\"/strategy-call\">strategy call</a></p>
+<p>Tools help you measure the work, but they do not replace a clear local strategy. Agencies reselling this work can compare our <a href="/white-label-seo-services">white label SEO services</a> with building the delivery team in house.</p>
+`,
   },
 
   {
@@ -35556,7 +35576,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
     date: "Dec 16, 2026",
     datePublished: "2026-12-16",
-    dateModified: "2026-12-16",
+    dateModified: "2026-12-15",
 
     author: "RankVelt Editorial Team",
     authorType: "Organization",
@@ -35837,7 +35857,9 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <details><summary>How long does SEO take to work for a small business?</summary><p>Expect early movement in three to six months on local searches, with stronger results building over six to twelve months. Anyone judging at week six is measuring the setup phase. Rising impressions in Search Console are the first honest sign it is working.</p></details>
 <details><summary>What are the red flags when hiring an SEO company?</summary><p>Guaranteed number one rankings, a long contract demanded before any plan is shown, and reports full of traffic graphs that never mention calls or enquiries. Google itself warns that nobody can guarantee rankings. A straight provider explains the plan and how you will judge it.</p></details>
 <details><summary>How do I fix bad SEO from a previous provider?</summary><p>Audit first to see what was actually done, review any cheap links that were bought, then fix technical health, listings, and main service pages in that order. Most sites need cleanup and proper basics, not a full restart.</p></details>
-<p>We check for every mistake on this list in our free SEO audit, along with your indexing, listings and local visibility, and we explain the findings in plain language. Start with the <a href=\"/seo-audit-services\">free SEO audit</a> and, if you want to talk through the results, book a <a href=\"/strategy-call\">strategy call</a>. No pressure and no ranking guarantees, just a clear picture of where your site stands and what to fix first.</p>`,
+<p>We check for every mistake on this list in our free SEO audit, along with your indexing, listings and local visibility, and we explain the findings in plain language. Start with the <a href=\"/seo-audit-services\">free SEO audit</a> and, if you want to talk through the results, book a <a href=\"/strategy-call\">strategy call</a>. No pressure and no ranking guarantees, just a clear picture of where your site stands and what to fix first.</p>
+<p>Owners who want the basics fixed in the right order can start with our <a href="/local-seo">local SEO services</a>, built for nearby customers, Maps and AI answers.</p>
+`,
   },
 
   {
@@ -38813,7 +38835,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
     socialDescription: "The best AI SEO tools, compared by the job they do: AI visibility tracking, content optimization, technical checks and research help, including free tools that are genuinely useful.",
     date: "Dec 28, 2026",
     datePublished: "2026-12-28",
-    dateModified: "2026-12-28",
+    dateModified: "2026-12-15",
     author: "RankVelt Editorial Team",
     authorType: "Organization",
     category: "AI SEARCH SEO",
@@ -39003,7 +39025,9 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <details>
         <summary>How much do AI SEO tools cost?</summary>
         <p>The range is wide. Standalone checkers and trackers are often free. Content optimization tools are usually a monthly subscription per user. The full suites sit at the top, and their higher tiers run into hundreds of dollars a month. Prices change often, so check the vendor before budgeting. The honest test is not the price, it is whether the tool answers a question you currently cannot answer at all.</p>
-      </details>`,
+      </details>
+<p>Tools show the data, but someone still has to decide what to fix first. Our <a href="/ai-seo-agency">AI SEO services</a> turn visibility tracking into page, content and citation work.</p>
+`,
   },
   {
     id: "shopify-product-title-seo",
@@ -39014,7 +39038,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
     socialDescription: "How to write Shopify product titles that rank: the difference between the product title and the SEO title, a simple formula, weak vs stronger examples and the mistakes that cost stores clicks.",
     date: "Dec 29, 2026",
     datePublished: "2026-12-29",
-    dateModified: "2026-12-29",
+    dateModified: "2026-12-15",
     author: "RankVelt Editorial Team",
     authorType: "Organization",
     category: "ECOMMERCE SEO",
@@ -39175,7 +39199,9 @@ http://cheap-guest-posts.example/my-post</code></pre>
 <details>
         <summary>Can I use the same title structure for every product?</summary>
         <p>Yes, and you should. A consistent formula across a catalogue makes titles faster to write, easier to scan in collections and more predictable for search engines. The structure stays the same, product type, then key attribute, then a distinguishing detail, while the words change per product. Consistency also makes audits easier, because any title that breaks the pattern stands out immediately.</p>
-      </details>`,
+      </details>
+<p>Product titles are one part of store visibility. Our <a href="/shopify-seo-services">Shopify SEO agency</a> work also covers collections, technical issues, internal links and AI search readiness.</p>
+`,
   },
   {
     id: "ecommerce-category-page-seo",
@@ -39347,6 +39373,105 @@ http://cheap-guest-posts.example/my-post</code></pre>
         <p>Category pages usually respond faster than brand new content, because they already have products, internal links and often some history. Stores typically see movement over one to three months after content and linking improvements, assuming the technical side, especially facets and duplication, is under control. If nothing moves, the cause is usually competition or thin differentiation, not the calendar, and an audit will show which.</p>
       </details>`,
   },
+  {
+    id: "seo-for-construction-companies",
+    title: "SEO for Construction Companies: Win Better Projects From Google",
+    seoTitle: "SEO for Construction Companies | RankVelt",
+    metaDescription: "SEO for construction companies explained: project pages, service areas, reviews, photos and Google visibility that bring better enquiries.",
+    ogTitle: "SEO for Construction Companies: Win Better Projects From Google",
+    socialDescription: "SEO for construction companies explained: project pages, service areas, reviews, photos and Google visibility that bring better enquiries.",
+    date: "Dec 15, 2026",
+    datePublished: "2026-12-15",
+    dateModified: "2026-12-15",
+    author: "RankVelt Editorial Team",
+    authorType: "Organization",
+    category: "LOCAL SEO",
+    readTime: "8 min read",
+    image: "/blog/seo-for-construction-companies-cover.webp",
+    imageAlt: "Construction project site with cranes and building work in progress",
+    excerpt: "Construction buyers research slowly and check proof. This guide shows which pages, photos and local signals turn Google searches into serious project enquiries.",
+    relatedPostIds: ["seo-for-roofing-companies","seo-for-plumbers","local-seo-pricing"],
+    primaryService: {title:"Local SEO Services",description:"Local SEO services for nearby customers, Maps and AI answers, from $525/month.",path:"/local-seo"},
+    showStandardCta: true,
+    faqItems: [{question:"How long does SEO take for a construction company?",answer:"Plan on months, not weeks. Project pages, reviews and local signals need time to build trust. Judge progress by qualified enquiries, not rankings alone."},
+{question:"Do construction companies need service area pages?",answer:"Only for areas you genuinely serve, with real project proof and local detail. Copied town pages do more harm than good."},
+{question:"What should a construction project page include?",answer:"Location, project type, scope, photos, timeline and the result for the client. Real proof beats generic claims."}],
+    toc: [{id:"what-do-construction-buyers-search-for",title:"What do construction buyers search for?",level:2},
+{id:"which-pages-does-a-construction-website-need",title:"Which pages does a construction website need?",level:2},
+{id:"how-do-project-pages-build-trust",title:"How do project pages build trust?",level:2}],
+    content: `<p>Construction SEO works when your website proves three things fast: the type of work you do, the areas you serve, and the projects you have already delivered. Buyers compare firms slowly, so clear service pages and real project proof matter more than keyword tricks.</p>
+<h2 id="what-do-construction-buyers-search-for">What do construction buyers search for?</h2><p>They search by service and place, then check reviews, photos and past work before calling. Your Google Business Profile, service pages and project pages must tell the same story.</p>
+<h2 id="which-pages-does-a-construction-website-need">Which pages does a construction website need?</h2><table><thead><tr><th>Page</th><th>Job</th><th>Proof to show</th></tr></thead><tbody><tr><td>Service page</td><td>Rank for the work you sell</td><td>Scope, process, photos</td></tr><tr><td>Project page</td><td>Build trust</td><td>Location, timeline, result</td></tr><tr><td>Service area page</td><td>Win nearby searches</td><td>Real work in that area</td></tr></tbody></table>
+<h2 id="how-do-project-pages-build-trust">How do project pages build trust?</h2><p>A good project page names the place, the problem, the work and the outcome, with honest photos. Link each project to its service page so Google and buyers can follow the proof. Our <a href="/local-seo">local SEO services</a> build this structure for construction and home service firms.</p>`,
+  },
+  {
+    id: "seo-for-doctors",
+    title: "SEO for Doctors: Help Patients Find the Right Practice",
+    seoTitle: "SEO for Doctors | RankVelt",
+    metaDescription: "SEO for doctors explained: Google Business Profile, treatment pages, reviews, booking journeys and local visibility that bring suitable patients.",
+    ogTitle: "SEO for Doctors: Help Patients Find the Right Practice",
+    socialDescription: "SEO for doctors explained: Google Business Profile, treatment pages, reviews, booking journeys and local visibility that bring suitable patients.",
+    date: "Dec 15, 2026",
+    datePublished: "2026-12-15",
+    dateModified: "2026-12-15",
+    author: "RankVelt Editorial Team",
+    authorType: "Organization",
+    category: "LOCAL SEO",
+    readTime: "8 min read",
+    image: "/blog/seo-for-doctors-cover.webp",
+    imageAlt: "Modern clinic reception and consultation space",
+    excerpt: "Patients search by symptom, treatment and place. This guide shows how doctors and clinics become easier to find, trust and book on Google.",
+    relatedPostIds: ["seo-for-roofing-companies","seo-for-plumbers","local-seo-pricing"],
+    primaryService: {title:"Local SEO Services",description:"Local SEO services for nearby customers, Maps and AI answers, from $525/month.",path:"/local-seo"},
+    showStandardCta: true,
+    faqItems: [{question:"How long does SEO take for doctors?",answer:"Plan on months. Profile accuracy, treatment pages and reviews build gradually. Measure booked appointments, not rankings alone."},
+{question:"Should every treatment have its own page?",answer:"Yes, for treatments you actively offer. One clear page per treatment helps patients and Google understand the practice."},
+{question:"Do reviews matter for doctor SEO?",answer:"Yes. Genuine reviews help patients choose and support local visibility. Never buy or invent reviews."}],
+    toc: [{id:"what-do-patients-search-for",title:"What do patients search for?",level:2},
+{id:"which-pages-does-a-clinic-website-need",title:"Which pages does a clinic website need?",level:2},
+{id:"how-do-reviews-help-patients-choose",title:"How do reviews help patients choose?",level:2}],
+    content: `<p>SEO for doctors is about being findable at the moment a patient searches for help nearby. Accurate profile details, clear treatment pages and an easy booking journey do most of the work.</p>
+<h2 id="what-do-patients-search-for">What do patients search for?</h2><p>Patients search by treatment, condition and place, then check reviews, opening hours and how to book. If any of that is unclear, they choose the next practice.</p>
+<h2 id="which-pages-does-a-clinic-website-need">Which pages does a clinic website need?</h2><table><thead><tr><th>Page</th><th>Job</th><th>First check</th></tr></thead><tbody><tr><td>Treatment page</td><td>Answer patient questions</td><td>Who it helps and next step</td></tr><tr><td>Doctor profile</td><td>Build trust</td><td>Qualifications and special interests</td></tr><tr><td>Contact and booking</td><td>Convert searches</td><td>Phone, hours and online booking</td></tr></tbody></table>
+<h2 id="how-do-reviews-help-patients-choose">How do reviews help patients choose?</h2><p>Recent, genuine reviews show what care feels like. Ask happy patients, reply politely and never invent feedback. Our <a href="/local-seo">local SEO services</a> cover profile, treatment pages and review systems for clinics.</p>`,
+  },
+  {
+    id: "seo-for-architects",
+    title: "SEO for Architects: Turn Portfolio Searches Into Enquiries",
+    seoTitle: "SEO for Architects | RankVelt",
+    metaDescription: "SEO for architects explained: portfolio pages, project stories, service pages and local visibility that bring suitable design enquiries.",
+    ogTitle: "SEO for Architects: Turn Portfolio Searches Into Enquiries",
+    socialDescription: "SEO for architects explained: portfolio pages, project stories, service pages and local visibility that bring suitable design enquiries.",
+    date: "Dec 15, 2026",
+    datePublished: "2026-12-15",
+    dateModified: "2026-12-15",
+    author: "RankVelt Editorial Team",
+    authorType: "Organization",
+    category: "LOCAL SEO",
+    readTime: "8 min read",
+    image: "/blog/seo-for-architects-cover.webp",
+    imageAlt: "Architecture studio desk with drawings and building models",
+    excerpt: "Clients choose architects on proof and fit. This guide shows how portfolio pages and project stories turn Google searches into better enquiries.",
+    relatedPostIds: ["seo-for-roofing-companies","seo-for-plumbers","local-seo-pricing"],
+    primaryService: {title:"Local SEO Services",description:"Local SEO services for nearby customers, Maps and AI answers, from $525/month.",path:"/local-seo"},
+    showStandardCta: true,
+    faqItems: [{question:"How long does SEO take for architects?",answer:"Plan on months. Portfolio depth, project stories and local signals compound slowly. Measure qualified enquiries."},
+{question:"Should every project have its own page?",answer:"Yes, for projects you want more of. Each page should name place, type, challenge and outcome."},
+{question:"Do architects need local SEO?",answer:"Yes, where clients search by place and project type. A clear profile and service area pages help nearby clients find the studio."}],
+    toc: [{id:"what-do-architecture-clients-search-for",title:"What do architecture clients search for?",level:2},
+{id:"which-pages-does-an-architecture-website-need",title:"Which pages does an architecture website need?",level:2},
+{id:"how-do-project-stories-win-enquiries",title:"How do project stories win enquiries?",level:2}],
+    content: `<p>SEO for architects works when the portfolio is easy to search, easy to understand and clearly tied to the work you want next. Beautiful images alone do not explain place, project type or fit.</p>
+<h2 id="what-do-architecture-clients-search-for">What do architecture clients search for?</h2><p>Clients search by project type and place, then study portfolios for style and proof. Captions, project details and service pages help Google match the right studio to the search.</p>
+<h2 id="which-pages-does-an-architecture-website-need">Which pages does an architecture website need?</h2><table><thead><tr><th>Page</th><th>Job</th><th>Proof to show</th></tr></thead><tbody><tr><td>Service page</td><td>Explain the offer</td><td>Process and project types</td></tr><tr><td>Project page</td><td>Prove fit</td><td>Place, challenge, outcome</td></tr><tr><td>Studio page</td><td>Build trust</td><td>Team, approach, areas served</td></tr></tbody></table>
+<h2 id="how-do-project-stories-win-enquiries">How do project stories win enquiries?</h2><p>A project story that names the brief, constraints and result helps the next client see themselves in the work. Link projects to services and keep image alt text descriptive. Our <a href="/local-seo">local SEO services</a> help studios structure this proof for Google and AI answers.</p>`,
+  },
+
+  {id:"free-seo-marketing-tools",title:"Free SEO Marketing Tools: What to Use for Each Job",seoTitle:"Free SEO Marketing Tools: What to Use for Each Job | RankVelt",metaDescription:"Free SEO marketing tools by job: keyword checks, audits, AI visibility, schema and internal links, with RankVelt free tools.",ogTitle:"Free SEO Marketing Tools: What to Use for Each Job",socialDescription:"Free SEO marketing tools by job: keyword checks, audits, AI visibility, schema and internal links, with RankVelt free tools.",date:"Dec 15, 2026",datePublished:"2026-12-15",dateModified:"2026-12-15",author:"RankVelt Editorial Team",authorType:"Organization",category:"SEO TOOLS",readTime:"7 min read",image:"/blog/free-seo-marketing-tools-cover.webp",imageAlt:"Free SEO tools dashboard on a laptop",excerpt:"Free SEO marketing tools by job: keyword checks, audits, AI visibility, schema and internal links, with RankVelt free tools.",relatedPostIds:["best-seo-plugins-for-wordpress","best-ai-seo-tools","ai-overview-tracker"],primaryService:{title:"Free SEO Tools",description:"Free SEO marketing tools by job: keyword checks, audits, AI visibility, schema and internal links, with RankVelt free tools.",path:"/tools"},showStandardCta:true,faqItems:[{question:"Are free SEO tools enough?",answer:"Free tools are enough to find clear problems and track basics. They do not replace judgement about which fix matters first."},{question:"What should I check first?",answer:"Check indexation, titles, internal links, page speed basics and whether money pages answer buyer questions clearly."}],toc:[{id:"what-should-you-check-first",title:"What should you check first?",level:2},{id:"how-do-you-use-the-results",title:"How do you use the results?",level:2}],content:`<p>Free SEO marketing tools are most useful when each tool has one clear job. Start with the problem you are trying to solve, not with a long list of dashboards.</p><h2 id="what-should-you-check-first">What should you check first?</h2><table><thead><tr><th>Job</th><th>Check</th><th>Next step</th></tr></thead><tbody><tr><td>Visibility</td><td>Which pages Google shows</td><td>Improve titles and internal links</td></tr><tr><td>Technical</td><td>Indexation and broken links</td><td>Fix blockers first</td></tr><tr><td>AI search</td><td>Mentions and citations</td><td>Strengthen answer pages</td></tr></tbody></table><h2 id="how-do-you-use-the-results">How do you use the results?</h2><p>Use our <a href="/tools">free SEO marketing tools</a> to find the issue, then fix the page that makes money first. Tools show data, priorities create results.</p>`},
+  {id:"free-website-seo-audit",title:"Free Website SEO Audit: What It Should Actually Check",seoTitle:"Free Website SEO Audit: What It Should Actually Check | RankVelt",metaDescription:"Free website SEO audit guide: indexation, titles, internal links, content, local signals and AI visibility checks that matter.",ogTitle:"Free Website SEO Audit: What It Should Actually Check",socialDescription:"Free website SEO audit guide: indexation, titles, internal links, content, local signals and AI visibility checks that matter.",date:"Dec 15, 2026",datePublished:"2026-12-15",dateModified:"2026-12-15",author:"RankVelt Editorial Team",authorType:"Organization",category:"SEO TOOLS",readTime:"7 min read",image:"/blog/free-website-seo-audit-cover.webp",imageAlt:"Website SEO audit checklist beside search results",excerpt:"Free website SEO audit guide: indexation, titles, internal links, content, local signals and AI visibility checks that matter.",relatedPostIds:["best-seo-plugins-for-wordpress","best-ai-seo-tools","ai-overview-tracker"],primaryService:{title:"SEO Audit Services",description:"Free website SEO audit guide: indexation, titles, internal links, content, local signals and AI visibility checks that matter.",path:"/seo-audit-services"},showStandardCta:true,faqItems:[{question:"Are free SEO tools enough?",answer:"Free tools are enough to find clear problems and track basics. They do not replace judgement about which fix matters first."},{question:"What should I check first?",answer:"Check indexation, titles, internal links, page speed basics and whether money pages answer buyer questions clearly."}],toc:[{id:"what-should-you-check-first",title:"What should you check first?",level:2},{id:"how-do-you-use-the-results",title:"How do you use the results?",level:2}],content:`<p>A free website SEO audit should tell you what is blocking visibility and what to fix first. A score alone is not an audit.</p><h2 id="what-should-you-check-first">What should you check first?</h2><table><thead><tr><th>Area</th><th>Check</th><th>Why it matters</th></tr></thead><tbody><tr><td>Indexation</td><td>Money pages indexed</td><td>Unindexed pages cannot rank</td></tr><tr><td>Titles</td><td>Clear buyer intent</td><td>Searchers choose clear results</td></tr><tr><td>Internal links</td><td>Guides link to services</td><td>Authority reaches money pages</td></tr></tbody></table><h2 id="how-do-you-use-the-results">How do you use the results?</h2><p>Start with blockers, then money pages, then content. Our <a href="/seo-audit-services">free website SEO audit</a> follows that order and explains each fix in plain English.</p>`},
+
+  {id:"seo-agency-vs-seo-company-vs-seo-services",title:"SEO Agency vs SEO Company vs SEO Services: What Is the Difference?",seoTitle:"SEO Agency vs SEO Company vs SEO Services | RankVelt",metaDescription:"SEO agency, SEO company and SEO services explained: what each phrase means, how buyers search in the US, UK and Australia, and how to choose.",ogTitle:"SEO Agency vs SEO Company vs SEO Services",socialDescription:"What each phrase means and how to choose the right SEO partner.",date:"Dec 15, 2026",datePublished:"2026-12-15",dateModified:"2026-12-15",author:"RankVelt Editorial Team",authorType:"Organization",category:"SEO SERVICES",readTime:"7 min read",image:"/blog/seo-agency-vs-seo-company-cover.webp",imageAlt:"Business owner comparing SEO agency options at a desk",excerpt:"The three phrases describe the same broad need, but buyers use them differently by country and intent. This guide explains the difference and how to choose.",relatedPostIds:["boutique-seo-agency","seo-freelancer-vs-agency","local-seo-pricing"],primaryService:{title:"Hire an SEO Expert",description:"Founder led SEO services from $525/month.",path:"/hire-seo-expert"},showStandardCta:true,faqItems:[{question:"Is an SEO agency different from an SEO company?",answer:"Usually no. Both describe a team selling SEO work. Judge scope, proof, reporting and who does the work, not the label."},{question:"Which phrase do buyers search most?",answer:"In the US, UK and Australia, SEO agency is the strongest phrase in our December 2026 research. SEO services is also common internationally."},{question:"What should I ask before hiring?",answer:"Ask what happens in month one, who does the work, what reporting shows, what is not included and how the contract ends."}],toc:[{id:"what-is-the-difference",title:"What is the difference?",level:2},{id:"how-should-you-choose",title:"How should you choose?",level:2}],content:`<p>An SEO agency, an SEO company and SEO services usually describe the same thing, a team hired to improve search visibility. The useful difference is buyer language. In the US, UK and Australia, agency is the phrase buyers use most, while services describes the work itself.</p><h2 id="what-is-the-difference">What is the difference?</h2><table><thead><tr><th>Phrase</th><th>What buyers mean</th><th>Best use</th></tr></thead><tbody><tr><td>SEO agency</td><td>A partner team</td><td>Core positioning in US, UK and Australia</td></tr><tr><td>SEO company</td><td>A provider business</td><td>Trust and comparison pages</td></tr><tr><td>SEO services</td><td>The work being bought</td><td>Service pages and scope</td></tr></tbody></table><h2 id="how-should-you-choose">How should you choose?</h2><p>Choose on scope, proof, reporting and direct access, not on the label. RankVelt is an <a href="/hire-seo-expert">SEO agency</a> with published pricing from $525 per month, founder led work and monthly reporting you can check.</p>`},
+
 ];
 const validateBlogPosts = (posts: BlogPost[]): void => {
   const postIds = new Set<string>();
