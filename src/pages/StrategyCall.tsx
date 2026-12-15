@@ -55,6 +55,7 @@ const StrategyCallForm = () => {
   */
   const [form, setForm] = useState({
     name: "",
+    website: "",
     email: "",
     whatsapp: "",
     hasStore: "",
@@ -116,6 +117,7 @@ const StrategyCallForm = () => {
 
     const leadSummary = [
       `Requested service: ${selectedPlan}`,
+      `Website: ${form.website.trim() || "Not provided"}`,
       `Website situation: ${form.hasStore}`,
       `Primary growth goal: ${form.revenueGoal}`,
       `Investment timeline: ${form.readyToInvest}`,
@@ -263,6 +265,12 @@ const StrategyCallForm = () => {
                   placeholder="Your full name"
                 />
               </div>
+            </div>
+
+            <div>
+              <label htmlFor="sc-website" className="mb-2 block text-sm font-semibold text-white">Your Website URL</label>
+              <input id="sc-website" type="url" value={form.website} onChange={(event) => handleChange("website", event.target.value)} placeholder="https://yourwebsite.com" className="w-full rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-white placeholder:text-white/40" />
+              <p className="mt-2 text-xs text-white/50">Share your website so we can review it before the call. We reply within 1 business day.</p>
             </div>
 
             <div>
