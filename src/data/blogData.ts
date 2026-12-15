@@ -23744,6 +23744,12 @@ http://cheap-guest-posts.example/my-post</code></pre>
       },
     ],
   
+    primaryService: {
+      title: "Local SEO for Plumbers",
+      description: "See how RankVelt helps with local seo for plumbers and what the service includes.",
+      path: "/local-seo/plumbers",
+    },
+
     content: `
       <p class="article-updated"><strong>Last updated:</strong> September 2026</p>
   
@@ -24101,6 +24107,12 @@ http://cheap-guest-posts.example/my-post</code></pre>
           level: 2,
         },
       ],
+    primaryService: {
+      title: "Local SEO for Dentists",
+      description: "See how RankVelt helps with local SEO for dentists and what the service includes.",
+      path: "/local-seo/dentists",
+    },
+
 
     content: `
         <p class="article-updated"><strong>Last updated:</strong> October 2026</p>
@@ -24395,6 +24407,12 @@ http://cheap-guest-posts.example/my-post</code></pre>
       { id: "faqs", title: "Frequently Asked Questions", level: 2 },
     ],
   
+    primaryService: {
+      title: "Local SEO for Electricians",
+      description: "See how RankVelt helps with local seo for electricians and what the service includes.",
+      path: "/local-seo/electricians",
+    },
+
     content: `
       <p class="article-updated"><strong>Last updated:</strong> September 2026</p>
   
@@ -24692,6 +24710,12 @@ http://cheap-guest-posts.example/my-post</code></pre>
       { id: "faqs", title: "Frequently Asked Questions", level: 2 },
     ],
   
+    primaryService: {
+      title: "Local SEO for HVAC Companies",
+      description: "See how RankVelt helps with local seo for hvac companies and what the service includes.",
+      path: "/local-seo/hvac",
+    },
+
     content: `
       <p class="article-updated"><strong>Last updated:</strong> September 2026</p>
   
@@ -24987,6 +25011,12 @@ http://cheap-guest-posts.example/my-post</code></pre>
       { id: "faqs", title: "Frequently Asked Questions", level: 2 },
     ],
   
+    primaryService: {
+      title: "Local SEO for Lawyers",
+      description: "See how RankVelt helps with local seo for lawyers and what the service includes.",
+      path: "/local-seo/lawyers",
+    },
+
     content: `
       <p class="article-updated"><strong>Last updated:</strong> September 2026</p>
   
