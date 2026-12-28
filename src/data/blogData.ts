@@ -249,7 +249,7 @@ export const blogPosts: BlogPost[] = [
 
     content: `
       <p>To monitor Google AI Overviews performance, track four things: how often your pages get cited in AI answers, your brand mentions, impression and click changes in Search Console, and which queries trigger overviews for your topics. This guide shows you simple methods to do all four, starting with free tools.</p>
-        <p>Related: <a href="/tools/ai-overview-tracker">our free AI Overview tracker</a>.</p>
+        <p>Related: <a href="/tools/ai-overviews-visibility-tracker">our free AI Overview tracker</a>.</p>
       <p>Here is the problem most site owners face. Your rankings look stable, but your traffic is dropping. You check your positions and nothing changed. What changed is invisible: a Google AI Overview now sits above your listing and answers the question before anyone clicks. If you are not tracking it, you are flying blind.</p>
       <p>The good news is that google ai overviews tracking is simpler than most guides make it sound. You do not need expensive software to start. You need to know which numbers matter, where to find them, and how to read them. That is exactly what this guide covers.</p>
       <h2 id="why-should-you-track-ai-overviews">Why Should You Track AI Overviews?</h2>
@@ -591,7 +591,7 @@ export const blogPosts: BlogPost[] = [
 
     content: `
       <p>To show up in Google AI Overviews, write content that answers questions directly in the first few sentences, structure it with clear question-based headings, keep it fresh and factual, and build topical authority with supporting content. Pages that are easy for the AI to quote get cited. This guide breaks the process into 9 practical tactics.</p>
-        <p>Related: <a href="/tools/ai-overview-tracker">our free AI Overview tracker</a>.</p>
+        <p>Related: <a href="/tools/ai-overviews-visibility-tracker">our free AI Overview tracker</a>.</p>
       <p>Here is the shift you need to understand. Traditional SEO asks: how do I rank #1? AI Overview SEO asks a different question: how do I become quotable? Google's AI does not cite the "best" page in some abstract sense. It cites the page that gives it the clearest, most trustworthy piece of text to build its answer from.</p>
       <p>That is good news for small sites. You do not need the biggest domain. You need the clearest answer. Let us go through exactly how to become the page the AI quotes.</p>
       <h2 id="why-getting-cited-matters-more-than-ever">Why Getting Cited Matters More Than Ever</h2>
@@ -873,7 +873,7 @@ export const blogPosts: BlogPost[] = [
 
     content: `
       <p>AI Overviews will change SEO by shifting value from clicks to citations, from keywords to questions, and from rankings to brand visibility. Traffic from informational queries will keep falling, while cited brands gain trust and awareness without the click. Here are the 7 biggest shifts and how to prepare for each.</p>
-        <p>Related: <a href="/tools/ai-overview-tracker">our free AI Overview tracker</a>.</p>
+        <p>Related: <a href="/tools/ai-overviews-visibility-tracker">our free AI Overview tracker</a>.</p>
       <p>Every few years, SEO goes through a panic cycle. Mobilegeddon, voice search, featured snippets, each was supposed to kill SEO. None did. AI Overviews are different though, not because they kill SEO, but because they change what "winning" looks like. This article gives you an honest map of what changes, what stays the same, and what to do about it.</p>
       <h2 id="will-ai-overviews-kill-seo">Will AI Overviews Kill SEO?</h2>
       <p>No. But they are killing a specific version of it.</p>
@@ -1144,7 +1144,7 @@ export const blogPosts: BlogPost[] = [
 
     content: `
       <p>To structure content for Google AI Overviews, lead with a direct answer in your first paragraph, organize the page with question-based headings, break text into short labeled chunks, add a TL;DR summary box, use lists and tables for facts, include an FAQ section, and add schema markup. This format makes your content easy for AI systems to understand and quote.</p>
-        <p>Related: <a href="/tools/ai-overview-tracker">our free AI Overview tracker</a>.</p>
+        <p>Related: <a href="/tools/ai-overviews-visibility-tracker">our free AI Overview tracker</a>.</p>
       <p>Think of it this way. Google's AI does not read your page like a human reader. It scans for pieces it can lift and reassemble into an answer. A well-structured page hands the AI those pieces on a plate. A messy page makes the AI work hard, and it will simply quote your better-organized competitor instead.</p>
       <p>Structure is not about design tricks. It is about making your meaning machine-readable without making it robot-sounding for humans. Here is exactly how.</p>
       <h2 id="why-structure-decides-whether-ai-cites-you">Why Structure Decides Whether AI Cites You</h2>
@@ -3695,7 +3695,7 @@ export const blogPosts: BlogPost[] = [
 
     content: `
       <p>The benefits of AI Overviews for SEO include brand visibility inside the answer itself, more qualified visitors who click through, trust borrowed from Google's presentation, and new opportunities for pages that never ranked on page one. AI Overviews take some clicks away, but they give cited businesses something clicks never could: presence in the answer.</p>
-        <p>Related: <a href="/tools/ai-overview-tracker">our free AI Overview tracker</a>.</p>
+        <p>Related: <a href="/tools/ai-overviews-visibility-tracker">our free AI Overview tracker</a>.</p>
       <p>Most articles about AI Overviews sound like obituaries for SEO. Traffic is falling, clicks are dying, the sky is falling. That story is incomplete. Yes, some clicks disappear. But something valuable appears in their place, and businesses that understand the trade are quietly winning.</p>
       <p>This article is the honest version: what you actually gain, who gains the most, and where the limits are.</p>
       <h2 id="the-honest-truth-first">The Honest Truth First</h2>
@@ -4133,7 +4133,7 @@ export const blogPosts: BlogPost[] = [
 
     content: `
       <p class="standalone-line">Your rank tracker is telling half the story.</p>
-        <p>Related: <a href="/tools/ai-overview-tracker">our free AI Overview tracker</a>.</p>
+        <p>Related: <a href="/tools/ai-overviews-visibility-tracker">our free AI Overview tracker</a>.</p>
 
       <p>A keyword can hold position 3 while an AI Overview above it takes most of the clicks. Your classic tracker reports "no change." Your traffic disagrees. That gap is why rank tracking tools for AI Overviews exist: they measure overview presence, citations, and brand mentions alongside positions.</p>
 
@@ -8652,7 +8652,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
     content: `
       <p>Google AI Overviews are AI-generated summaries that appear above the regular search results. When you search a question, Google reads information from several web pages and uses its Gemini AI model to write one short answer, with links to the sources it used.</p>
-        <p>Related: <a href="/tools/ai-overview-tracker">our free AI Overview tracker</a>.</p>
+        <p>Related: <a href="/tools/ai-overviews-visibility-tracker">our free AI Overview tracker</a>.</p>
 
       <p>This matters more than ever in 2026. Studies show that up to 58% of searches now end without a single click, because people get their answer right on the results page. If your content is not clear enough for Google's AI to read and cite, you become invisible even when you rank.</p>
 
@@ -9749,7 +9749,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
     content: `
       <p class="article-updated"><strong>Last updated:</strong> October 2026</p>
-        <p>Related: <a href="/tools/ai-overview-tracker">our free AI Overview tracker</a>.</p>
+        <p>Related: <a href="/tools/ai-overviews-visibility-tracker">our free AI Overview tracker</a>.</p>
 
       <p class="direct-answer">To optimize for Google AI Overviews, make sure your pages are crawled, indexed, and eligible for normal search snippets, then publish original, evidence-backed content that answers the searcher&apos;s question and the decisions around it. Google confirms AI Overviews are generated from its existing Search index, so no special AI markup or separate writing style is required.</p>
 
@@ -10596,7 +10596,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
 
     content: `
       <p class="article-updated"><strong>Last updated:</strong> October 2026</p>
-        <p>Related: <a href="/tools/ai-overview-tracker">our free AI Overview tracker</a>.</p>
+        <p>Related: <a href="/tools/ai-overviews-visibility-tracker">our free AI Overview tracker</a>.</p>
 
       <p>Local businesses now compete across Google Maps, organic results, AI Overviews, AI Mode, and conversational recommendation tools. Ranking still matters, but it is no longer the only measure of search visibility.</p>
 
@@ -33405,7 +33405,7 @@ http://cheap-guest-posts.example/my-post</code></pre>
     ],
 
     content: `<p>An AI overview tracker shows you when your business appears inside Google AI Overviews, the AI generated answers that now sit at the top of many search results. Instead of only checking where your pages rank, you run a fixed set of real customer prompts again and again, and record how often AI answers mention or cite your brand. That percentage, tracked over time, is your AI visibility, and it is quickly becoming as important as your rankings.</p>
-        <p>Related: <a href="/tools/ai-overview-tracker">our free AI Overview tracker</a>.</p>
+        <p>Related: <a href="/tools/ai-overviews-visibility-tracker">our free AI Overview tracker</a>.</p>
 
 <p>That shift is easy to miss in a normal rankings report, because it is the part of ai overview google seo that rankings never show: whether the AI answer itself names your business. An ai seo tracking tool exists to measure exactly that, by running your prompts on a schedule and recording every mention and citation.</p>
 
