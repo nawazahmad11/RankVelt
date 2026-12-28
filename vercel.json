@@ -104,6 +104,36 @@
       ],
       "destination": "https://www.rankvelt.com/",
       "permanent": true
+    },
+    {
+      "source": "/tools/ai-overview-tracker",
+      "destination": "/tools/ai-overviews-visibility-tracker",
+      "permanent": true
+    },
+    {
+      "source": "/managed-seo",
+      "destination": "/blog/what-is-managed-seo",
+      "permanent": true
+    },
+    {
+      "source": "/ecommerce-seo-audit",
+      "destination": "/ecommerce-seo-services",
+      "permanent": true
+    },
+    {
+      "source": "/shopify-seo-expert",
+      "destination": "/shopify-seo-services",
+      "permanent": true
+    },
+    {
+      "source": "/seo-services",
+      "destination": "/ai-seo-agency",
+      "permanent": true
+    },
+    {
+      "source": "/seo-audit-companies",
+      "destination": "/seo-audit-services",
+      "permanent": true
     }
   ],
   "cleanUrls": true,
